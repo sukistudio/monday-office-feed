@@ -1,26 +1,26 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T06:09:54+07:00",
+ "updatedAt": "2026-11-29T06:11:07+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "tide-68 · รับงาน",
-   "since": "2026-11-29T06:09:17+07:00",
+   "since": "2026-11-29T06:11:07+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
    "status": "working",
-   "task": "tide-68 · ส่งงาน DONE",
+   "task": "tide-68 · รับงาน",
    "since": "2026-11-29T06:08:38+07:00",
    "model": "fable",
-   "brief": "tide-68b",
+   "brief": "tide-68",
    "engine": "claude"
   },
   {
@@ -937,6 +937,41 @@
    "from": "113-shore",
    "to": "11-tide",
    "brief": "tide-68"
+  },
+  {
+   "ts": "2026-11-29T06:10:08+07:00",
+   "kind": "hey",
+   "from": "10-monday",
+   "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T06:10:22+07:00",
+   "kind": "hey",
+   "from": "111-ripple",
+   "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T06:10:35+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": "tide-68"
+  },
+  {
+   "ts": "2026-11-29T06:10:43+07:00",
+   "kind": "ack",
+   "from": "113-shore",
+   "to": "11-tide",
+   "brief": "tide-68"
+  },
+  {
+   "ts": "2026-11-29T06:10:59+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "111-ripple",
+   "brief": "tide-68"
   }
  ],
  "projects": [
@@ -1109,6 +1144,17 @@
  ],
  "briefs": [
   {
+   "id": "tide-68",
+   "title": "tide-68",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [],
+   "qa": "113-shore",
+   "status": "open",
+   "since": "2026-11-29T01:45:50+07:00",
+   "updatedAt": "2026-11-29T06:10:59+07:00"
+  },
+  {
    "id": "tide-68b",
    "title": "tide-68b",
    "project": null,
@@ -1118,17 +1164,6 @@
    "status": "open",
    "since": "2026-11-29T06:09:08+07:00",
    "updatedAt": "2026-11-29T06:09:08+07:00"
-  },
-  {
-   "id": "tide-68",
-   "title": "tide-68",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
-   "qa": "113-shore",
-   "status": "done",
-   "since": "2026-11-29T01:45:50+07:00",
-   "updatedAt": "2026-11-29T06:04:42+07:00"
   },
   {
    "id": "tide-62",
