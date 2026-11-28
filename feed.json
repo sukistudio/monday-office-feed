@@ -1,24 +1,24 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T02:12:39+07:00",
+ "updatedAt": "2026-11-29T02:14:27+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "tide-68 · รับงาน",
-   "since": "2026-11-29T02:03:14+07:00",
+   "since": "2026-11-29T02:13:18+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
-   "status": "working",
+   "status": "idle",
    "task": "tide-68 · รับงาน",
-   "since": "2026-11-29T02:11:20+07:00",
+   "since": "2026-11-29T02:13:52+07:00",
    "model": "fable",
    "brief": "tide-62",
    "engine": "claude"
@@ -116,18 +116,18 @@
   },
   {
    "id": "142-chart",
-   "status": "working",
+   "status": "idle",
    "task": "ส่งงาน DONE",
-   "since": "2026-11-29T02:11:20+07:00",
+   "since": "2026-11-29T02:13:52+07:00",
    "model": "opus",
    "brief": "tide-62",
    "engine": "claude"
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-11-29T02:11:20+07:00",
+   "since": "2026-11-29T02:13:52+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -670,39 +670,11 @@
    "brief": "tide-68"
   },
   {
-   "ts": "2026-11-29T01:47:04+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-11-29T01:47:13+07:00",
-   "kind": "hey",
-   "from": "10-monday",
-   "to": "111-ripple",
-   "brief": ""
-  },
-  {
    "ts": "2026-11-29T01:47:21+07:00",
    "kind": "brief",
    "from": "11-tide",
    "to": "112-swell",
    "brief": "tide-62"
-  },
-  {
-   "ts": "2026-11-29T01:47:34+07:00",
-   "kind": "hey",
-   "from": "112-swell",
-   "to": "11-tide",
-   "brief": ""
-  },
-  {
-   "ts": "2026-11-29T01:47:51+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
   },
   {
    "ts": "2026-11-29T01:48:21+07:00",
@@ -711,13 +683,6 @@
    "to": "",
    "brief": "",
    "title": "PR #45 ออฟฟิศ 3D · เปิด PR"
-  },
-  {
-   "ts": "2026-11-29T01:48:55+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": ""
   },
   {
    "ts": "2026-11-29T01:48:59+07:00",
@@ -1090,6 +1055,48 @@
    "to": "",
    "brief": "",
    "title": "PR #45 ออฟฟิศ 3D · MERGED"
+  },
+  {
+   "ts": "2026-11-29T02:12:51+07:00",
+   "kind": "hey",
+   "from": "142-chart",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T02:13:24+07:00",
+   "kind": "hey",
+   "from": "15-atlas",
+   "to": "151-survey",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T02:13:29+07:00",
+   "kind": "hey",
+   "from": "15-atlas",
+   "to": "152-hearth",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T02:13:33+07:00",
+   "kind": "hey",
+   "from": "15-atlas",
+   "to": "153-plumb",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T02:13:46+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T02:14:05+07:00",
+   "kind": "ack",
+   "from": "15-atlas",
+   "to": "10-monday",
+   "brief": ""
   }
  ],
  "projects": [
