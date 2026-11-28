@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T02:15:06+07:00",
+ "updatedAt": "2026-11-29T02:16:55+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -99,9 +99,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "working",
+   "status": "idle",
    "task": "รับงาน",
-   "since": "2026-11-29T02:08:51+07:00",
+   "since": "2026-11-29T02:16:21+07:00",
    "model": "fable",
    "brief": "horizon-15",
    "engine": "claude"
@@ -125,9 +125,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-11-29T02:13:52+07:00",
+   "since": "2026-11-29T02:15:46+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
