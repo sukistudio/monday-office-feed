@@ -1,24 +1,24 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T06:02:25+07:00",
+ "updatedAt": "2026-11-29T06:03:05+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "tide-68 · รับงาน",
-   "since": "2026-11-29T05:38:42+07:00",
+   "since": "2026-11-29T06:03:05+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
-   "status": "idle",
+   "status": "working",
    "task": "tide-68 · รับงาน",
-   "since": "2026-11-29T04:16:37+07:00",
+   "since": "2026-11-29T06:03:05+07:00",
    "model": "fable",
    "brief": "tide-62",
    "engine": "claude"
@@ -99,9 +99,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "idle",
+   "status": "working",
    "task": "รับงาน",
-   "since": "2026-11-29T02:16:21+07:00",
+   "since": "2026-11-29T06:03:05+07:00",
    "model": "fable",
    "brief": "horizon-15",
    "engine": "claude"
@@ -125,9 +125,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-11-29T02:15:46+07:00",
+   "since": "2026-11-29T06:03:05+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -832,6 +832,27 @@
    "from": "111-ripple",
    "to": "11-tide",
    "brief": "tide-68"
+  },
+  {
+   "ts": "2026-11-29T06:02:42+07:00",
+   "kind": "hey",
+   "from": "10-monday",
+   "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T06:02:52+07:00",
+   "kind": "hey",
+   "from": "141-scout",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T06:02:56+07:00",
+   "kind": "hey",
+   "from": "141-scout",
+   "to": "14-horizon",
+   "brief": ""
   }
  ],
  "projects": [
