@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T06:07:24+07:00",
+ "updatedAt": "2026-11-29T06:08:38+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -16,9 +16,9 @@
   },
   {
    "id": "11-tide",
-   "status": "idle",
+   "status": "working",
    "task": "tide-68 · ส่งงาน DONE",
-   "since": "2026-11-29T06:05:40+07:00",
+   "since": "2026-11-29T06:08:38+07:00",
    "model": "fable",
    "brief": "tide-62",
    "engine": "claude"
@@ -895,6 +895,13 @@
    "from": "11-tide",
    "to": "10-monday",
    "brief": "tide-68"
+  },
+  {
+   "ts": "2026-11-29T06:08:12+07:00",
+   "kind": "hey",
+   "from": "111-ripple",
+   "to": "11-tide",
+   "brief": ""
   }
  ],
  "projects": [
