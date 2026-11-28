@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T01:46:19+07:00",
+ "updatedAt": "2026-11-29T01:46:59+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -122,9 +122,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-11-28T22:17:07+07:00",
+   "since": "2026-11-29T01:46:59+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -752,6 +752,13 @@
    "kind": "hey",
    "from": "111-ripple",
    "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T01:46:45+07:00",
+   "kind": "hey",
+   "from": "111-ripple",
+   "to": "10-monday",
    "brief": ""
   }
  ],
