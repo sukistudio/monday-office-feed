@@ -1,24 +1,24 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T01:41:59+07:00",
+ "updatedAt": "2026-11-29T01:43:14+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "tide-66 · รับงาน",
-   "since": "2026-11-29T01:41:59+07:00",
+   "since": "2026-11-29T01:42:39+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
-   "status": "idle",
+   "status": "working",
    "task": "tide-66 · ส่งงาน DONE",
-   "since": "2026-11-28T23:30:09+07:00",
+   "since": "2026-11-29T01:43:14+07:00",
    "model": "fable",
    "brief": "tide-62",
    "engine": "claude"
@@ -130,9 +130,9 @@
   },
   {
    "id": "15-atlas",
-   "status": "idle",
+   "status": "working",
    "task": "รับงาน",
-   "since": "2026-11-28T22:38:00+07:00",
+   "since": "2026-11-29T01:43:14+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -647,6 +647,27 @@
    "kind": "hey",
    "from": "10-monday",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T01:42:43+07:00",
+   "kind": "hey",
+   "from": "10-monday",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T01:42:48+07:00",
+   "kind": "hey",
+   "from": "10-monday",
+   "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T01:42:53+07:00",
+   "kind": "hey",
+   "from": "10-monday",
+   "to": "15-atlas",
    "brief": ""
   }
  ],
