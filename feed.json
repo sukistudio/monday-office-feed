@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T04:29:03+07:00",
+ "updatedAt": "2026-11-29T04:31:28+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -25,9 +25,9 @@
   },
   {
    "id": "111-ripple",
-   "status": "working",
+   "status": "idle",
    "task": "tide-68 · ส่ง PROGRESS",
-   "since": "2026-11-29T04:28:24+07:00",
+   "since": "2026-11-29T04:29:43+07:00",
    "model": "opus",
    "engine": "claude"
   },
