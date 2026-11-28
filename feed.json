@@ -1,23 +1,23 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-28T23:10:58+07:00",
+ "updatedAt": "2026-11-28T23:12:12+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "tide-66 · รับงาน",
-   "since": "2026-11-28T23:10:19+07:00",
+   "since": "2026-11-28T23:11:38+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
    "status": "working",
-   "task": "tide-66 · ส่งงาน DONE",
+   "task": "tide-66 · รับงาน",
    "since": "2026-11-28T23:09:38+07:00",
    "model": "fable",
    "brief": "tide-66",
@@ -33,9 +33,9 @@
   },
   {
    "id": "112-swell",
-   "status": "working",
+   "status": "idle",
    "task": "tide-66 · ส่งงาน DONE",
-   "since": "2026-11-28T23:00:02+07:00",
+   "since": "2026-11-28T23:12:12+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -50,16 +50,16 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "",
+   "task": "tide-66 · แจกงาน",
    "since": "2026-11-28T23:10:58+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "121-glow",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-11-24T15:53:35+07:00",
+   "since": "2026-11-28T23:12:12+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -641,6 +641,41 @@
    "from": "10-monday",
    "to": "11-tide",
    "brief": ""
+  },
+  {
+   "ts": "2026-11-28T23:11:26+07:00",
+   "kind": "hey",
+   "from": "112-swell",
+   "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-28T23:11:45+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "112-swell",
+   "brief": "tide-66"
+  },
+  {
+   "ts": "2026-11-28T23:11:59+07:00",
+   "kind": "brief",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": "tide-66"
+  },
+  {
+   "ts": "2026-11-28T23:12:03+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-28T23:12:10+07:00",
+   "kind": "hey",
+   "from": "121-glow",
+   "to": "12-beam",
+   "brief": ""
   }
  ],
  "projects": [
@@ -819,9 +854,9 @@
    "lead": "11-tide",
    "assignees": [],
    "qa": "113-shore",
-   "status": "progress",
+   "status": "open",
    "since": "2026-11-28T22:26:06+07:00",
-   "updatedAt": "2026-11-28T23:01:53+07:00"
+   "updatedAt": "2026-11-28T23:11:45+07:00"
   },
   {
    "id": "tide-67",
