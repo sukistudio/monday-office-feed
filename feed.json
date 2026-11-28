@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T01:49:31+07:00",
+ "updatedAt": "2026-11-29T01:50:10+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -16,9 +16,9 @@
   },
   {
    "id": "11-tide",
-   "status": "working",
+   "status": "idle",
    "task": "tide-62 · รับงาน",
-   "since": "2026-11-29T01:43:14+07:00",
+   "since": "2026-11-29T01:50:10+07:00",
    "model": "fable",
    "brief": "tide-62",
    "engine": "claude"
@@ -115,9 +115,9 @@
   },
   {
    "id": "142-chart",
-   "status": "idle",
+   "status": "working",
    "task": "รับงาน",
-   "since": "2026-11-28T22:24:34+07:00",
+   "since": "2026-11-29T01:50:10+07:00",
    "model": "opus",
    "brief": "tide-62",
    "engine": "claude"
@@ -829,6 +829,20 @@
    "from": "11-tide",
    "to": "112-swell",
    "brief": "tide-62"
+  },
+  {
+   "ts": "2026-11-29T01:49:43+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "142-chart",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T01:49:54+07:00",
+   "kind": "hey",
+   "from": "142-chart",
+   "to": "14-horizon",
+   "brief": ""
   }
  ],
  "projects": [
