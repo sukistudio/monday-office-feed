@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T02:07:38+07:00",
+ "updatedAt": "2026-11-29T02:09:26+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -18,7 +18,7 @@
    "id": "11-tide",
    "status": "working",
    "task": "tide-68 · รับงาน",
-   "since": "2026-11-29T02:01:55+07:00",
+   "since": "2026-11-29T02:08:51+07:00",
    "model": "fable",
    "brief": "tide-68",
    "engine": "claude"
@@ -98,9 +98,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "idle",
+   "status": "working",
    "task": "รับงาน",
-   "since": "2026-11-29T02:05:49+07:00",
+   "since": "2026-11-29T02:08:51+07:00",
    "model": "fable",
    "brief": "horizon-15",
    "engine": "claude"
@@ -123,9 +123,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-11-29T02:04:31+07:00",
+   "since": "2026-11-29T02:09:26+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -637,31 +637,10 @@
    "brief": "tide-66"
   },
   {
-   "ts": "2026-11-29T01:42:53+07:00",
-   "kind": "hey",
-   "from": "10-monday",
-   "to": "15-atlas",
-   "brief": ""
-  },
-  {
    "ts": "2026-11-29T01:43:20+07:00",
    "kind": "ack",
    "from": "15-atlas",
    "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-11-29T01:43:24+07:00",
-   "kind": "hey",
-   "from": "15-atlas",
-   "to": "151-survey",
-   "brief": ""
-  },
-  {
-   "ts": "2026-11-29T01:43:48+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "112-swell",
    "brief": ""
   },
   {
@@ -1069,6 +1048,27 @@
    "kind": "hey",
    "from": "11-tide",
    "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T02:08:16+07:00",
+   "kind": "hey",
+   "from": "10-monday",
+   "to": "111-ripple",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T02:08:38+07:00",
+   "kind": "hey",
+   "from": "111-ripple",
+   "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T02:08:40+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
    "brief": ""
   }
  ],
