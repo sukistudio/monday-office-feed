@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-28T23:39:33+07:00",
+ "updatedAt": "2026-11-28T23:43:41+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -524,46 +524,11 @@
    "brief": "tide-66"
   },
   {
-   "ts": "2026-11-28T23:10:08+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "113-shore",
-   "brief": ""
-  },
-  {
-   "ts": "2026-11-28T23:10:12+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "112-swell",
-   "brief": ""
-  },
-  {
    "ts": "2026-11-28T23:10:16+07:00",
    "kind": "done",
    "from": "11-tide",
    "to": "10-monday",
    "brief": "tide-66"
-  },
-  {
-   "ts": "2026-11-28T23:10:32+07:00",
-   "kind": "hey",
-   "from": "10-monday",
-   "to": "12-beam",
-   "brief": ""
-  },
-  {
-   "ts": "2026-11-28T23:10:36+07:00",
-   "kind": "hey",
-   "from": "10-monday",
-   "to": "11-tide",
-   "brief": ""
-  },
-  {
-   "ts": "2026-11-28T23:11:26+07:00",
-   "kind": "hey",
-   "from": "112-swell",
-   "to": "11-tide",
-   "brief": ""
   },
   {
    "ts": "2026-11-28T23:11:45+07:00",
@@ -578,20 +543,6 @@
    "from": "12-beam",
    "to": "121-glow",
    "brief": "tide-66"
-  },
-  {
-   "ts": "2026-11-28T23:12:03+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-11-28T23:12:10+07:00",
-   "kind": "hey",
-   "from": "121-glow",
-   "to": "12-beam",
-   "brief": ""
   },
   {
    "ts": "2026-11-28T23:13:24+07:00",
