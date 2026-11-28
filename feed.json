@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-28T23:01:51+07:00",
+ "updatedAt": "2026-11-28T23:02:30+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -17,7 +17,7 @@
   {
    "id": "11-tide",
    "status": "working",
-   "task": "tide-66 · รับงาน",
+   "task": "tide-66 · ส่ง PROGRESS",
    "since": "2026-11-28T23:01:51+07:00",
    "model": "fable",
    "brief": "tide-66",
@@ -634,6 +634,13 @@
    "from": "11-tide",
    "to": "112-swell",
    "brief": "tide-66"
+  },
+  {
+   "ts": "2026-11-28T23:01:53+07:00",
+   "kind": "progress",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": "tide-66"
   }
  ],
  "projects": [
@@ -812,9 +819,9 @@
    "lead": "11-tide",
    "assignees": [],
    "qa": "113-shore",
-   "status": "open",
+   "status": "progress",
    "since": "2026-11-28T22:26:06+07:00",
-   "updatedAt": "2026-11-28T23:01:49+07:00"
+   "updatedAt": "2026-11-28T23:01:53+07:00"
   },
   {
    "id": "tide-67",
