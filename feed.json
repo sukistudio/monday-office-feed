@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T01:47:38+07:00",
+ "updatedAt": "2026-11-29T01:48:51+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "tide-66 · รับงาน",
-   "since": "2026-11-29T01:46:19+07:00",
+   "since": "2026-11-29T01:48:17+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -124,9 +124,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-11-29T01:46:59+07:00",
+   "since": "2026-11-29T01:48:51+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -800,6 +800,21 @@
    "from": "112-swell",
    "to": "11-tide",
    "brief": ""
+  },
+  {
+   "ts": "2026-11-29T01:47:51+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T01:48:21+07:00",
+   "kind": "pr-open",
+   "from": "",
+   "to": "",
+   "brief": "",
+   "title": "PR #45 ออฟฟิศ 3D · เปิด PR"
   }
  ],
  "projects": [
