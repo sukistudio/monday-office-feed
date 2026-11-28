@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T02:09:26+07:00",
+ "updatedAt": "2026-11-29T02:10:06+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -16,9 +16,9 @@
   },
   {
    "id": "11-tide",
-   "status": "working",
+   "status": "idle",
    "task": "tide-68 · รับงาน",
-   "since": "2026-11-29T02:08:51+07:00",
+   "since": "2026-11-29T02:10:06+07:00",
    "model": "fable",
    "brief": "tide-68",
    "engine": "claude"
@@ -123,9 +123,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-11-29T02:09:26+07:00",
+   "since": "2026-11-29T02:10:06+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
