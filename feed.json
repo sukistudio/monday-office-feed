@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T01:43:14+07:00",
+ "updatedAt": "2026-11-29T01:43:53+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -25,17 +25,17 @@
   },
   {
    "id": "111-ripple",
-   "status": "idle",
+   "status": "working",
    "task": "tide-67 · รับงาน",
-   "since": "2026-11-28T23:01:16+07:00",
+   "since": "2026-11-29T01:43:53+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "112-swell",
-   "status": "idle",
+   "status": "working",
    "task": "tide-66 · รับงาน",
-   "since": "2026-11-28T23:24:44+07:00",
+   "since": "2026-11-29T01:43:53+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -668,6 +668,34 @@
    "kind": "hey",
    "from": "10-monday",
    "to": "15-atlas",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T01:43:20+07:00",
+   "kind": "ack",
+   "from": "15-atlas",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T01:43:24+07:00",
+   "kind": "hey",
+   "from": "15-atlas",
+   "to": "151-survey",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T01:43:48+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "112-swell",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T01:43:52+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "111-ripple",
    "brief": ""
   }
  ],
