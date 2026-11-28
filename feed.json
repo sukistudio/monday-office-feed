@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-28T23:47:49+07:00",
+ "updatedAt": "2026-11-28T23:51:56+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -599,13 +599,6 @@
    "from": "11-tide",
    "to": "112-swell",
    "brief": "tide-66"
-  },
-  {
-   "ts": "2026-11-28T23:18:02+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": ""
   },
   {
    "ts": "2026-11-28T23:21:24+07:00",
