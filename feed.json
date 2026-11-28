@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T01:48:51+07:00",
+ "updatedAt": "2026-11-29T01:49:31+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -17,7 +17,7 @@
   {
    "id": "11-tide",
    "status": "working",
-   "task": "tide-62 · แจกงาน",
+   "task": "tide-62 · รับงาน",
    "since": "2026-11-29T01:43:14+07:00",
    "model": "fable",
    "brief": "tide-62",
@@ -815,6 +815,20 @@
    "to": "",
    "brief": "",
    "title": "PR #45 ออฟฟิศ 3D · เปิด PR"
+  },
+  {
+   "ts": "2026-11-29T01:48:55+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T01:48:59+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "112-swell",
+   "brief": "tide-62"
   }
  ],
  "projects": [
@@ -1001,7 +1015,7 @@
    "qa": null,
    "status": "open",
    "since": "2026-11-28T22:20:02+07:00",
-   "updatedAt": "2026-11-29T01:47:26+07:00"
+   "updatedAt": "2026-11-29T01:48:59+07:00"
   },
   {
    "id": "tide-68",
