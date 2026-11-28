@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T06:31:33+07:00",
+ "updatedAt": "2026-11-29T06:33:21+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -16,9 +16,9 @@
   },
   {
    "id": "11-tide",
-   "status": "working",
+   "status": "idle",
    "task": "tide-68 · รับงาน",
-   "since": "2026-11-29T06:30:53+07:00",
+   "since": "2026-11-29T06:32:46+07:00",
    "model": "fable",
    "brief": "tide-68a",
    "engine": "claude"
@@ -827,34 +827,6 @@
    "brief": "tide-68"
   },
   {
-   "ts": "2026-11-29T06:02:42+07:00",
-   "kind": "hey",
-   "from": "10-monday",
-   "to": "11-tide",
-   "brief": ""
-  },
-  {
-   "ts": "2026-11-29T06:02:52+07:00",
-   "kind": "hey",
-   "from": "141-scout",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-11-29T06:02:56+07:00",
-   "kind": "hey",
-   "from": "141-scout",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-11-29T06:03:13+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "111-ripple",
-   "brief": ""
-  },
-  {
    "ts": "2026-11-29T06:03:17+07:00",
    "kind": "ack",
    "from": "11-tide",
@@ -873,6 +845,13 @@
    "kind": "hey",
    "from": "11-tide",
    "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T06:03:37+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "111-ripple",
    "brief": ""
   },
   {
