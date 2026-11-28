@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T06:14:49+07:00",
+ "updatedAt": "2026-11-29T06:16:03+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -25,9 +25,9 @@
   },
   {
    "id": "111-ripple",
-   "status": "idle",
+   "status": "working",
    "task": "tide-68 · รับงาน",
-   "since": "2026-11-29T06:13:01+07:00",
+   "since": "2026-11-29T06:16:03+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -42,9 +42,9 @@
   },
   {
    "id": "113-shore",
-   "status": "working",
+   "status": "idle",
    "task": "tide-68 · ตรวจผ่าน",
-   "since": "2026-11-29T06:13:35+07:00",
+   "since": "2026-11-29T06:16:03+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -1014,6 +1014,20 @@
    "from": "113-shore",
    "to": "11-tide",
    "brief": "tide-68"
+  },
+  {
+   "ts": "2026-11-29T06:15:33+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "111-ripple",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T06:15:37+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": ""
   }
  ],
  "projects": [
