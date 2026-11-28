@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T01:55:06+07:00",
+ "updatedAt": "2026-11-29T01:56:54+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "tide-66 · รับงาน",
-   "since": "2026-11-29T01:48:17+07:00",
+   "since": "2026-11-29T01:56:54+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -18,16 +18,16 @@
    "id": "11-tide",
    "status": "working",
    "task": "tide-62 · ส่ง PROGRESS",
-   "since": "2026-11-29T01:54:27+07:00",
+   "since": "2026-11-29T01:56:54+07:00",
    "model": "fable",
    "brief": "tide-62",
    "engine": "claude"
   },
   {
    "id": "111-ripple",
-   "status": "working",
+   "status": "idle",
    "task": "tide-68 · ส่ง PROGRESS",
-   "since": "2026-11-29T01:46:19+07:00",
+   "since": "2026-11-29T01:56:19+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -43,17 +43,18 @@
   {
    "id": "113-shore",
    "status": "working",
-   "task": "tide-68 · รับงาน",
+   "task": "tide-62 · ตรวจผ่าน",
    "since": "2026-11-29T01:55:06+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
   {
    "id": "12-beam",
-   "status": "idle",
+   "status": "working",
    "task": "tide-66 · ส่งงาน DONE",
-   "since": "2026-11-28T23:15:18+07:00",
+   "since": "2026-11-29T01:56:54+07:00",
    "model": "fable",
+   "brief": "beam-12",
    "engine": "claude"
   },
   {
@@ -927,6 +928,27 @@
    "from": "11-tide",
    "to": "10-monday",
    "brief": "tide-62"
+  },
+  {
+   "ts": "2026-11-29T01:56:30+07:00",
+   "kind": "qa-pass",
+   "from": "113-shore",
+   "to": "11-tide",
+   "brief": "tide-62"
+  },
+  {
+   "ts": "2026-11-29T01:56:39+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-11-29T01:56:50+07:00",
+   "kind": "hey",
+   "from": "10-monday",
+   "to": "12-beam",
+   "brief": ""
   }
  ],
  "projects": [
@@ -1098,6 +1120,17 @@
   }
  ],
  "briefs": [
+  {
+   "id": "beam-12",
+   "title": "beam-12",
+   "project": null,
+   "lead": "12-beam",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-11-29T01:56:50+07:00",
+   "updatedAt": "2026-11-29T01:56:50+07:00"
+  },
   {
    "id": "tide-62",
    "title": "tide-62",
