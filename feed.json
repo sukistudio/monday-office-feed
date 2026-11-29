@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-29T14:02:27+07:00",
+ "updatedAt": "2026-11-29T14:03:06+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -881,6 +881,13 @@
    "from": "113-shore",
    "to": "11-tide",
    "brief": "tide-68"
+  },
+  {
+   "ts": "2026-11-29T14:02:34+07:00",
+   "kind": "hey",
+   "from": "141-scout",
+   "to": "14-horizon",
+   "brief": ""
   }
  ],
  "projects": [
