@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-01T01:44:21+07:00",
+ "updatedAt": "2026-12-01T01:46:11+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -200,20 +200,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-11-29T01:45:50+07:00",
-   "kind": "brief",
-   "from": "11-tide",
-   "to": "111-ripple",
-   "brief": "tide-68"
-  },
-  {
-   "ts": "2026-11-29T01:46:06+07:00",
-   "kind": "ack",
-   "from": "113-shore",
-   "to": "11-tide",
-   "brief": "tide-68"
-  },
   {
    "ts": "2026-11-29T01:47:21+07:00",
    "kind": "brief",
@@ -697,7 +683,7 @@
    "assignees": [],
    "qa": "113-shore",
    "status": "open",
-   "since": "2026-11-29T01:45:50+07:00",
+   "since": "2026-11-29T01:46:11+07:00",
    "updatedAt": "2026-11-29T06:10:59+07:00"
   },
   {
@@ -725,7 +711,7 @@
    ],
    "qa": "113-shore",
    "status": "open",
-   "since": "2026-11-29T01:46:04+07:00",
+   "since": "2026-11-29T01:47:21+07:00",
    "updatedAt": "2026-11-29T02:11:19+07:00"
   },
   {
