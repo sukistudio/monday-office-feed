@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-01T01:43:40+07:00",
+ "updatedAt": "2026-12-01T01:44:21+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -200,13 +200,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-11-29T01:43:56+07:00",
-   "kind": "ack",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": "tide-66"
-  },
   {
    "ts": "2026-11-29T01:45:50+07:00",
    "kind": "brief",
@@ -736,6 +729,17 @@
    "updatedAt": "2026-11-29T02:11:19+07:00"
   },
   {
+   "id": "tide-66",
+   "title": "tide-66",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-11-29T01:57:06+07:00",
+   "updatedAt": "2026-11-29T01:57:06+07:00"
+  },
+  {
    "id": "beam-12",
    "title": "beam-12",
    "project": null,
@@ -745,28 +749,6 @@
    "status": "open",
    "since": "2026-11-29T01:56:50+07:00",
    "updatedAt": "2026-11-29T01:56:50+07:00"
-  },
-  {
-   "id": "tide-66",
-   "title": "tide-66",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-11-29T01:43:48+07:00",
-   "updatedAt": "2026-11-29T01:43:56+07:00"
-  },
-  {
-   "id": "tide-67",
-   "title": "tide-67",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-11-29T01:43:52+07:00",
-   "updatedAt": "2026-11-29T01:43:52+07:00"
   }
  ],
  "warnings": [
