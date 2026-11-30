@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-01T01:46:11+07:00",
+ "updatedAt": "2026-12-01T01:47:26+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -37,7 +37,6 @@
    "task": "tide-62 · ส่งงาน DONE",
    "since": "2026-11-29T01:55:06+07:00",
    "model": "opus",
-   "brief": "tide-62",
    "engine": "claude"
   },
   {
@@ -200,13 +199,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-11-29T01:47:21+07:00",
-   "kind": "brief",
-   "from": "11-tide",
-   "to": "112-swell",
-   "brief": "tide-62"
-  },
   {
    "ts": "2026-11-29T01:48:21+07:00",
    "kind": "pr-open",
@@ -683,7 +675,7 @@
    "assignees": [],
    "qa": "113-shore",
    "status": "open",
-   "since": "2026-11-29T01:46:11+07:00",
+   "since": "2026-11-29T01:53:58+07:00",
    "updatedAt": "2026-11-29T06:10:59+07:00"
   },
   {
@@ -703,15 +695,14 @@
    "project": null,
    "lead": "11-tide",
    "assignees": [
+    "142-chart",
     "15-atlas",
     "151-survey",
-    "152-hearth",
-    "142-chart",
-    "112-swell"
+    "152-hearth"
    ],
    "qa": "113-shore",
    "status": "open",
-   "since": "2026-11-29T01:47:21+07:00",
+   "since": "2026-11-29T01:47:34+07:00",
    "updatedAt": "2026-11-29T02:11:19+07:00"
   },
   {
