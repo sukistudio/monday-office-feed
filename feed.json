@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-30T23:57:43+07:00",
+ "updatedAt": "2026-11-30T23:59:33+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "tide-68 · รับงาน",
-   "since": "2026-11-30T22:24:31+07:00",
+   "since": "2026-11-30T23:59:33+07:00",
    "model": "fable",
    "engine": "claude"
   },
