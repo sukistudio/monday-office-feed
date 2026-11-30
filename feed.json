@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-01T01:38:13+07:00",
+ "updatedAt": "2026-12-01T01:42:25+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -682,6 +682,17 @@
  ],
  "briefs": [
   {
+   "id": "horizon-15",
+   "title": "horizon-15",
+   "project": null,
+   "lead": "14-horizon",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-11-29T22:26:43+07:00",
+   "updatedAt": "2026-11-29T22:26:43+07:00"
+  },
+  {
    "id": "tide-68a",
    "title": "tide-68a",
    "project": null,
@@ -763,17 +774,6 @@
    "status": "open",
    "since": "2026-11-29T01:43:52+07:00",
    "updatedAt": "2026-11-29T01:43:52+07:00"
-  },
-  {
-   "id": "horizon-15",
-   "title": "horizon-15",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-11-29T01:39:06+07:00",
-   "updatedAt": "2026-11-29T01:39:06+07:00"
   }
  ],
  "warnings": [
