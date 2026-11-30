@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-01T04:11:58+07:00",
+ "updatedAt": "2026-12-01T04:15:37+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -194,14 +194,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-11-29T04:15:10+07:00",
-   "kind": "pr-open",
-   "from": "",
-   "to": "",
-   "brief": "",
-   "title": "PR #46 ออฟฟิศ 3D · เปิด PR"
-  },
   {
    "ts": "2026-11-29T04:28:30+07:00",
    "kind": "progress",
