@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-01T06:11:37+07:00",
+ "updatedAt": "2026-12-01T06:13:28+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -26,7 +26,7 @@
   {
    "id": "111-ripple",
    "status": "idle",
-   "task": "tide-68 · รับงาน",
+   "task": "",
    "since": "2026-11-29T06:17:17+07:00",
    "model": "opus",
    "engine": "claude"
@@ -194,13 +194,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-11-29T06:13:24+07:00",
-   "kind": "ack",
-   "from": "111-ripple",
-   "to": "11-tide",
-   "brief": "tide-68"
-  },
   {
    "ts": "2026-11-29T06:14:47+07:00",
    "kind": "qa-pass",
@@ -486,21 +479,10 @@
    "project": null,
    "lead": "11-tide",
    "assignees": [],
-   "qa": "113-shore",
-   "status": "open",
-   "since": "2026-11-29T06:12:53+07:00",
-   "updatedAt": "2026-11-29T06:12:53+07:00"
-  },
-  {
-   "id": "tide-68a",
-   "title": "tide-68a",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-11-29T06:11:52+07:00",
-   "updatedAt": "2026-11-29T06:11:52+07:00"
+   "since": "2026-11-29T06:14:47+07:00",
+   "updatedAt": "2026-11-29T06:14:47+07:00"
   }
  ],
  "warnings": [
