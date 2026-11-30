@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-01T01:56:45+07:00",
+ "updatedAt": "2026-12-01T01:57:25+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -53,7 +53,6 @@
    "task": "",
    "since": "2026-11-29T01:58:13+07:00",
    "model": "fable",
-   "brief": "beam-12",
    "engine": "claude"
   },
   {
@@ -199,20 +198,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-11-29T01:57:02+07:00",
-   "kind": "done",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": "tide-62"
-  },
-  {
-   "ts": "2026-11-29T01:57:24+07:00",
-   "kind": "progress",
-   "from": "142-chart",
-   "to": "14-horizon",
-   "brief": ""
-  },
   {
    "ts": "2026-11-29T01:57:53+07:00",
    "kind": "ack",
@@ -611,7 +596,7 @@
    "assignees": [],
    "qa": "113-shore",
    "status": "open",
-   "since": "2026-11-29T01:57:20+07:00",
+   "since": "2026-11-29T01:58:58+07:00",
    "updatedAt": "2026-11-29T06:10:59+07:00"
   },
   {
@@ -636,32 +621,10 @@
     "151-survey",
     "152-hearth"
    ],
-   "qa": "113-shore",
+   "qa": null,
    "status": "open",
-   "since": "2026-11-29T01:57:02+07:00",
+   "since": "2026-11-29T02:03:37+07:00",
    "updatedAt": "2026-11-29T02:11:19+07:00"
-  },
-  {
-   "id": "tide-66",
-   "title": "tide-66",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-11-29T01:57:06+07:00",
-   "updatedAt": "2026-11-29T01:57:06+07:00"
-  },
-  {
-   "id": "beam-12",
-   "title": "beam-12",
-   "project": null,
-   "lead": "12-beam",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-11-29T01:56:50+07:00",
-   "updatedAt": "2026-11-29T01:56:50+07:00"
   }
  ],
  "warnings": [
