@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-01T02:11:31+07:00",
+ "updatedAt": "2026-12-01T02:12:11+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -194,14 +194,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-11-29T02:12:07+07:00",
-   "kind": "merged",
-   "from": "",
-   "to": "",
-   "brief": "",
-   "title": "PR #45 ออฟฟิศ 3D · MERGED"
-  },
   {
    "ts": "2026-11-29T02:14:05+07:00",
    "kind": "ack",
@@ -565,8 +557,8 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-11-29T02:11:52+07:00",
-   "updatedAt": "2026-11-29T02:11:52+07:00"
+   "since": "2026-11-29T02:12:45+07:00",
+   "updatedAt": "2026-11-29T02:12:45+07:00"
   }
  ],
  "warnings": [
