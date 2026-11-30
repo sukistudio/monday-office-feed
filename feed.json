@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-11-30T23:12:18+07:00",
+ "updatedAt": "2026-11-30T23:13:33+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -60,7 +60,7 @@
   {
    "id": "121-glow",
    "status": "idle",
-   "task": "tide-66 · ส่งงาน DONE",
+   "task": "",
    "since": "2026-11-28T23:14:39+07:00",
    "model": "opus",
    "engine": "claude"
@@ -200,13 +200,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-11-28T23:13:24+07:00",
-   "kind": "done",
-   "from": "121-glow",
-   "to": "12-beam",
-   "brief": "tide-66"
-  },
   {
    "ts": "2026-11-28T23:14:04+07:00",
    "kind": "done",
@@ -841,7 +834,7 @@
    "assignees": [],
    "qa": "113-shore",
    "status": "open",
-   "since": "2026-11-28T23:13:24+07:00",
+   "since": "2026-11-28T23:14:04+07:00",
    "updatedAt": "2026-11-29T01:43:56+07:00"
   },
   {
