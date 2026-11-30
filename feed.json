@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-01T02:12:11+07:00",
+ "updatedAt": "2026-12-01T02:14:40+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -131,7 +131,7 @@
   {
    "id": "15-atlas",
    "status": "idle",
-   "task": "รับงาน",
+   "task": "",
    "since": "2026-11-30T14:01:30+07:00",
    "model": "fable",
    "engine": "claude"
@@ -194,13 +194,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-11-29T02:14:05+07:00",
-   "kind": "ack",
-   "from": "15-atlas",
-   "to": "10-monday",
-   "brief": ""
-  },
   {
    "ts": "2026-11-29T04:15:10+07:00",
    "kind": "pr-open",
@@ -548,17 +541,6 @@
    "status": "open",
    "since": "2026-11-29T06:09:08+07:00",
    "updatedAt": "2026-11-29T06:09:08+07:00"
-  },
-  {
-   "id": "tide-62",
-   "title": "tide-62",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-11-29T02:12:45+07:00",
-   "updatedAt": "2026-11-29T02:12:45+07:00"
   }
  ],
  "warnings": [
