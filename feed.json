@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-02T00:41:26+07:00",
+ "updatedAt": "2026-12-02T00:45:36+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -278,32 +278,11 @@
    "brief": "horizon-15"
   },
   {
-   "ts": "2026-12-02T00:11:33+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-02T00:11:45+07:00",
    "kind": "progress",
    "from": "14-horizon",
    "to": "10-monday",
    "brief": "horizon-16"
-  },
-  {
-   "ts": "2026-12-02T00:12:18+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-02T00:12:59+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": ""
   },
   {
    "ts": "2026-12-02T00:15:09+07:00",
@@ -320,39 +299,11 @@
    "brief": "tide-69"
   },
   {
-   "ts": "2026-12-02T00:15:14+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-02T00:15:14+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-02T00:15:19+07:00",
    "kind": "ack",
    "from": "14-horizon",
    "to": "10-monday",
    "brief": "horizon-17"
-  },
-  {
-   "ts": "2026-12-02T00:15:19+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "113-shore",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-02T00:15:20+07:00",
-   "kind": "hey",
-   "from": "112-swell",
-   "to": "11-tide",
-   "brief": ""
   },
   {
    "ts": "2026-12-02T00:15:27+07:00",
@@ -383,6 +334,13 @@
    "brief": ""
   },
   {
+   "ts": "2026-12-02T00:16:06+07:00",
+   "kind": "hey",
+   "from": "112-swell",
+   "to": "11-tide",
+   "brief": ""
+  },
+  {
    "ts": "2026-12-02T00:16:10+07:00",
    "kind": "hey",
    "from": "143-sextant",
@@ -404,14 +362,7 @@
    "brief": "tide-69"
   },
   {
-   "ts": "2026-12-02T00:17:44+07:00",
-   "kind": "hey",
-   "from": "112-swell",
-   "to": "11-tide",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-02T00:17:56+07:00",
+   "ts": "2026-12-02T00:17:07+07:00",
    "kind": "hey",
    "from": "11-tide",
    "to": "10-monday",
