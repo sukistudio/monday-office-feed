@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-01T22:11:04+07:00",
+ "updatedAt": "2026-12-01T22:13:29+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -105,17 +105,17 @@
   },
   {
    "id": "141-scout",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-01T22:11:04+07:00",
+   "since": "2026-12-01T22:13:29+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
   {
    "id": "142-chart",
-   "status": "idle",
+   "status": "working",
    "task": "ส่งงาน DONE",
-   "since": "2026-12-01T22:11:04+07:00",
+   "since": "2026-12-01T22:13:29+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -296,6 +296,13 @@
    "kind": "hey",
    "from": "141-scout",
    "to": "142-chart",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-01T22:13:28+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "141-scout",
    "brief": ""
   }
  ],
