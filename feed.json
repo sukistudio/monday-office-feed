@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-02T06:05:18+07:00",
+ "updatedAt": "2026-12-02T06:07:08+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -98,7 +98,7 @@
    "id": "14-horizon",
    "status": "working",
    "task": "horizon-17 · รับงาน",
-   "since": "2026-12-02T06:03:29+07:00",
+   "since": "2026-12-02T06:07:08+07:00",
    "model": "fable",
    "brief": "horizon-17",
    "engine": "claude"
@@ -484,6 +484,13 @@
    "ts": "2026-12-02T06:03:18+07:00",
    "kind": "hey",
    "from": "141-scout",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T06:06:52+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
    "to": "14-horizon",
    "brief": ""
   }
