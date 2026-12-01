@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-01T22:20:55+07:00",
+ "updatedAt": "2026-12-01T22:22:11+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -96,9 +96,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "idle",
+   "status": "working",
    "task": "horizon-16 · ส่ง PROGRESS",
-   "since": "2026-12-01T22:15:26+07:00",
+   "since": "2026-12-01T22:22:11+07:00",
    "model": "fable",
    "brief": "horizon-16",
    "engine": "claude"
@@ -193,13 +193,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-11-29T22:22:04+07:00",
-   "kind": "ack",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
   {
    "ts": "2026-11-30T14:05:23+07:00",
    "kind": "ack",
