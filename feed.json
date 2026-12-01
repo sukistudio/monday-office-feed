@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-01T22:16:01+07:00",
+ "updatedAt": "2026-12-01T22:16:41+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -193,20 +193,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-11-29T22:16:27+07:00",
-   "kind": "done",
-   "from": "142-chart",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-11-29T22:16:31+07:00",
-   "kind": "done",
-   "from": "142-chart",
-   "to": "14-horizon",
-   "brief": ""
-  },
   {
    "ts": "2026-11-29T22:22:04+07:00",
    "kind": "ack",
