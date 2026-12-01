@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-02T00:45:36+07:00",
+ "updatedAt": "2026-12-02T00:49:49+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -327,27 +327,6 @@
    "brief": "horizon-16"
   },
   {
-   "ts": "2026-12-02T00:16:03+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "112-swell",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-02T00:16:06+07:00",
-   "kind": "hey",
-   "from": "112-swell",
-   "to": "11-tide",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-02T00:16:10+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-02T00:16:17+07:00",
    "kind": "ack",
    "from": "11-tide",
@@ -362,32 +341,11 @@
    "brief": "tide-69"
   },
   {
-   "ts": "2026-12-02T00:17:07+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-02T00:18:40+07:00",
    "kind": "progress",
    "from": "112-swell",
    "to": "11-tide",
    "brief": "tide-69"
-  },
-  {
-   "ts": "2026-12-02T00:18:50+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-02T00:19:35+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
   },
   {
    "ts": "2026-12-02T00:19:54+07:00",
