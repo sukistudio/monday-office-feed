@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-02T00:24:13+07:00",
+ "updatedAt": "2026-12-02T00:24:54+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -123,9 +123,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-02T00:23:02+07:00",
+   "since": "2026-12-02T00:24:54+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -530,6 +530,20 @@
    "from": "11-tide",
    "to": "112-swell",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-02T00:24:20+07:00",
+   "kind": "progress",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": "tide-69"
+  },
+  {
+   "ts": "2026-12-02T00:24:43+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
   }
  ],
  "projects": [
@@ -702,17 +716,6 @@
  ],
  "briefs": [
   {
-   "id": "horizon-16",
-   "title": "horizon-16",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "done",
-   "since": "2026-12-01T15:53:44+07:00",
-   "updatedAt": "2026-12-02T00:21:08+07:00"
-  },
-  {
    "id": "tide-69",
    "title": "tide-69",
    "project": null,
@@ -723,7 +726,18 @@
    "qa": "113-shore",
    "status": "progress",
    "since": "2026-12-02T00:15:09+07:00",
-   "updatedAt": "2026-12-02T00:20:05+07:00"
+   "updatedAt": "2026-12-02T00:24:20+07:00"
+  },
+  {
+   "id": "horizon-16",
+   "title": "horizon-16",
+   "project": null,
+   "lead": "14-horizon",
+   "assignees": [],
+   "qa": null,
+   "status": "done",
+   "since": "2026-12-01T15:53:44+07:00",
+   "updatedAt": "2026-12-02T00:21:08+07:00"
   },
   {
    "id": "horizon-17",
