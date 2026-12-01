@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-01T22:22:11+07:00",
+ "updatedAt": "2026-12-01T22:22:53+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -114,7 +114,7 @@
   {
    "id": "142-chart",
    "status": "working",
-   "task": "ส่งงาน DONE",
+   "task": "ส่ง PROGRESS",
    "since": "2026-12-01T22:13:29+07:00",
    "model": "opus",
    "engine": "claude"
@@ -301,6 +301,13 @@
   {
    "ts": "2026-12-01T22:13:43+07:00",
    "kind": "hey",
+   "from": "142-chart",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-01T22:22:15+07:00",
+   "kind": "progress",
    "from": "142-chart",
    "to": "14-horizon",
    "brief": ""
