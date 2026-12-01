@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-02T00:30:10+07:00",
+ "updatedAt": "2026-12-02T00:30:50+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -43,7 +43,7 @@
   {
    "id": "113-shore",
    "status": "working",
-   "task": "tide-69 · รับงาน",
+   "task": "tide-69 · ตรวจผ่าน",
    "since": "2026-12-02T00:29:30+07:00",
    "model": "sonnet",
    "engine": "claude"
@@ -649,6 +649,34 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": "horizon-17"
+  },
+  {
+   "ts": "2026-12-02T00:30:14+07:00",
+   "kind": "qa-pass",
+   "from": "113-shore",
+   "to": "11-tide",
+   "brief": "tide-69"
+  },
+  {
+   "ts": "2026-12-02T00:30:24+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T00:30:25+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T00:30:49+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
   }
  ],
  "projects": [
