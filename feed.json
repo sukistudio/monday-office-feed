@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-02T00:15:16+07:00",
+ "updatedAt": "2026-12-02T00:15:55+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
@@ -17,7 +17,7 @@
   {
    "id": "11-tide",
    "status": "working",
-   "task": "tide-69 · แจกงาน",
+   "task": "horizon-16 · รับงาน",
    "since": "2026-12-02T00:14:02+07:00",
    "model": "fable",
    "brief": "tide-69",
@@ -43,7 +43,7 @@
   {
    "id": "113-shore",
    "status": "idle",
-   "task": "",
+   "task": "tide-69 · รับงาน",
    "since": "2026-11-29T06:16:03+07:00",
    "model": "sonnet",
    "engine": "claude"
@@ -99,7 +99,7 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "horizon-16 · ส่งงาน DONE",
+   "task": "horizon-17 · รับงาน",
    "since": "2026-12-02T00:07:52+07:00",
    "model": "fable",
    "brief": "horizon-17",
@@ -348,6 +348,48 @@
    "from": "14-horizon",
    "to": "143-sextant",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-02T00:15:19+07:00",
+   "kind": "ack",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": "horizon-17"
+  },
+  {
+   "ts": "2026-12-02T00:15:19+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "113-shore",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T00:15:20+07:00",
+   "kind": "hey",
+   "from": "112-swell",
+   "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T00:15:27+07:00",
+   "kind": "ack",
+   "from": "113-shore",
+   "to": "11-tide",
+   "brief": "tide-69"
+  },
+  {
+   "ts": "2026-12-02T00:15:45+07:00",
+   "kind": "done",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": "horizon-16"
+  },
+  {
+   "ts": "2026-12-02T00:15:49+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "112-swell",
+   "brief": "horizon-16"
   }
  ],
  "projects": [
@@ -520,6 +562,17 @@
  ],
  "briefs": [
   {
+   "id": "horizon-17",
+   "title": "horizon-17",
+   "project": null,
+   "lead": "14-horizon",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-02T00:12:59+07:00",
+   "updatedAt": "2026-12-02T00:15:19+07:00"
+  },
+  {
    "id": "tide-69",
    "title": "tide-69",
    "project": null,
@@ -527,7 +580,7 @@
    "assignees": [
     "112-swell"
    ],
-   "qa": null,
+   "qa": "113-shore",
    "status": "open",
    "since": "2026-12-02T00:15:09+07:00",
    "updatedAt": "2026-12-02T00:15:14+07:00"
@@ -542,17 +595,6 @@
    "status": "done",
    "since": "2026-12-01T15:53:44+07:00",
    "updatedAt": "2026-12-02T00:15:09+07:00"
-  },
-  {
-   "id": "horizon-17",
-   "title": "horizon-17",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-02T00:12:59+07:00",
-   "updatedAt": "2026-12-02T00:12:59+07:00"
   },
   {
    "id": "horizon-15",
