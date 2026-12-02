@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-02T16:21:04+07:00",
+ "updatedAt": "2026-12-02T16:21:44+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-02T16:16:20+07:00",
+   "since": "2026-12-02T16:21:44+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -43,9 +43,9 @@
   },
   {
    "id": "113-shore",
-   "status": "idle",
+   "status": "working",
    "task": "tide-70 · ตรวจผ่าน",
-   "since": "2026-12-02T16:14:30+07:00",
+   "since": "2026-12-02T16:21:44+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -804,6 +804,20 @@
    "from": "112-swell",
    "to": "11-tide",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-02T16:21:36+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "113-shore",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T16:21:40+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "112-swell",
+   "brief": "tide-70"
   }
  ],
  "projects": [
@@ -986,7 +1000,7 @@
    "qa": "113-shore",
    "status": "open",
    "since": "2026-12-02T16:00:38+07:00",
-   "updatedAt": "2026-12-02T16:15:18+07:00"
+   "updatedAt": "2026-12-02T16:21:40+07:00"
   },
   {
    "id": "tide-68b",
