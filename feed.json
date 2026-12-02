@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-02T16:01:47+07:00",
+ "updatedAt": "2026-12-02T16:03:01+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-02T16:01:07+07:00",
+   "since": "2026-12-02T16:02:27+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -26,7 +26,7 @@
   {
    "id": "111-ripple",
    "status": "working",
-   "task": "",
+   "task": "tide-68b · ส่ง PROGRESS",
    "since": "2026-12-02T16:01:07+07:00",
    "model": "opus",
    "brief": "tide-68b",
@@ -43,9 +43,9 @@
   },
   {
    "id": "113-shore",
-   "status": "idle",
+   "status": "working",
    "task": "tide-69 · ตรวจผ่าน",
-   "since": "2026-12-02T00:34:01+07:00",
+   "since": "2026-12-02T16:03:01+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -124,9 +124,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-02T16:01:47+07:00",
+   "since": "2026-12-02T16:03:01+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -559,6 +559,27 @@
    "from": "14-horizon",
    "to": "143-sextant",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-02T16:02:20+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T16:02:44+07:00",
+   "kind": "done",
+   "from": "111-ripple",
+   "to": "113-shore",
+   "brief": "tide-68b"
+  },
+  {
+   "ts": "2026-12-02T16:02:48+07:00",
+   "kind": "progress",
+   "from": "111-ripple",
+   "to": "11-tide",
+   "brief": "tide-68b"
   }
  ],
  "projects": [
