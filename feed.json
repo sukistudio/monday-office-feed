@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-02T16:43:52+07:00",
+ "updatedAt": "2026-12-02T16:48:01+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -610,25 +610,11 @@
    "brief": "tide-70"
   },
   {
-   "ts": "2026-12-02T16:15:14+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "112-swell",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-02T16:15:18+07:00",
    "kind": "ack",
    "from": "11-tide",
    "to": "113-shore",
    "brief": "tide-70"
-  },
-  {
-   "ts": "2026-12-02T16:15:23+07:00",
-   "kind": "hey",
-   "from": "112-swell",
-   "to": "11-tide",
-   "brief": ""
   },
   {
    "ts": "2026-12-02T16:20:38+07:00",
