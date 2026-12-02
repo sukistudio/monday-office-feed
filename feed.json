@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-02T22:21:07+07:00",
+ "updatedAt": "2026-12-02T22:23:33+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -116,9 +116,9 @@
   },
   {
    "id": "142-chart",
-   "status": "working",
+   "status": "idle",
    "task": "ส่งงาน DONE",
-   "since": "2026-12-02T22:13:05+07:00",
+   "since": "2026-12-02T22:21:47+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -985,7 +985,7 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-11-30T22:22:56+07:00",
+   "since": "2026-12-01T22:13:33+07:00",
    "updatedAt": "2026-12-01T22:28:52+07:00"
   }
  ],
