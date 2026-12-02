@@ -1,41 +1,44 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-02T15:58:41+07:00",
+ "updatedAt": "2026-12-02T16:01:07+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-02T15:56:13+07:00",
+   "since": "2026-12-02T16:01:07+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
    "status": "working",
-   "task": "tide-69 · ส่งงาน DONE",
+   "task": "tide-62 · รับงาน",
    "since": "2026-12-02T15:53:13+07:00",
    "model": "fable",
+   "brief": "tide-62",
    "engine": "claude"
   },
   {
    "id": "111-ripple",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-11-29T06:17:17+07:00",
+   "since": "2026-12-02T16:01:07+07:00",
    "model": "opus",
+   "brief": "tide-68b",
    "engine": "claude"
   },
   {
    "id": "112-swell",
-   "status": "idle",
+   "status": "working",
    "task": "tide-69 · ส่ง PROGRESS",
-   "since": "2026-12-02T00:30:10+07:00",
+   "since": "2026-12-02T16:01:07+07:00",
    "model": "opus",
+   "brief": "tide-70",
    "engine": "claude"
   },
   {
@@ -500,6 +503,55 @@
    "from": "143-sextant",
    "to": "14-horizon",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-02T16:00:34+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T16:00:42+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": "tide-62"
+  },
+  {
+   "ts": "2026-12-02T16:00:47+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "111-ripple",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T16:00:51+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "112-swell",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T16:00:55+07:00",
+   "kind": "hey",
+   "from": "111-ripple",
+   "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T16:00:56+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "113-shore",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T16:01:02+07:00",
+   "kind": "hey",
+   "from": "112-swell",
+   "to": "11-tide",
+   "brief": ""
   }
  ],
  "projects": [
@@ -671,6 +723,43 @@
   }
  ],
  "briefs": [
+  {
+   "id": "tide-62",
+   "title": "tide-62",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-02T16:00:42+07:00",
+   "updatedAt": "2026-12-02T16:00:42+07:00"
+  },
+  {
+   "id": "tide-70",
+   "title": "tide-70",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [
+    "112-swell"
+   ],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-02T16:00:38+07:00",
+   "updatedAt": "2026-12-02T16:00:38+07:00"
+  },
+  {
+   "id": "tide-68b",
+   "title": "tide-68b",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [
+    "111-ripple"
+   ],
+   "qa": "113-shore",
+   "status": "open",
+   "since": "2026-12-02T16:00:34+07:00",
+   "updatedAt": "2026-12-02T16:00:34+07:00"
+  },
   {
    "id": "horizon-17",
    "title": "horizon-17",
