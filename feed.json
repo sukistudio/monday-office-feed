@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-02T15:53:13+07:00",
+ "updatedAt": "2026-12-02T15:56:13+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-02T15:50:48+07:00",
+   "since": "2026-12-02T15:56:13+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -121,9 +121,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-02T06:11:33+07:00",
+   "since": "2026-12-02T15:56:13+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -478,6 +478,20 @@
    "kind": "ack",
    "from": "14-horizon",
    "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T15:55:58+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T15:56:03+07:00",
+   "kind": "ack",
+   "from": "14-horizon",
+   "to": "10-monday",
    "brief": ""
   }
  ],
