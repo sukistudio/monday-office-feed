@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-02T16:18:05+07:00",
+ "updatedAt": "2026-12-02T16:21:04+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -16,9 +16,9 @@
   },
   {
    "id": "11-tide",
-   "status": "idle",
+   "status": "working",
    "task": "tide-70 · รับงาน",
-   "since": "2026-12-02T16:17:30+07:00",
+   "since": "2026-12-02T16:21:04+07:00",
    "model": "fable",
    "brief": "tide-70",
    "engine": "claude"
@@ -793,6 +793,13 @@
   },
   {
    "ts": "2026-12-02T16:15:23+07:00",
+   "kind": "hey",
+   "from": "112-swell",
+   "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T16:20:38+07:00",
    "kind": "hey",
    "from": "112-swell",
    "to": "11-tide",
