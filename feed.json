@@ -1,33 +1,33 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-02T16:03:01+07:00",
+ "updatedAt": "2026-12-02T16:04:16+07:00",
  "pending": 15,
  "pendingNow": 10,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-02T16:02:27+07:00",
+   "since": "2026-12-02T16:04:16+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
    "status": "working",
-   "task": "tide-62 · รับงาน",
+   "task": "tide-68b · ส่ง PROGRESS",
    "since": "2026-12-02T15:53:13+07:00",
    "model": "fable",
-   "brief": "tide-62",
+   "brief": "tide-68b",
    "engine": "claude"
   },
   {
    "id": "111-ripple",
-   "status": "working",
+   "status": "idle",
    "task": "tide-68b · ส่ง PROGRESS",
-   "since": "2026-12-02T16:01:07+07:00",
+   "since": "2026-12-02T16:03:41+07:00",
    "model": "opus",
    "brief": "tide-68b",
    "engine": "claude"
@@ -580,6 +580,27 @@
    "from": "111-ripple",
    "to": "11-tide",
    "brief": "tide-68b"
+  },
+  {
+   "ts": "2026-12-02T16:03:47+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T16:03:51+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-02T16:03:58+07:00",
+   "kind": "progress",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": "tide-68b"
   }
  ],
  "projects": [
@@ -752,6 +773,19 @@
  ],
  "briefs": [
   {
+   "id": "tide-68b",
+   "title": "tide-68b",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [
+    "111-ripple"
+   ],
+   "qa": "113-shore",
+   "status": "progress",
+   "since": "2026-12-02T16:00:34+07:00",
+   "updatedAt": "2026-12-02T16:03:58+07:00"
+  },
+  {
    "id": "tide-62",
    "title": "tide-62",
    "project": null,
@@ -774,19 +808,6 @@
    "status": "open",
    "since": "2026-12-02T16:00:38+07:00",
    "updatedAt": "2026-12-02T16:00:38+07:00"
-  },
-  {
-   "id": "tide-68b",
-   "title": "tide-68b",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [
-    "111-ripple"
-   ],
-   "qa": "113-shore",
-   "status": "open",
-   "since": "2026-12-02T16:00:34+07:00",
-   "updatedAt": "2026-12-02T16:00:34+07:00"
   },
   {
    "id": "horizon-17",
