@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-04T16:07:46+07:00",
+ "updatedAt": "2026-12-04T16:08:25+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -25,9 +25,9 @@
   },
   {
    "id": "111-ripple",
-   "status": "working",
+   "status": "idle",
    "task": "tide-71 · ส่งงาน DONE",
-   "since": "2026-12-04T16:05:57+07:00",
+   "since": "2026-12-04T16:08:25+07:00",
    "model": "opus",
    "brief": "tide-71",
    "engine": "claude"
@@ -196,13 +196,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-02T16:07:54+07:00",
-   "kind": "done",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": "tide-68b"
-  },
   {
    "ts": "2026-12-02T16:08:52+07:00",
    "kind": "progress",
@@ -580,27 +573,6 @@
    "from": "11-tide",
    "to": "10-monday",
    "brief": "tide-71"
-  },
-  {
-   "ts": "2026-12-04T15:37:53+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-04T15:37:54+07:00",
-   "kind": "hey",
-   "from": "112-swell",
-   "to": "113-shore",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-04T15:38:02+07:00",
-   "kind": "hey",
-   "from": "112-swell",
-   "to": "11-tide",
-   "brief": ""
   },
   {
    "ts": "2026-12-04T15:38:19+07:00",
@@ -1000,6 +972,13 @@
    "from": "111-ripple",
    "to": "11-tide",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-04T16:08:12+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
+   "brief": ""
   }
  ],
  "projects": [
@@ -1247,7 +1226,7 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-02T16:07:54+07:00",
+   "since": "2026-12-02T16:09:32+07:00",
    "updatedAt": "2026-12-02T16:11:00+07:00"
   }
  ],
