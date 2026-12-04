@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-04T22:19:08+07:00",
+ "updatedAt": "2026-12-04T22:20:58+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -99,9 +99,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "idle",
+   "status": "working",
    "task": "horizon-18 · ส่ง PROGRESS",
-   "since": "2026-12-04T22:09:02+07:00",
+   "since": "2026-12-04T22:20:58+07:00",
    "model": "fable",
    "brief": "horizon-18",
    "engine": "claude"
@@ -196,13 +196,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-02T22:20:36+07:00",
-   "kind": "done",
-   "from": "142-chart",
-   "to": "14-horizon",
-   "brief": ""
-  },
   {
    "ts": "2026-12-02T22:27:54+07:00",
    "kind": "ack",
