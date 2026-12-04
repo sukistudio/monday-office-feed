@@ -1,33 +1,33 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-04T15:36:05+07:00",
+ "updatedAt": "2026-12-04T15:37:19+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-04T15:32:52+07:00",
+   "since": "2026-12-04T15:37:19+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
    "status": "working",
-   "task": "tide-71 · รับงาน",
+   "task": "tide-71 · ส่งงาน DONE",
    "since": "2026-12-04T15:30:55+07:00",
    "model": "fable",
-   "brief": "tide-71",
+   "brief": "tide-70",
    "engine": "claude"
   },
   {
    "id": "111-ripple",
-   "status": "working",
+   "status": "idle",
    "task": "tide-71 · ส่งงาน DONE",
-   "since": "2026-12-04T15:33:28+07:00",
+   "since": "2026-12-04T15:36:45+07:00",
    "model": "opus",
    "brief": "tide-68b",
    "engine": "claude"
@@ -847,6 +847,13 @@
    "from": "11-tide",
    "to": "111-ripple",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-04T15:37:00+07:00",
+   "kind": "done",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": "tide-71"
   }
  ],
  "projects": [
@@ -1025,9 +1032,9 @@
    "lead": "11-tide",
    "assignees": [],
    "qa": "113-shore",
-   "status": "open",
+   "status": "done",
    "since": "2026-12-04T15:13:56+07:00",
-   "updatedAt": "2026-12-04T15:31:17+07:00"
+   "updatedAt": "2026-12-04T15:37:00+07:00"
   },
   {
    "id": "tide-70",
