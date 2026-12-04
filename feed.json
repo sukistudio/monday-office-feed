@@ -1,24 +1,24 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-04T16:11:04+07:00",
+ "updatedAt": "2026-12-04T16:11:44+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-04T16:10:24+07:00",
+   "since": "2026-12-04T16:11:44+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
-   "status": "working",
+   "status": "idle",
    "task": "tide-71 · รับงาน",
-   "since": "2026-12-04T15:57:33+07:00",
+   "since": "2026-12-04T16:11:44+07:00",
    "model": "fable",
    "brief": "tide-71",
    "engine": "claude"
@@ -196,13 +196,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-02T16:11:36+07:00",
-   "kind": "progress",
-   "from": "112-swell",
-   "to": "11-tide",
-   "brief": "tide-70"
-  },
   {
    "ts": "2026-12-02T16:13:22+07:00",
    "kind": "qa-pass",
@@ -1168,7 +1161,7 @@
    "assignees": [],
    "qa": "113-shore",
    "status": "open",
-   "since": "2026-12-02T16:11:36+07:00",
+   "since": "2026-12-02T16:11:49+07:00",
    "updatedAt": "2026-12-04T16:03:05+07:00"
   },
   {
