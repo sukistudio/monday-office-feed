@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-04T16:25:40+07:00",
+ "updatedAt": "2026-12-04T16:26:20+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -196,13 +196,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-02T16:26:07+07:00",
-   "kind": "progress",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": "tide-70"
-  },
   {
    "ts": "2026-12-02T16:29:21+07:00",
    "kind": "ack",
@@ -498,13 +491,6 @@
    "brief": "horizon-18"
   },
   {
-   "ts": "2026-12-04T15:55:44+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "141-scout",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-04T15:55:45+07:00",
    "kind": "done",
    "from": "111-ripple",
@@ -512,25 +498,11 @@
    "brief": "tide-71"
   },
   {
-   "ts": "2026-12-04T15:55:49+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-04T15:55:50+07:00",
    "kind": "done",
    "from": "111-ripple",
    "to": "11-tide",
    "brief": "tide-71"
-  },
-  {
-   "ts": "2026-12-04T15:56:09+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "141-scout",
-   "brief": ""
   },
   {
    "ts": "2026-12-04T15:56:35+07:00",
@@ -1056,7 +1028,7 @@
    "assignees": [],
    "qa": "113-shore",
    "status": "open",
-   "since": "2026-12-02T16:26:03+07:00",
+   "since": "2026-12-02T16:28:18+07:00",
    "updatedAt": "2026-12-04T16:03:05+07:00"
   },
   {
