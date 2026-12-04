@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-05T01:45:54+07:00",
+ "updatedAt": "2026-12-05T01:47:10+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -16,9 +16,9 @@
   },
   {
    "id": "11-tide",
-   "status": "idle",
+   "status": "working",
    "task": "tide-71 · รับงาน",
-   "since": "2026-12-04T16:11:44+07:00",
+   "since": "2026-12-05T01:46:35+07:00",
    "model": "fable",
    "brief": "tide-71",
    "engine": "claude"
@@ -26,7 +26,7 @@
   {
    "id": "111-ripple",
    "status": "idle",
-   "task": "tide-71 · ส่งงาน DONE",
+   "task": "รับงาน",
    "since": "2026-12-04T16:08:25+07:00",
    "model": "opus",
    "brief": "tide-71",
@@ -50,42 +50,42 @@
   },
   {
    "id": "12-beam",
-   "status": "idle",
-   "task": "tide-71 · ส่งงาน DONE",
-   "since": "2026-12-04T15:32:52+07:00",
+   "status": "working",
+   "task": "รับงาน",
+   "since": "2026-12-05T01:46:35+07:00",
    "model": "fable",
    "brief": "beam-12",
    "engine": "claude"
   },
   {
    "id": "121-glow",
-   "status": "idle",
+   "status": "working",
    "task": "tide-71 · ส่งงาน DONE",
-   "since": "2026-12-04T15:32:13+07:00",
+   "since": "2026-12-05T01:47:10+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "123-pulse",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-11-24T15:53:35+07:00",
+   "since": "2026-12-05T01:47:10+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
   {
    "id": "13-harbor",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-11-24T15:53:35+07:00",
+   "since": "2026-12-05T01:46:35+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "131-ledger",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-11-24T15:53:35+07:00",
+   "since": "2026-12-05T01:47:10+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -99,9 +99,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "idle",
+   "status": "working",
    "task": "horizon-18 · ส่ง PROGRESS",
-   "since": "2026-12-04T22:22:17+07:00",
+   "since": "2026-12-05T01:46:35+07:00",
    "model": "fable",
    "brief": "horizon-18",
    "engine": "claude"
@@ -132,9 +132,9 @@
   },
   {
    "id": "15-atlas",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-04T14:01:37+07:00",
+   "since": "2026-12-05T01:46:35+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -148,9 +148,9 @@
   },
   {
    "id": "152-hearth",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-11-24T15:53:35+07:00",
+   "since": "2026-12-05T01:47:10+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -566,6 +566,83 @@
    "from": "11-tide",
    "to": "113-shore",
    "brief": "tide-71"
+  },
+  {
+   "ts": "2026-12-05T01:46:47+07:00",
+   "kind": "hey",
+   "from": "13-harbor",
+   "to": "131-ledger",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-05T01:46:52+07:00",
+   "kind": "hey",
+   "from": "13-harbor",
+   "to": "133-lantern",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-05T01:46:54+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "111-ripple",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-05T01:46:58+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-05T01:46:59+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "112-swell",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-05T01:47:00+07:00",
+   "kind": "ack",
+   "from": "111-ripple",
+   "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-05T01:47:02+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "123-pulse",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-05T01:47:03+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "113-shore",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-05T01:47:06+07:00",
+   "kind": "hey",
+   "from": "15-atlas",
+   "to": "151-survey",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-05T01:47:07+07:00",
+   "kind": "ack",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-05T01:47:10+07:00",
+   "kind": "hey",
+   "from": "15-atlas",
+   "to": "152-hearth",
+   "brief": ""
   }
  ],
  "projects": [
