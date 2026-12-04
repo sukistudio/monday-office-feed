@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-04T16:15:22+07:00",
+ "updatedAt": "2026-12-04T16:19:30+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -1140,7 +1140,7 @@
    "assignees": [],
    "qa": "113-shore",
    "status": "open",
-   "since": "2026-12-02T16:15:23+07:00",
+   "since": "2026-12-02T16:20:38+07:00",
    "updatedAt": "2026-12-04T16:03:05+07:00"
   },
   {
