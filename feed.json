@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-04T16:24:59+07:00",
+ "updatedAt": "2026-12-04T16:25:40+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -35,7 +35,7 @@
   {
    "id": "112-swell",
    "status": "idle",
-   "task": "tide-70 · ส่ง PROGRESS",
+   "task": "",
    "since": "2026-12-04T16:03:23+07:00",
    "model": "opus",
    "engine": "claude"
@@ -196,13 +196,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-02T16:25:13+07:00",
-   "kind": "progress",
-   "from": "112-swell",
-   "to": "11-tide",
-   "brief": "tide-70"
-  },
   {
    "ts": "2026-12-02T16:26:07+07:00",
    "kind": "progress",
@@ -498,13 +491,6 @@
    "brief": "tide-70"
   },
   {
-   "ts": "2026-12-04T15:55:04+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "141-scout",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-04T15:55:08+07:00",
    "kind": "ack",
    "from": "14-horizon",
@@ -538,6 +524,13 @@
    "from": "111-ripple",
    "to": "11-tide",
    "brief": "tide-71"
+  },
+  {
+   "ts": "2026-12-04T15:56:09+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "141-scout",
+   "brief": ""
   },
   {
    "ts": "2026-12-04T15:56:35+07:00",
@@ -1063,7 +1056,7 @@
    "assignees": [],
    "qa": "113-shore",
    "status": "open",
-   "since": "2026-12-02T16:25:13+07:00",
+   "since": "2026-12-02T16:26:03+07:00",
    "updatedAt": "2026-12-04T16:03:05+07:00"
   },
   {
