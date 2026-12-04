@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-04T15:19:32+07:00",
+ "updatedAt": "2026-12-04T15:21:57+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -16,9 +16,9 @@
   },
   {
    "id": "11-tide",
-   "status": "working",
+   "status": "idle",
    "task": "tide-70 · รับงาน",
-   "since": "2026-12-04T15:17:34+07:00",
+   "since": "2026-12-04T15:20:12+07:00",
    "model": "fable",
    "brief": "tide-70",
    "engine": "claude"
@@ -45,7 +45,7 @@
    "id": "113-shore",
    "status": "working",
    "task": "tide-70 · ตรวจผ่าน",
-   "since": "2026-12-04T15:18:52+07:00",
+   "since": "2026-12-04T15:21:22+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
