@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-04T16:40:47+07:00",
+ "updatedAt": "2026-12-04T16:41:26+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -196,20 +196,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-02T16:41:07+07:00",
-   "kind": "progress",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": "tide-70"
-  },
-  {
-   "ts": "2026-12-02T16:41:15+07:00",
-   "kind": "ack",
-   "from": "11-tide",
-   "to": "113-shore",
-   "brief": "tide-70"
-  },
   {
    "ts": "2026-12-02T22:20:36+07:00",
    "kind": "done",
@@ -797,7 +783,7 @@
    "assignees": [],
    "qa": "113-shore",
    "status": "open",
-   "since": "2026-12-02T16:41:07+07:00",
+   "since": "2026-12-04T15:13:52+07:00",
    "updatedAt": "2026-12-04T16:03:05+07:00"
   },
   {
