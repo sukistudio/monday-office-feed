@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-04T16:10:24+07:00",
+ "updatedAt": "2026-12-04T16:11:04+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -99,9 +99,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "working",
+   "status": "idle",
    "task": "horizon-18 · ส่ง PROGRESS",
-   "since": "2026-12-04T15:51:57+07:00",
+   "since": "2026-12-04T16:11:04+07:00",
    "model": "fable",
    "brief": "horizon-18",
    "engine": "claude"
@@ -196,20 +196,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-02T16:10:56+07:00",
-   "kind": "ack",
-   "from": "11-tide",
-   "to": "112-swell",
-   "brief": "tide-70"
-  },
-  {
-   "ts": "2026-12-02T16:11:00+07:00",
-   "kind": "ack",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": "tide-68b"
-  },
   {
    "ts": "2026-12-02T16:11:36+07:00",
    "kind": "progress",
@@ -958,6 +944,27 @@
    "from": "113-shore",
    "to": "11-tide",
    "brief": "tide-71"
+  },
+  {
+   "ts": "2026-12-04T16:10:27+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-04T16:10:31+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "111-ripple",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-04T16:10:35+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "113-shore",
+   "brief": "tide-71"
   }
  ],
  "projects": [
@@ -1140,7 +1147,7 @@
    "qa": "113-shore",
    "status": "open",
    "since": "2026-12-04T15:13:56+07:00",
-   "updatedAt": "2026-12-04T16:08:32+07:00"
+   "updatedAt": "2026-12-04T16:10:35+07:00"
   },
   {
    "id": "horizon-18",
@@ -1161,7 +1168,7 @@
    "assignees": [],
    "qa": "113-shore",
    "status": "open",
-   "since": "2026-12-02T16:10:52+07:00",
+   "since": "2026-12-02T16:11:36+07:00",
    "updatedAt": "2026-12-04T16:03:05+07:00"
   },
   {
@@ -1174,6 +1181,17 @@
    "status": "open",
    "since": "2026-12-02T22:12:40+07:00",
    "updatedAt": "2026-12-04T15:53:50+07:00"
+  },
+  {
+   "id": "tide-68b",
+   "title": "tide-68b",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-04T15:37:53+07:00",
+   "updatedAt": "2026-12-04T15:37:53+07:00"
   },
   {
    "id": "beam-12",
@@ -1196,17 +1214,6 @@
    "status": "open",
    "since": "2026-12-03T06:09:33+07:00",
    "updatedAt": "2026-12-03T06:09:33+07:00"
-  },
-  {
-   "id": "tide-68b",
-   "title": "tide-68b",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-02T16:11:00+07:00",
-   "updatedAt": "2026-12-02T16:11:00+07:00"
   }
  ],
  "warnings": [
