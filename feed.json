@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-04T15:05:09+07:00",
+ "updatedAt": "2026-12-04T15:07:35+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-04T15:05:09+07:00",
+   "since": "2026-12-04T15:06:25+07:00",
    "model": "fable",
    "engine": "claude"
   },
