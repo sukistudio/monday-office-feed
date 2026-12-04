@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-04T15:15:04+07:00",
+ "updatedAt": "2026-12-04T15:16:54+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -10,15 +10,15 @@
    "id": "10-monday",
    "status": "working",
    "task": "",
-   "since": "2026-12-04T15:14:24+07:00",
+   "since": "2026-12-04T15:16:54+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
-   "status": "working",
+   "status": "idle",
    "task": "tide-71 · แจกงาน",
-   "since": "2026-12-04T15:09:25+07:00",
+   "since": "2026-12-04T15:16:19+07:00",
    "model": "fable",
    "brief": "tide-71",
    "engine": "claude"
@@ -125,9 +125,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-04T15:15:04+07:00",
+   "since": "2026-12-04T15:16:54+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -570,6 +570,13 @@
   },
   {
    "ts": "2026-12-04T15:14:39+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-04T15:16:52+07:00",
    "kind": "hey",
    "from": "14-horizon",
    "to": "143-sextant",
