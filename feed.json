@@ -1,23 +1,23 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-05T01:47:50+07:00",
+ "updatedAt": "2026-12-05T01:48:30+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-05T01:47:50+07:00",
+   "since": "2026-12-05T01:48:30+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
    "status": "working",
-   "task": "tide-71 · รับงาน",
+   "task": "รับงาน",
    "since": "2026-12-05T01:46:35+07:00",
    "model": "fable",
    "brief": "tide-71",
@@ -59,17 +59,17 @@
   },
   {
    "id": "121-glow",
-   "status": "working",
+   "status": "idle",
    "task": "tide-71 · ส่งงาน DONE",
-   "since": "2026-12-05T01:47:10+07:00",
+   "since": "2026-12-05T01:48:30+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "123-pulse",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-05T01:47:10+07:00",
+   "since": "2026-12-05T01:48:30+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -83,9 +83,9 @@
   },
   {
    "id": "131-ledger",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-05T01:47:10+07:00",
+   "since": "2026-12-05T01:48:30+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -132,9 +132,9 @@
   },
   {
    "id": "15-atlas",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-05T01:46:35+07:00",
+   "since": "2026-12-05T01:48:30+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -148,9 +148,9 @@
   },
   {
    "id": "152-hearth",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-05T01:47:10+07:00",
+   "since": "2026-12-05T01:48:30+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -691,6 +691,13 @@
    "kind": "ack",
    "from": "143-sextant",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-05T01:48:05+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "10-monday",
    "brief": ""
   }
  ],
