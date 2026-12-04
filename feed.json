@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-04T16:02:44+07:00",
+ "updatedAt": "2026-12-04T16:03:23+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -34,9 +34,9 @@
   },
   {
    "id": "112-swell",
-   "status": "working",
+   "status": "idle",
    "task": "tide-70 · ส่ง PROGRESS",
-   "since": "2026-12-04T16:01:25+07:00",
+   "since": "2026-12-04T16:03:23+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -108,9 +108,9 @@
   },
   {
    "id": "141-scout",
-   "status": "idle",
+   "status": "working",
    "task": "horizon-18 · รับงาน",
-   "since": "2026-12-04T16:01:25+07:00",
+   "since": "2026-12-04T16:03:23+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -196,13 +196,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-02T16:02:48+07:00",
-   "kind": "progress",
-   "from": "111-ripple",
-   "to": "11-tide",
-   "brief": "tide-68b"
-  },
   {
    "ts": "2026-12-02T16:03:58+07:00",
    "kind": "progress",
@@ -589,20 +582,6 @@
    "brief": "tide-71"
   },
   {
-   "ts": "2026-12-04T15:33:18+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "111-ripple",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-04T15:33:22+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-04T15:33:33+07:00",
    "kind": "qa-pass",
    "from": "113-shore",
@@ -951,6 +930,27 @@
    "from": "112-swell",
    "to": "11-tide",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-04T16:03:01+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "141-scout",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-04T16:03:05+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "112-swell",
+   "brief": "tide-70"
+  },
+  {
+   "ts": "2026-12-04T16:03:09+07:00",
+   "kind": "qa-pass",
+   "from": "113-shore",
+   "to": "11-tide",
+   "brief": "tide-71"
   }
  ],
  "projects": [
@@ -1131,7 +1131,7 @@
    "qa": "113-shore",
    "status": "open",
    "since": "2026-12-02T16:07:11+07:00",
-   "updatedAt": "2026-12-04T16:01:23+07:00"
+   "updatedAt": "2026-12-04T16:03:05+07:00"
   },
   {
    "id": "tide-71",
@@ -1198,7 +1198,7 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-02T16:02:48+07:00",
+   "since": "2026-12-02T16:03:58+07:00",
    "updatedAt": "2026-12-02T16:11:00+07:00"
   }
  ],
