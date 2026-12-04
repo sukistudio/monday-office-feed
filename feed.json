@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-04T15:38:36+07:00",
+ "updatedAt": "2026-12-04T15:39:14+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -34,9 +34,9 @@
   },
   {
    "id": "112-swell",
-   "status": "working",
+   "status": "idle",
    "task": "tide-70 · ส่ง PROGRESS",
-   "since": "2026-12-04T15:37:58+07:00",
+   "since": "2026-12-04T15:39:14+07:00",
    "model": "opus",
    "brief": "tide-70",
    "engine": "claude"
@@ -44,7 +44,7 @@
   {
    "id": "113-shore",
    "status": "working",
-   "task": "tide-71 · ตรวจผ่าน",
+   "task": "tide-70 · ตรวจผ่าน",
    "since": "2026-12-04T15:37:58+07:00",
    "model": "sonnet",
    "engine": "claude"
@@ -888,6 +888,13 @@
    "kind": "ack",
    "from": "11-tide",
    "to": "112-swell",
+   "brief": "tide-70"
+  },
+  {
+   "ts": "2026-12-04T15:38:40+07:00",
+   "kind": "qa-pass",
+   "from": "113-shore",
+   "to": "11-tide",
    "brief": "tide-70"
   }
  ],
