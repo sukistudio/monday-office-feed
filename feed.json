@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-04T15:33:28+07:00",
+ "updatedAt": "2026-12-04T15:34:07+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -44,7 +44,7 @@
   {
    "id": "113-shore",
    "status": "working",
-   "task": "tide-70 · ตรวจผ่าน",
+   "task": "tide-71 · ตรวจผ่าน",
    "since": "2026-12-04T15:28:56+07:00",
    "model": "sonnet",
    "engine": "claude"
@@ -812,6 +812,13 @@
    "from": "11-tide",
    "to": "10-monday",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-04T15:33:33+07:00",
+   "kind": "qa-pass",
+   "from": "113-shore",
+   "to": "11-tide",
+   "brief": "tide-71"
   }
  ],
  "projects": [
