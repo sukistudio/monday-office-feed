@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-04T16:08:25+07:00",
+ "updatedAt": "2026-12-04T16:09:05+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -124,9 +124,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "รับงาน",
-   "since": "2026-12-04T16:07:46+07:00",
+   "since": "2026-12-04T16:09:05+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -196,20 +196,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-02T16:08:52+07:00",
-   "kind": "progress",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": "tide-70"
-  },
-  {
-   "ts": "2026-12-02T16:09:01+07:00",
-   "kind": "ack",
-   "from": "11-tide",
-   "to": "112-swell",
-   "brief": "tide-70"
-  },
   {
    "ts": "2026-12-02T16:09:48+07:00",
    "kind": "ack",
@@ -979,6 +965,13 @@
    "from": "143-sextant",
    "to": "14-horizon",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-04T16:08:32+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "111-ripple",
+   "brief": "tide-71"
   }
  ],
  "projects": [
@@ -1151,6 +1144,19 @@
  ],
  "briefs": [
   {
+   "id": "tide-71",
+   "title": "tide-71",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [
+    "111-ripple"
+   ],
+   "qa": "113-shore",
+   "status": "open",
+   "since": "2026-12-04T15:13:56+07:00",
+   "updatedAt": "2026-12-04T16:08:32+07:00"
+  },
+  {
    "id": "horizon-18",
    "title": "horizon-18",
    "project": null,
@@ -1162,19 +1168,6 @@
    "updatedAt": "2026-12-04T16:05:38+07:00"
   },
   {
-   "id": "tide-71",
-   "title": "tide-71",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [
-    "111-ripple"
-   ],
-   "qa": "113-shore",
-   "status": "open",
-   "since": "2026-12-04T15:13:56+07:00",
-   "updatedAt": "2026-12-04T16:03:48+07:00"
-  },
-  {
    "id": "tide-70",
    "title": "tide-70",
    "project": null,
@@ -1182,7 +1175,7 @@
    "assignees": [],
    "qa": "113-shore",
    "status": "open",
-   "since": "2026-12-02T16:08:52+07:00",
+   "since": "2026-12-02T16:09:55+07:00",
    "updatedAt": "2026-12-04T16:03:05+07:00"
   },
   {
