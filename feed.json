@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-05T22:24:35+07:00",
+ "updatedAt": "2026-12-05T22:26:24+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -117,7 +117,7 @@
   {
    "id": "142-chart",
    "status": "idle",
-   "task": "ส่งงาน DONE",
+   "task": "",
    "since": "2026-12-04T15:11:19+07:00",
    "model": "opus",
    "engine": "claude"
@@ -196,13 +196,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-03T22:25:58+07:00",
-   "kind": "done",
-   "from": "142-chart",
-   "to": "14-horizon",
-   "brief": ""
-  },
   {
    "ts": "2026-12-04T06:50:26+07:00",
    "kind": "ack",
