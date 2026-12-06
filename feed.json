@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-06T16:03:59+07:00",
+ "updatedAt": "2026-12-06T16:05:49+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -20,7 +20,6 @@
    "task": "tide-72 · ส่งงาน DONE",
    "since": "2026-12-06T06:18:25+07:00",
    "model": "fable",
-   "brief": "tide-70",
    "engine": "claude"
   },
   {
@@ -194,13 +193,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-04T16:05:38+07:00",
-   "kind": "progress",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": "horizon-18"
-  },
   {
    "ts": "2026-12-04T16:07:40+07:00",
    "kind": "done",
@@ -532,7 +524,7 @@
    "assignees": [],
    "qa": "113-shore",
    "status": "done",
-   "since": "2026-12-04T16:05:44+07:00",
+   "since": "2026-12-04T16:05:53+07:00",
    "updatedAt": "2026-12-06T00:21:31+07:00"
   },
   {
@@ -543,19 +535,8 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-04T16:05:34+07:00",
+   "since": "2026-12-04T22:07:40+07:00",
    "updatedAt": "2026-12-06T00:19:41+07:00"
-  },
-  {
-   "id": "tide-70",
-   "title": "tide-70",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-04T16:05:48+07:00",
-   "updatedAt": "2026-12-04T16:05:48+07:00"
   }
  ],
  "warnings": [
