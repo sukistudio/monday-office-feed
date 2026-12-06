@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-06T15:19:16+07:00",
+ "updatedAt": "2026-12-06T15:22:49+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -194,13 +194,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-04T15:22:35+07:00",
-   "kind": "done",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": ""
-  },
   {
    "ts": "2026-12-04T15:23:53+07:00",
    "kind": "done",
