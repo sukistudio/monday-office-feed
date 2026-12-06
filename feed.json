@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-06T15:06:32+07:00",
+ "updatedAt": "2026-12-06T15:10:05+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -195,13 +195,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-04T15:10:00+07:00",
-   "kind": "ack",
-   "from": "12-beam",
-   "to": "10-monday",
-   "brief": "beam-12"
-  },
   {
    "ts": "2026-12-04T15:14:00+07:00",
    "kind": "brief",
@@ -869,7 +862,7 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-04T15:09:52+07:00",
+   "since": "2026-12-04T15:53:50+07:00",
    "updatedAt": "2026-12-04T15:53:50+07:00"
   },
   {
@@ -891,8 +884,8 @@
    "assignees": [],
    "qa": "123-pulse",
    "status": "open",
-   "since": "2026-12-04T15:10:00+07:00",
-   "updatedAt": "2026-12-04T15:10:00+07:00"
+   "since": "2026-12-04T15:10:08+07:00",
+   "updatedAt": "2026-12-04T15:10:08+07:00"
   }
  ],
  "warnings": [
