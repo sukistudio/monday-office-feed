@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-06T15:52:13+07:00",
+ "updatedAt": "2026-12-06T15:55:14+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -194,13 +194,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-04T15:55:08+07:00",
-   "kind": "ack",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": "horizon-18"
-  },
   {
    "ts": "2026-12-04T15:55:45+07:00",
    "kind": "done",
@@ -634,12 +627,10 @@
    "title": "tide-71",
    "project": null,
    "lead": "11-tide",
-   "assignees": [
-    "111-ripple"
-   ],
+   "assignees": [],
    "qa": "113-shore",
    "status": "done",
-   "since": "2026-12-04T15:53:28+07:00",
+   "since": "2026-12-04T15:55:45+07:00",
    "updatedAt": "2026-12-06T00:21:31+07:00"
   },
   {
@@ -650,7 +641,7 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-04T15:53:46+07:00",
+   "since": "2026-12-04T15:56:09+07:00",
    "updatedAt": "2026-12-06T00:19:41+07:00"
   },
   {
@@ -663,17 +654,6 @@
    "status": "open",
    "since": "2026-12-04T15:56:50+07:00",
    "updatedAt": "2026-12-04T16:03:05+07:00"
-  },
-  {
-   "id": "horizon-15",
-   "title": "horizon-15",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-04T15:53:50+07:00",
-   "updatedAt": "2026-12-04T15:53:50+07:00"
   }
  ],
  "warnings": [
