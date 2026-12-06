@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-06T15:29:35+07:00",
+ "updatedAt": "2026-12-06T15:30:14+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -194,13 +194,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-04T15:29:35+07:00",
-   "kind": "brief",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": "tide-71"
-  },
   {
    "ts": "2026-12-04T15:30:25+07:00",
    "kind": "done",
@@ -737,7 +730,7 @@
    ],
    "qa": "113-shore",
    "status": "done",
-   "since": "2026-12-04T15:29:35+07:00",
+   "since": "2026-12-04T15:30:25+07:00",
    "updatedAt": "2026-12-06T00:21:31+07:00"
   },
   {
