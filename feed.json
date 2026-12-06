@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-06T08:57:24+07:00",
+ "updatedAt": "2026-12-06T09:00:23+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -131,9 +131,9 @@
   },
   {
    "id": "15-atlas",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-05T14:01:33+07:00",
+   "since": "2026-12-06T09:00:23+07:00",
    "model": "fable",
    "engine": "claude"
   },
