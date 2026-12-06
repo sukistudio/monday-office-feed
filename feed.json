@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-06T22:21:02+07:00",
+ "updatedAt": "2026-12-06T22:21:41+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-06T18:49:35+07:00",
+   "since": "2026-12-06T22:21:41+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -121,9 +121,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "รับงาน",
-   "since": "2026-12-06T18:47:03+07:00",
+   "since": "2026-12-06T22:21:41+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -346,6 +346,20 @@
    "from": "141-scout",
    "to": "14-horizon",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-06T22:21:23+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-06T22:21:27+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
   }
  ],
  "projects": [
@@ -560,7 +574,7 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-04T22:21:15+07:00",
+   "since": "2026-12-06T00:19:41+07:00",
    "updatedAt": "2026-12-06T00:19:41+07:00"
   }
  ],
