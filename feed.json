@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-07T01:43:00+07:00",
+ "updatedAt": "2026-12-07T01:47:07+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -49,7 +49,7 @@
   {
    "id": "12-beam",
    "status": "idle",
-   "task": "รับงาน",
+   "task": "",
    "since": "2026-12-05T01:49:09+07:00",
    "model": "fable",
    "engine": "claude"
@@ -193,20 +193,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-05T01:47:00+07:00",
-   "kind": "ack",
-   "from": "111-ripple",
-   "to": "11-tide",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-05T01:47:07+07:00",
-   "kind": "ack",
-   "from": "12-beam",
-   "to": "10-monday",
-   "brief": ""
-  },
   {
    "ts": "2026-12-05T01:47:44+07:00",
    "kind": "ack",
