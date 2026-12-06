@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-07T01:47:47+07:00",
+ "updatedAt": "2026-12-07T01:48:27+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -193,13 +193,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-05T01:48:05+07:00",
-   "kind": "ack",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": ""
-  },
   {
    "ts": "2026-12-05T01:48:32+07:00",
    "kind": "ack",
