@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-08T00:20:23+07:00",
+ "updatedAt": "2026-12-08T00:21:40+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -20,12 +20,13 @@
    "task": "tide-74 · ส่งงาน DONE",
    "since": "2026-12-07T22:53:24+07:00",
    "model": "fable",
+   "brief": "tide-71",
    "engine": "claude"
   },
   {
    "id": "111-ripple",
    "status": "idle",
-   "task": "tide-71 · ส่งงาน DONE",
+   "task": "",
    "since": "2026-12-06T00:22:22+07:00",
    "model": "opus",
    "engine": "claude"
@@ -193,27 +194,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-06T00:21:24+07:00",
-   "kind": "done",
-   "from": "111-ripple",
-   "to": "11-tide",
-   "brief": "tide-71"
-  },
-  {
-   "ts": "2026-12-06T00:21:26+07:00",
-   "kind": "ack",
-   "from": "11-tide",
-   "to": "111-ripple",
-   "brief": "tide-71"
-  },
-  {
-   "ts": "2026-12-06T00:21:31+07:00",
-   "kind": "done",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": "tide-71"
-  },
   {
    "ts": "2026-12-06T00:22:13+07:00",
    "kind": "qa-pass",
@@ -697,9 +677,9 @@
    "lead": "11-tide",
    "assignees": [],
    "qa": "113-shore",
-   "status": "done",
-   "since": "2026-12-06T00:20:26+07:00",
-   "updatedAt": "2026-12-06T00:21:31+07:00"
+   "status": "open",
+   "since": "2026-12-06T00:22:13+07:00",
+   "updatedAt": "2026-12-06T00:22:13+07:00"
   }
  ],
  "warnings": [
