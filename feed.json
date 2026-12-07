@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-08T06:26:11+07:00",
+ "updatedAt": "2026-12-08T06:28:35+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-08T06:26:11+07:00",
+   "since": "2026-12-08T06:27:25+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -18,7 +18,7 @@
    "id": "11-tide",
    "status": "working",
    "task": "tide-75 · แจกงาน",
-   "since": "2026-12-08T06:21:14+07:00",
+   "since": "2026-12-08T06:28:35+07:00",
    "model": "fable",
    "brief": "tide-75",
    "engine": "claude"
@@ -34,7 +34,7 @@
   {
    "id": "112-swell",
    "status": "working",
-   "task": "tide-74 · ส่งงาน DONE",
+   "task": "tide-75 · ส่งงาน DONE",
    "since": "2026-12-08T06:25:36+07:00",
    "model": "opus",
    "brief": "tide-75",
@@ -42,9 +42,9 @@
   },
   {
    "id": "113-shore",
-   "status": "idle",
+   "status": "working",
    "task": "tide-74 · ตรวจผ่าน",
-   "since": "2026-12-07T22:51:34+07:00",
+   "since": "2026-12-08T06:28:35+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -122,9 +122,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-08T06:21:48+07:00",
+   "since": "2026-12-08T06:26:51+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -662,6 +662,20 @@
    "from": "11-tide",
    "to": "10-monday",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-08T06:28:26+07:00",
+   "kind": "progress",
+   "from": "112-swell",
+   "to": "11-tide",
+   "brief": "tide-75"
+  },
+  {
+   "ts": "2026-12-08T06:28:30+07:00",
+   "kind": "done",
+   "from": "112-swell",
+   "to": "113-shore",
+   "brief": "tide-75"
   }
  ],
  "projects": [
@@ -841,7 +855,7 @@
    "assignees": [
     "112-swell"
    ],
-   "qa": null,
+   "qa": "113-shore",
    "status": "open",
    "since": "2026-12-08T06:25:37+07:00",
    "updatedAt": "2026-12-08T06:25:50+07:00"
