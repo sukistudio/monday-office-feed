@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-07T23:12:35+07:00",
+ "updatedAt": "2026-12-07T23:16:10+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-07T23:05:46+07:00",
+   "since": "2026-12-07T23:16:10+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -404,32 +404,11 @@
    "brief": "tide-74"
   },
   {
-   "ts": "2026-12-07T22:44:04+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "112-swell",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-07T22:44:08+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "113-shore",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-07T22:44:24+07:00",
    "kind": "brief",
    "from": "12-beam",
    "to": "121-glow",
    "brief": "tide-74"
-  },
-  {
-   "ts": "2026-12-07T22:44:32+07:00",
-   "kind": "hey",
-   "from": "121-glow",
-   "to": "12-beam",
-   "brief": ""
   },
   {
    "ts": "2026-12-07T22:45:30+07:00",
@@ -587,6 +566,27 @@
   },
   {
    "ts": "2026-12-07T23:11:25+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-07T23:15:48+07:00",
+   "kind": "done",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-07T23:15:52+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-07T23:16:08+07:00",
    "kind": "hey",
    "from": "143-sextant",
    "to": "14-horizon",
