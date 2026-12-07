@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-08T06:28:35+07:00",
+ "updatedAt": "2026-12-08T06:29:14+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -33,9 +33,9 @@
   },
   {
    "id": "112-swell",
-   "status": "working",
+   "status": "idle",
    "task": "tide-75 · ส่งงาน DONE",
-   "since": "2026-12-08T06:25:36+07:00",
+   "since": "2026-12-08T06:29:14+07:00",
    "model": "opus",
    "brief": "tide-75",
    "engine": "claude"
@@ -122,9 +122,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-08T06:26:51+07:00",
+   "since": "2026-12-08T06:29:14+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -676,6 +676,13 @@
    "from": "112-swell",
    "to": "113-shore",
    "brief": "tide-75"
+  },
+  {
+   "ts": "2026-12-08T06:28:46+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
   }
  ],
  "projects": [
