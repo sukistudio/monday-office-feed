@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-08T00:22:20+07:00",
+ "updatedAt": "2026-12-08T00:24:49+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -20,7 +20,6 @@
    "task": "tide-74 · ส่งงาน DONE",
    "since": "2026-12-07T22:53:24+07:00",
    "model": "fable",
-   "brief": "tide-71",
    "engine": "claude"
   },
   {
@@ -662,17 +661,6 @@
    "status": "done",
    "since": "2026-12-06T06:11:16+07:00",
    "updatedAt": "2026-12-06T06:16:45+07:00"
-  },
-  {
-   "id": "tide-71",
-   "title": "tide-71",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
-   "qa": "113-shore",
-   "status": "open",
-   "since": "2026-12-06T00:23:01+07:00",
-   "updatedAt": "2026-12-06T00:23:01+07:00"
   }
  ],
  "warnings": [
