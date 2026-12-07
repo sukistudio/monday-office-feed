@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-07T23:16:10+07:00",
+ "updatedAt": "2026-12-07T23:18:36+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-07T23:16:10+07:00",
+   "since": "2026-12-07T23:17:26+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -96,9 +96,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "working",
+   "status": "idle",
    "task": "ส่งงาน DONE",
-   "since": "2026-12-07T22:52:08+07:00",
+   "since": "2026-12-07T23:17:26+07:00",
    "model": "fable",
    "brief": "horizon-19",
    "engine": "claude"
@@ -425,17 +425,10 @@
    "brief": "tide-74"
   },
   {
-   "ts": "2026-12-07T22:48:19+07:00",
+   "ts": "2026-12-07T22:48:49+07:00",
    "kind": "hey",
    "from": "11-tide",
    "to": "112-swell",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-07T22:48:25+07:00",
-   "kind": "hey",
-   "from": "112-swell",
-   "to": "11-tide",
    "brief": ""
   },
   {
