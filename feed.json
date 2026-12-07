@@ -1,24 +1,24 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-07T22:30:59+07:00",
+ "updatedAt": "2026-12-07T22:32:49+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-07T22:30:17+07:00",
+   "since": "2026-12-07T22:31:40+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
-   "status": "working",
+   "status": "idle",
    "task": "tide-73 · ส่งงาน DONE",
-   "since": "2026-12-07T22:28:23+07:00",
+   "since": "2026-12-07T22:31:40+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -32,9 +32,9 @@
   },
   {
    "id": "112-swell",
-   "status": "working",
+   "status": "idle",
    "task": "tide-73 · ส่งงาน DONE",
-   "since": "2026-12-07T22:30:17+07:00",
+   "since": "2026-12-07T22:31:40+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -121,9 +121,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-07T22:25:15+07:00",
+   "since": "2026-12-07T22:32:14+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -478,6 +478,20 @@
    "kind": "hey",
    "from": "11-tide",
    "to": "113-shore",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-07T22:31:58+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-07T22:32:41+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
    "brief": ""
   }
  ],
