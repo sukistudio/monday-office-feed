@@ -1,24 +1,24 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-07T22:42:45+07:00",
+ "updatedAt": "2026-12-07T22:44:00+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-07T22:41:30+07:00",
+   "since": "2026-12-07T22:44:00+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
-   "status": "idle",
+   "status": "working",
    "task": "tide-74 · รับงาน",
-   "since": "2026-12-07T22:42:45+07:00",
+   "since": "2026-12-07T22:43:26+07:00",
    "model": "fable",
    "brief": "tide-74",
    "engine": "claude"
@@ -33,9 +33,9 @@
   },
   {
    "id": "112-swell",
-   "status": "idle",
+   "status": "working",
    "task": "tide-74 · ส่ง PROGRESS",
-   "since": "2026-12-07T22:41:30+07:00",
+   "since": "2026-12-07T22:44:00+07:00",
    "model": "opus",
    "brief": "tide-74",
    "engine": "claude"
@@ -322,31 +322,17 @@
    "brief": "horizon-18"
   },
   {
-   "ts": "2026-12-07T22:13:25+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-07T22:13:29+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-07T22:13:33+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "141-scout",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-07T22:13:48+07:00",
+   "ts": "2026-12-07T22:14:07+07:00",
    "kind": "hey",
    "from": "143-sextant",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-07T22:14:42+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "10-monday",
    "brief": ""
   },
   {
@@ -537,6 +523,13 @@
    "from": "12-beam",
    "to": "10-monday",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-07T22:43:59+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": "tide-74"
   }
  ],
  "projects": [
@@ -719,7 +712,7 @@
    "qa": null,
    "status": "open",
    "since": "2026-12-07T22:38:15+07:00",
-   "updatedAt": "2026-12-07T22:41:26+07:00"
+   "updatedAt": "2026-12-07T22:43:59+07:00"
   },
   {
    "id": "tide-73",
