@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-08T06:39:13+07:00",
+ "updatedAt": "2026-12-08T06:43:23+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -397,53 +397,11 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-08T06:10:23+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-08T06:10:27+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-08T06:11:04+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-08T06:11:31+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-08T06:12:46+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-08T06:13:04+07:00",
    "kind": "brief",
    "from": "12-beam",
    "to": "121-glow",
    "brief": "horizon-19"
-  },
-  {
-   "ts": "2026-12-08T06:13:12+07:00",
-   "kind": "hey",
-   "from": "121-glow",
-   "to": "12-beam",
-   "brief": ""
   },
   {
    "ts": "2026-12-08T06:13:32+07:00",
