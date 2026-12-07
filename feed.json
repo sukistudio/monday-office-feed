@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-08T06:29:14+07:00",
+ "updatedAt": "2026-12-08T06:30:28+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -43,7 +43,7 @@
   {
    "id": "113-shore",
    "status": "working",
-   "task": "tide-74 · ตรวจผ่าน",
+   "task": "tide-75 · ตรวจผ่าน",
    "since": "2026-12-08T06:28:35+07:00",
    "model": "sonnet",
    "engine": "claude"
@@ -99,9 +99,10 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "horizon-19 · ส่งงาน DONE",
+   "task": "horizon-19 · รับงาน",
    "since": "2026-12-08T06:18:07+07:00",
    "model": "fable",
+   "brief": "horizon-19",
    "engine": "claude"
   },
   {
@@ -122,9 +123,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-08T06:29:14+07:00",
+   "since": "2026-12-08T06:30:28+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -683,6 +684,27 @@
    "from": "14-horizon",
    "to": "143-sextant",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-08T06:29:31+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-08T06:30:01+07:00",
+   "kind": "ack",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": "horizon-19"
+  },
+  {
+   "ts": "2026-12-08T06:30:08+07:00",
+   "kind": "qa-pass",
+   "from": "113-shore",
+   "to": "11-tide",
+   "brief": "tide-75"
   }
  ],
  "projects": [
@@ -855,6 +877,17 @@
  ],
  "briefs": [
   {
+   "id": "horizon-19",
+   "title": "horizon-19",
+   "project": null,
+   "lead": "14-horizon",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-06T18:40:45+07:00",
+   "updatedAt": "2026-12-08T06:30:01+07:00"
+  },
+  {
    "id": "tide-75",
    "title": "tide-75",
    "project": null,
@@ -866,17 +899,6 @@
    "status": "open",
    "since": "2026-12-08T06:25:37+07:00",
    "updatedAt": "2026-12-08T06:25:50+07:00"
-  },
-  {
-   "id": "horizon-19",
-   "title": "horizon-19",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "done",
-   "since": "2026-12-06T18:40:45+07:00",
-   "updatedAt": "2026-12-08T06:25:41+07:00"
   },
   {
    "id": "tide-74",
