@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-07T22:47:09+07:00",
+ "updatedAt": "2026-12-07T22:48:24+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-07T22:47:09+07:00",
+   "since": "2026-12-07T22:48:24+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -33,9 +33,9 @@
   },
   {
    "id": "112-swell",
-   "status": "idle",
+   "status": "working",
    "task": "tide-74 · ส่ง PROGRESS",
-   "since": "2026-12-07T22:45:20+07:00",
+   "since": "2026-12-07T22:48:24+07:00",
    "model": "opus",
    "brief": "tide-74",
    "engine": "claude"
@@ -50,9 +50,9 @@
   },
   {
    "id": "12-beam",
-   "status": "working",
+   "status": "idle",
    "task": "tide-74 · ส่งงาน DONE",
-   "since": "2026-12-07T22:42:10+07:00",
+   "since": "2026-12-07T22:48:24+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -558,6 +558,13 @@
    "from": "12-beam",
    "to": "10-monday",
    "brief": "tide-74"
+  },
+  {
+   "ts": "2026-12-07T22:48:19+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "112-swell",
+   "brief": ""
   }
  ],
  "projects": [
