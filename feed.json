@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-08T06:16:47+07:00",
+ "updatedAt": "2026-12-08T06:17:27+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-08T06:12:21+07:00",
+   "since": "2026-12-08T06:17:27+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -20,7 +20,6 @@
    "task": "tide-74 · ส่งงาน DONE",
    "since": "2026-12-07T22:53:24+07:00",
    "model": "fable",
-   "brief": "tide-72",
    "engine": "claude"
   },
   {
@@ -50,7 +49,7 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "horizon-19 · ส่ง PROGRESS",
+   "task": "horizon-19 · ส่งงาน DONE",
    "since": "2026-12-08T06:15:31+07:00",
    "model": "fable",
    "engine": "claude"
@@ -515,6 +514,13 @@
    "from": "121-glow",
    "to": "12-beam",
    "brief": "horizon-19"
+  },
+  {
+   "ts": "2026-12-08T06:17:12+07:00",
+   "kind": "done",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "horizon-19"
   }
  ],
  "projects": [
@@ -733,17 +739,6 @@
    "status": "open",
    "since": "2026-12-06T18:40:45+07:00",
    "updatedAt": "2026-12-06T18:49:49+07:00"
-  },
-  {
-   "id": "tide-72",
-   "title": "tide-72",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
-   "qa": "113-shore",
-   "status": "open",
-   "since": "2026-12-06T06:16:50+07:00",
-   "updatedAt": "2026-12-06T06:16:50+07:00"
   }
  ],
  "warnings": [
