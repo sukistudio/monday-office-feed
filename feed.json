@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-07T22:23:25+07:00",
+ "updatedAt": "2026-12-07T22:25:15+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -10,7 +10,7 @@
    "id": "10-monday",
    "status": "working",
    "task": "",
-   "since": "2026-12-07T22:22:10+07:00",
+   "since": "2026-12-07T22:25:15+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -97,10 +97,10 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "horizon-18 · รับงาน",
+   "task": "horizon-18 · ส่งงาน DONE",
    "since": "2026-12-07T22:06:06+07:00",
    "model": "fable",
-   "brief": "horizon-18",
+   "brief": "horizon-19",
    "engine": "claude"
   },
   {
@@ -123,7 +123,7 @@
    "id": "143-sextant",
    "status": "idle",
    "task": "",
-   "since": "2026-12-07T22:23:25+07:00",
+   "since": "2026-12-07T22:25:15+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -402,6 +402,20 @@
    "from": "143-sextant",
    "to": "14-horizon",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-07T22:23:59+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-07T22:25:11+07:00",
+   "kind": "done",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": "horizon-18"
   }
  ],
  "projects": [
@@ -580,9 +594,9 @@
    "lead": "14-horizon",
    "assignees": [],
    "qa": null,
-   "status": "open",
+   "status": "done",
    "since": "2026-12-06T00:19:41+07:00",
-   "updatedAt": "2026-12-07T22:14:42+07:00"
+   "updatedAt": "2026-12-07T22:25:11+07:00"
   },
   {
    "id": "horizon-19",
