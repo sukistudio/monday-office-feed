@@ -1,26 +1,25 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-07T22:29:03+07:00",
+ "updatedAt": "2026-12-07T22:30:17+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-07T22:27:13+07:00",
+   "since": "2026-12-07T22:30:17+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
    "status": "working",
-   "task": "tide-73 · แจกงาน",
+   "task": "tide-73 · ส่งงาน DONE",
    "since": "2026-12-07T22:28:23+07:00",
    "model": "fable",
-   "brief": "tide-73",
    "engine": "claude"
   },
   {
@@ -33,18 +32,17 @@
   },
   {
    "id": "112-swell",
-   "status": "idle",
+   "status": "working",
    "task": "tide-73 · ส่งงาน DONE",
-   "since": "2026-12-07T22:29:03+07:00",
+   "since": "2026-12-07T22:30:17+07:00",
    "model": "opus",
-   "brief": "tide-73",
    "engine": "claude"
   },
   {
    "id": "113-shore",
-   "status": "working",
+   "status": "idle",
    "task": "tide-73 · ตรวจผ่าน",
-   "since": "2026-12-07T22:27:48+07:00",
+   "since": "2026-12-07T22:29:43+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -98,9 +96,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "working",
+   "status": "idle",
    "task": "horizon-18 · ส่งงาน DONE",
-   "since": "2026-12-07T22:06:06+07:00",
+   "since": "2026-12-07T22:29:43+07:00",
    "model": "fable",
    "brief": "horizon-19",
    "engine": "claude"
@@ -460,6 +458,13 @@
    "from": "113-shore",
    "to": "11-tide",
    "brief": "tide-73"
+  },
+  {
+   "ts": "2026-12-07T22:30:15+07:00",
+   "kind": "done",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": "tide-73"
   }
  ],
  "projects": [
@@ -640,9 +645,9 @@
     "112-swell"
    ],
    "qa": "113-shore",
-   "status": "open",
+   "status": "done",
    "since": "2026-12-07T22:25:34+07:00",
-   "updatedAt": "2026-12-07T22:25:38+07:00"
+   "updatedAt": "2026-12-07T22:30:15+07:00"
   },
   {
    "id": "horizon-18",
