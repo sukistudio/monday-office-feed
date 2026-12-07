@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-07T22:25:15+07:00",
+ "updatedAt": "2026-12-07T22:25:57+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -17,9 +17,10 @@
   {
    "id": "11-tide",
    "status": "working",
-   "task": "tide-72 · ส่งงาน DONE",
+   "task": "tide-73 · แจกงาน",
    "since": "2026-12-07T22:22:45+07:00",
    "model": "fable",
+   "brief": "tide-73",
    "engine": "claude"
   },
   {
@@ -32,10 +33,11 @@
   },
   {
    "id": "112-swell",
-   "status": "idle",
+   "status": "working",
    "task": "tide-72 · ส่ง PROGRESS",
-   "since": "2026-12-06T06:15:21+07:00",
+   "since": "2026-12-07T22:25:57+07:00",
    "model": "opus",
+   "brief": "tide-73",
    "engine": "claude"
   },
   {
@@ -416,6 +418,27 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": "horizon-18"
+  },
+  {
+   "ts": "2026-12-07T22:25:34+07:00",
+   "kind": "brief",
+   "from": "11-tide",
+   "to": "112-swell",
+   "brief": "tide-73"
+  },
+  {
+   "ts": "2026-12-07T22:25:38+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-07T22:25:44+07:00",
+   "kind": "hey",
+   "from": "112-swell",
+   "to": "11-tide",
+   "brief": ""
   }
  ],
  "projects": [
@@ -587,6 +610,19 @@
   }
  ],
  "briefs": [
+  {
+   "id": "tide-73",
+   "title": "tide-73",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [
+    "112-swell"
+   ],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-07T22:25:34+07:00",
+   "updatedAt": "2026-12-07T22:25:38+07:00"
+  },
   {
    "id": "horizon-18",
    "title": "horizon-18",
