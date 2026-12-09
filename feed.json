@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-10T06:16:23+07:00",
+ "updatedAt": "2026-12-10T06:17:38+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-10T06:14:34+07:00",
+   "since": "2026-12-10T06:17:03+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -51,7 +51,7 @@
   {
    "id": "12-beam",
    "status": "idle",
-   "task": "horizon-19 · ส่งงาน DONE",
+   "task": "",
    "since": "2026-12-08T06:18:42+07:00",
    "model": "fable",
    "engine": "claude"
@@ -195,13 +195,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-08T06:17:12+07:00",
-   "kind": "done",
-   "from": "12-beam",
-   "to": "10-monday",
-   "brief": "horizon-19"
-  },
   {
    "ts": "2026-12-08T06:21:32+07:00",
    "kind": "done",
@@ -467,6 +460,13 @@
    "from": "111-ripple",
    "to": "11-tide",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-10T06:16:55+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "111-ripple",
+   "brief": ""
   }
  ],
  "projects": [
@@ -659,7 +659,7 @@
    "assignees": [],
    "qa": null,
    "status": "done",
-   "since": "2026-12-08T06:17:12+07:00",
+   "since": "2026-12-08T06:19:55+07:00",
    "updatedAt": "2026-12-10T06:10:37+07:00"
   },
   {
