@@ -1,24 +1,24 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-10T06:17:38+07:00",
+ "updatedAt": "2026-12-10T06:20:02+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-10T06:17:03+07:00",
+   "since": "2026-12-10T06:18:18+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
-   "status": "working",
+   "status": "idle",
    "task": "tide-71 · แจกงาน",
-   "since": "2026-12-10T06:11:23+07:00",
+   "since": "2026-12-10T06:18:53+07:00",
    "model": "fable",
    "brief": "tide-71",
    "engine": "claude"
@@ -659,7 +659,7 @@
    "assignees": [],
    "qa": null,
    "status": "done",
-   "since": "2026-12-08T06:19:55+07:00",
+   "since": "2026-12-08T06:20:06+07:00",
    "updatedAt": "2026-12-10T06:10:37+07:00"
   },
   {
