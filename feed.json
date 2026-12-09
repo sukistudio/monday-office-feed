@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-09T15:03:12+07:00",
+ "updatedAt": "2026-12-09T15:03:52+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -98,7 +98,7 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "horizon-19 · ส่งงาน DONE",
+   "task": "horizon-18 · รับงาน",
    "since": "2026-12-09T15:03:12+07:00",
    "model": "fable",
    "brief": "horizon-18",
@@ -515,6 +515,20 @@
    "from": "111-ripple",
    "to": "11-tide",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-09T15:03:13+07:00",
+   "kind": "hey",
+   "from": "141-scout",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-09T15:03:38+07:00",
+   "kind": "ack",
+   "from": "14-horizon",
+   "to": "141-scout",
+   "brief": "horizon-18"
   }
  ],
  "projects": [
@@ -687,6 +701,17 @@
  ],
  "briefs": [
   {
+   "id": "horizon-18",
+   "title": "horizon-18",
+   "project": null,
+   "lead": "14-horizon",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-07T22:08:26+07:00",
+   "updatedAt": "2026-12-09T15:03:38+07:00"
+  },
+  {
    "id": "tide-71",
    "title": "tide-71",
    "project": null,
@@ -707,17 +732,6 @@
    "status": "done",
    "since": "2026-12-08T06:07:50+07:00",
    "updatedAt": "2026-12-09T06:09:33+07:00"
-  },
-  {
-   "id": "horizon-18",
-   "title": "horizon-18",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-07T22:08:26+07:00",
-   "updatedAt": "2026-12-08T15:06:14+07:00"
   },
   {
    "id": "tide-75",
