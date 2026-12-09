@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-10T06:11:23+07:00",
+ "updatedAt": "2026-12-10T06:13:12+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -122,9 +122,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-10T06:05:41+07:00",
+   "since": "2026-12-10T06:13:12+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -194,13 +194,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-08T06:13:04+07:00",
-   "kind": "brief",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": "horizon-19"
-  },
   {
    "ts": "2026-12-08T06:13:32+07:00",
    "kind": "progress",
@@ -452,6 +445,20 @@
    "from": "143-sextant",
    "to": "14-horizon",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-10T06:12:42+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": "tide-71"
+  },
+  {
+   "ts": "2026-12-10T06:12:51+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "141-scout",
+   "brief": ""
   }
  ],
  "projects": [
@@ -624,6 +631,17 @@
  ],
  "briefs": [
   {
+   "id": "tide-71",
+   "title": "tide-71",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-09T06:11:01+07:00",
+   "updatedAt": "2026-12-10T06:12:42+07:00"
+  },
+  {
    "id": "horizon-19",
    "title": "horizon-19",
    "project": null,
@@ -631,7 +649,7 @@
    "assignees": [],
    "qa": null,
    "status": "done",
-   "since": "2026-12-08T06:11:31+07:00",
+   "since": "2026-12-08T06:13:12+07:00",
    "updatedAt": "2026-12-10T06:10:37+07:00"
   },
   {
@@ -644,17 +662,6 @@
    "status": "open",
    "since": "2026-12-08T15:06:14+07:00",
    "updatedAt": "2026-12-09T15:03:38+07:00"
-  },
-  {
-   "id": "tide-71",
-   "title": "tide-71",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-09T06:11:01+07:00",
-   "updatedAt": "2026-12-09T06:11:01+07:00"
   },
   {
    "id": "tide-75",
