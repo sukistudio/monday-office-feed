@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-09T22:22:02+07:00",
+ "updatedAt": "2026-12-09T22:23:52+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -10,7 +10,7 @@
    "id": "10-monday",
    "status": "working",
    "task": "",
-   "since": "2026-12-09T22:21:21+07:00",
+   "since": "2026-12-09T22:23:52+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -122,9 +122,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-09T22:21:21+07:00",
+   "since": "2026-12-09T22:22:42+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
