@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-09T22:50:52+07:00",
+ "updatedAt": "2026-12-09T22:52:07+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -195,13 +195,6 @@
  ],
  "events": [
   {
-   "ts": "2026-12-07T22:51:54+07:00",
-   "kind": "done",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": "tide-74"
-  },
-  {
    "ts": "2026-12-07T22:55:46+07:00",
    "kind": "done",
    "from": "14-horizon",
@@ -389,27 +382,6 @@
    "from": "14-horizon",
    "to": "141-scout",
    "brief": "horizon-19"
-  },
-  {
-   "ts": "2026-12-09T22:21:15+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-09T22:21:19+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-09T22:21:36+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
   }
  ],
  "projects": [
@@ -626,17 +598,6 @@
    "status": "done",
    "since": "2026-12-08T06:25:37+07:00",
    "updatedAt": "2026-12-08T06:33:39+07:00"
-  },
-  {
-   "id": "tide-74",
-   "title": "tide-74",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
-   "qa": "113-shore",
-   "status": "done",
-   "since": "2026-12-07T22:51:54+07:00",
-   "updatedAt": "2026-12-07T22:51:54+07:00"
   }
  ],
  "warnings": [
