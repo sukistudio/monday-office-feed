@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-09T22:29:24+07:00",
+ "updatedAt": "2026-12-09T22:30:39+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -194,13 +194,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-07T22:30:15+07:00",
-   "kind": "done",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": "tide-73"
-  },
   {
    "ts": "2026-12-07T22:34:41+07:00",
    "kind": "done",
@@ -737,17 +730,6 @@
    "status": "done",
    "since": "2026-12-07T22:38:15+07:00",
    "updatedAt": "2026-12-07T22:51:54+07:00"
-  },
-  {
-   "id": "tide-73",
-   "title": "tide-73",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
-   "qa": "113-shore",
-   "status": "done",
-   "since": "2026-12-07T22:30:15+07:00",
-   "updatedAt": "2026-12-07T22:30:15+07:00"
   }
  ],
  "warnings": [
