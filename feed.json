@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-10T06:23:12+07:00",
+ "updatedAt": "2026-12-10T06:23:52+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -25,9 +25,9 @@
   },
   {
    "id": "111-ripple",
-   "status": "working",
+   "status": "idle",
    "task": "tide-71 · ส่ง PROGRESS",
-   "since": "2026-12-10T06:15:43+07:00",
+   "since": "2026-12-10T06:23:52+07:00",
    "model": "opus",
    "brief": "tide-71",
    "engine": "claude"
@@ -195,13 +195,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-08T06:23:47+07:00",
-   "kind": "ack",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": "horizon-19"
-  },
   {
    "ts": "2026-12-08T06:25:37+07:00",
    "kind": "brief",
@@ -659,7 +652,7 @@
    "assignees": [],
    "qa": null,
    "status": "done",
-   "since": "2026-12-08T06:23:43+07:00",
+   "since": "2026-12-08T06:24:09+07:00",
    "updatedAt": "2026-12-10T06:10:37+07:00"
   },
   {
