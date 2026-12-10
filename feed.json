@@ -1,23 +1,23 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-10T08:33:22+07:00",
+ "updatedAt": "2026-12-10T08:34:36+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-10T08:26:43+07:00",
+   "since": "2026-12-10T08:34:02+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
    "status": "working",
-   "task": "tide-71 · ส่ง PROGRESS",
+   "task": "ส่งงาน DONE",
    "since": "2026-12-10T08:32:41+07:00",
    "model": "fable",
    "brief": "tide-71",
@@ -342,6 +342,20 @@
    "to": "",
    "brief": "",
    "title": "PR #46 ออฟฟิศ 3D · MERGED"
+  },
+  {
+   "ts": "2026-12-10T08:34:05+07:00",
+   "kind": "done",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-10T08:34:09+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "113-shore",
+   "brief": ""
   }
  ],
  "projects": [
