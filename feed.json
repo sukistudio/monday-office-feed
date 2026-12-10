@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-10T15:04:22+07:00",
+ "updatedAt": "2026-12-10T15:05:36+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -99,7 +99,7 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "horizon-19 · ส่งงาน DONE",
+   "task": "รับงาน",
    "since": "2026-12-10T15:04:22+07:00",
    "model": "fable",
    "brief": "horizon-18",
@@ -107,9 +107,9 @@
   },
   {
    "id": "141-scout",
-   "status": "working",
+   "status": "idle",
    "task": "ส่งงาน DONE",
-   "since": "2026-12-10T15:04:22+07:00",
+   "since": "2026-12-10T15:05:36+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -341,6 +341,13 @@
    "kind": "hey",
    "from": "141-scout",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-10T15:05:19+07:00",
+   "kind": "ack",
+   "from": "14-horizon",
+   "to": "141-scout",
    "brief": ""
   }
  ],
