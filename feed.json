@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-11T00:25:02+07:00",
+ "updatedAt": "2026-12-11T00:27:29+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -98,9 +98,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "working",
+   "status": "idle",
    "task": "horizon-20 · รับงาน",
-   "since": "2026-12-11T00:07:06+07:00",
+   "since": "2026-12-11T00:27:29+07:00",
    "model": "fable",
    "brief": "horizon-20",
    "engine": "claude"
@@ -115,9 +115,9 @@
   },
   {
    "id": "142-chart",
-   "status": "working",
+   "status": "idle",
    "task": "horizon-20 · ส่งงาน DONE",
-   "since": "2026-12-11T00:21:56+07:00",
+   "since": "2026-12-11T00:25:42+07:00",
    "model": "opus",
    "engine": "claude"
   },
