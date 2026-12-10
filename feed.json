@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-11T00:18:03+07:00",
+ "updatedAt": "2026-12-11T00:18:44+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -108,7 +108,7 @@
   {
    "id": "141-scout",
    "status": "working",
-   "task": "ส่งงาน DONE",
+   "task": "horizon-20 · ส่งงาน DONE",
    "since": "2026-12-11T00:14:50+07:00",
    "model": "sonnet",
    "engine": "claude"
@@ -377,6 +377,20 @@
    "from": "14-horizon",
    "to": "143-sextant",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-11T00:18:06+07:00",
+   "kind": "hey",
+   "from": "141-scout",
+   "to": "142-chart",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-11T00:18:10+07:00",
+   "kind": "done",
+   "from": "141-scout",
+   "to": "14-horizon",
+   "brief": "horizon-20"
   }
  ],
  "projects": [
