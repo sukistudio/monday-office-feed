@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-10T09:02:35+07:00",
+ "updatedAt": "2026-12-10T09:06:46+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -334,13 +334,6 @@
    "kind": "done",
    "from": "11-tide",
    "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-10T08:34:09+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "113-shore",
    "brief": ""
   }
  ],
