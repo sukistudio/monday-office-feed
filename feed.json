@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-12T01:38:23+07:00",
+ "updatedAt": "2026-12-12T01:39:16+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -51,10 +51,9 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "beam-13 · รับงาน",
+   "task": "beam-13 · ส่งงาน DONE",
    "since": "2026-12-12T01:32:38+07:00",
    "model": "fable",
-   "brief": "beam-13",
    "engine": "claude"
   },
   {
@@ -63,14 +62,13 @@
    "task": "beam-13 · ส่งงาน DONE",
    "since": "2026-12-12T01:30:30+07:00",
    "model": "opus",
-   "brief": "beam-13",
    "engine": "claude"
   },
   {
    "id": "123-pulse",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-12T01:33:26+07:00",
+   "since": "2026-12-12T01:39:16+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -497,6 +495,34 @@
    "from": "124-halo-omx",
    "to": "12-beam",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-12T01:38:33+07:00",
+   "kind": "done",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-13"
+  },
+  {
+   "ts": "2026-12-12T01:38:37+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-12T01:38:42+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "123-pulse",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-12T01:39:12+07:00",
+   "kind": "done",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-13"
   }
  ],
  "projects": [
@@ -677,9 +703,9 @@
     "121-glow"
    ],
    "qa": "123-pulse",
-   "status": "open",
+   "status": "done",
    "since": "2026-12-12T01:24:09+07:00",
-   "updatedAt": "2026-12-12T01:32:11+07:00"
+   "updatedAt": "2026-12-12T01:38:33+07:00"
   },
   {
    "id": "horizon-19",
