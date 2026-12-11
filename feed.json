@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-11T22:46:44+07:00",
+ "updatedAt": "2026-12-11T22:51:10+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -378,80 +378,17 @@
    "brief": "horizon-19"
   },
   {
-   "ts": "2026-12-11T22:17:00+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "141-scout",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-11T22:17:27+07:00",
-   "kind": "hey",
-   "from": "141-scout",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-11T22:17:31+07:00",
-   "kind": "hey",
-   "from": "141-scout",
-   "to": "142-chart",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-11T22:17:58+07:00",
-   "kind": "hey",
-   "from": "141-scout",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-11T22:17:59+07:00",
-   "kind": "hey",
-   "from": "142-chart",
-   "to": "141-scout",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-11T22:18:03+07:00",
-   "kind": "hey",
-   "from": "142-chart",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-11T22:18:27+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-11T22:19:36+07:00",
-   "kind": "hey",
-   "from": "141-scout",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-11T22:20:32+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-11T22:20:32+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-11T22:21:43+07:00",
    "kind": "hey",
    "from": "14-horizon",
    "to": "141-scout",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-11T22:21:55+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
    "brief": ""
   },
   {
@@ -476,10 +413,10 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-11T22:22:38+07:00",
+   "ts": "2026-12-11T22:22:25+07:00",
    "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
+   "from": "14-horizon",
+   "to": "143-sextant",
    "brief": ""
   },
   {
