@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-12T01:41:19+07:00",
+ "updatedAt": "2026-12-12T01:42:10+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-12T01:38:23+07:00",
+   "since": "2026-12-12T01:42:10+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -171,7 +171,7 @@
   {
    "id": "124-halo-omx",
    "status": "working",
-   "task": "",
+   "task": "beam-13 · ส่งงาน DONE",
    "since": "2026-12-12T01:34:07+07:00",
    "model": "codex",
    "engine": "codex"
@@ -530,6 +530,20 @@
    "from": "12-beam",
    "to": "10-monday",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-12T01:41:32+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "123-pulse",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-12T01:41:36+07:00",
+   "kind": "done",
+   "from": "124-halo-omx",
+   "to": "12-beam",
+   "brief": "beam-13"
   }
  ],
  "projects": [
