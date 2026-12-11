@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-12T01:23:57+07:00",
+ "updatedAt": "2026-12-12T01:24:47+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -54,6 +54,7 @@
    "task": "",
    "since": "2026-12-12T01:22:36+07:00",
    "model": "fable",
+   "brief": "beam-13",
    "engine": "claude"
   },
   {
@@ -62,6 +63,7 @@
    "task": "",
    "since": "2026-12-08T06:16:12+07:00",
    "model": "opus",
+   "brief": "beam-13",
    "engine": "claude"
   },
   {
@@ -383,6 +385,13 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-12T01:24:09+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": ""
   }
  ],
  "projects": [
@@ -554,6 +563,19 @@
   }
  ],
  "briefs": [
+  {
+   "id": "beam-13",
+   "title": "beam-13",
+   "project": null,
+   "lead": "12-beam",
+   "assignees": [
+    "121-glow"
+   ],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-12T01:24:09+07:00",
+   "updatedAt": "2026-12-12T01:24:09+07:00"
+  },
   {
    "id": "horizon-19",
    "title": "horizon-19",
