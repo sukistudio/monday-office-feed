@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-12T01:29:41+07:00",
+ "updatedAt": "2026-12-12T01:31:48+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-12T01:29:41+07:00",
+   "since": "2026-12-12T01:31:48+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -59,9 +59,9 @@
   },
   {
    "id": "121-glow",
-   "status": "working",
+   "status": "idle",
    "task": "beam-13 · ส่งงาน DONE",
-   "since": "2026-12-12T01:27:17+07:00",
+   "since": "2026-12-12T01:30:30+07:00",
    "model": "opus",
    "brief": "beam-13",
    "engine": "claude"
