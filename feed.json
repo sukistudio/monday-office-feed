@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-12T01:27:17+07:00",
+ "updatedAt": "2026-12-12T01:28:07+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -124,9 +124,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-12T01:27:17+07:00",
+   "since": "2026-12-12T01:28:07+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -420,6 +420,13 @@
    "from": "12-beam",
    "to": "121-glow",
    "brief": "beam-13"
+  },
+  {
+   "ts": "2026-12-12T01:27:23+07:00",
+   "kind": "hey",
+   "from": "121-glow",
+   "to": "12-beam",
+   "brief": ""
   }
  ],
  "projects": [
