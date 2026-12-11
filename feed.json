@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-12T06:41:23+07:00",
+ "updatedAt": "2026-12-12T06:45:52+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -412,20 +412,6 @@
    "from": "12-beam",
    "to": "123-pulse",
    "brief": "beam-13"
-  },
-  {
-   "ts": "2026-12-12T06:14:40+07:00",
-   "kind": "hey",
-   "from": "141-scout",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-12T06:14:44+07:00",
-   "kind": "hey",
-   "from": "141-scout",
-   "to": "14-horizon",
-   "brief": ""
   },
   {
    "ts": "2026-12-12T06:17:20+07:00",
