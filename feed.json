@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-11T22:24:43+07:00",
+ "updatedAt": "2026-12-11T22:26:56+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-11T22:24:43+07:00",
+   "since": "2026-12-11T22:26:56+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -106,9 +106,9 @@
   },
   {
    "id": "141-scout",
-   "status": "idle",
+   "status": "working",
    "task": "horizon-20 · ส่งงาน DONE",
-   "since": "2026-12-11T22:23:11+07:00",
+   "since": "2026-12-11T22:26:56+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -122,9 +122,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-11T22:24:03+07:00",
+   "since": "2026-12-11T22:26:56+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -543,6 +543,27 @@
    "kind": "hey",
    "from": "143-sextant",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-11T22:26:43+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "141-scout",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-11T22:26:48+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-11T22:26:52+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "10-monday",
    "brief": ""
   }
  ],
