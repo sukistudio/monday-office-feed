@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-12T08:32:31+07:00",
+ "updatedAt": "2026-12-12T08:33:28+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -195,14 +195,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-10T08:33:12+07:00",
-   "kind": "merged",
-   "from": "",
-   "to": "",
-   "brief": "",
-   "title": "PR #46 ออฟฟิศ 3D · MERGED"
-  },
   {
    "ts": "2026-12-10T08:34:05+07:00",
    "kind": "done",
