@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-13T00:29:37+07:00",
+ "updatedAt": "2026-12-13T00:32:03+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -195,13 +195,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-11T00:31:52+07:00",
-   "kind": "ack",
-   "from": "14-horizon",
-   "to": "142-chart",
-   "brief": "horizon-20"
-  },
   {
    "ts": "2026-12-11T00:32:13+07:00",
    "kind": "ack",
@@ -604,7 +597,7 @@
    "assignees": [],
    "qa": null,
    "status": "done",
-   "since": "2026-12-11T00:30:11+07:00",
+   "since": "2026-12-11T00:32:13+07:00",
    "updatedAt": "2026-12-11T00:33:04+07:00"
   }
  ],
