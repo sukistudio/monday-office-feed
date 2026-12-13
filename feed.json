@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-13T09:00:27+07:00",
+ "updatedAt": "2026-12-13T09:02:50+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -20,7 +20,6 @@
    "task": "",
    "since": "2026-12-11T09:03:41+07:00",
    "model": "fable",
-   "brief": "tide-71",
    "engine": "claude"
   },
   {
@@ -132,9 +131,9 @@
   },
   {
    "id": "15-atlas",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-13T09:00:27+07:00",
+   "since": "2026-12-13T09:02:08+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -547,17 +546,6 @@
    "status": "open",
    "since": "2026-12-11T22:07:40+07:00",
    "updatedAt": "2026-12-11T22:07:40+07:00"
-  },
-  {
-   "id": "tide-71",
-   "title": "tide-71",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-11T09:00:27+07:00",
-   "updatedAt": "2026-12-11T09:00:27+07:00"
   }
  ],
  "warnings": [
