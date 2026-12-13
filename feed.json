@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-13T22:07:33+07:00",
+ "updatedAt": "2026-12-13T22:08:23+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -362,6 +362,20 @@
    "from": "14-horizon",
    "to": "142-chart",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-13T22:07:34+07:00",
+   "kind": "ack",
+   "from": "14-horizon",
+   "to": "141-scout",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-13T22:07:37+07:00",
+   "kind": "hey",
+   "from": "142-chart",
+   "to": "14-horizon",
+   "brief": ""
   }
  ],
  "projects": [
@@ -565,8 +579,8 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-11T22:07:40+07:00",
-   "updatedAt": "2026-12-11T22:07:40+07:00"
+   "since": "2026-12-11T22:08:54+07:00",
+   "updatedAt": "2026-12-11T22:08:54+07:00"
   }
  ],
  "warnings": [
