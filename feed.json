@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-14T01:22:17+07:00",
+ "updatedAt": "2026-12-14T01:24:42+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -61,7 +61,6 @@
    "task": "beam-13 · ส่งงาน DONE",
    "since": "2026-12-12T01:30:30+07:00",
    "model": "opus",
-   "brief": "beam-13",
    "engine": "claude"
   },
   {
@@ -553,12 +552,10 @@
    "title": "beam-13",
    "project": null,
    "lead": "12-beam",
-   "assignees": [
-    "121-glow"
-   ],
+   "assignees": [],
    "qa": "123-pulse",
    "status": "open",
-   "since": "2026-12-12T01:24:09+07:00",
+   "since": "2026-12-12T01:27:07+07:00",
    "updatedAt": "2026-12-12T01:44:14+07:00"
   }
  ],
