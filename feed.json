@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-13T22:21:29+07:00",
+ "updatedAt": "2026-12-13T22:22:27+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-13T06:10:57+07:00",
+   "since": "2026-12-13T22:22:27+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -432,6 +432,20 @@
    "from": "142-chart",
    "to": "14-horizon",
    "brief": "horizon-20"
+  },
+  {
+   "ts": "2026-12-13T22:22:01+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-13T22:22:06+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
   }
  ],
  "projects": [
@@ -635,8 +649,8 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-11T22:21:43+07:00",
-   "updatedAt": "2026-12-11T22:21:43+07:00"
+   "since": "2026-12-11T22:26:43+07:00",
+   "updatedAt": "2026-12-11T22:26:43+07:00"
   }
  ],
  "warnings": [
