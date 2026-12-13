@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-13T22:15:20+07:00",
+ "updatedAt": "2026-12-13T22:19:49+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -635,8 +635,8 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-11T22:16:09+07:00",
-   "updatedAt": "2026-12-11T22:16:09+07:00"
+   "since": "2026-12-11T22:21:43+07:00",
+   "updatedAt": "2026-12-11T22:21:43+07:00"
   }
  ],
  "warnings": [
