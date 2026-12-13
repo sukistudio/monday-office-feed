@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-13T22:08:23+07:00",
+ "updatedAt": "2026-12-13T22:09:51+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -116,16 +116,16 @@
   {
    "id": "142-chart",
    "status": "working",
-   "task": "horizon-20 · รับงาน",
+   "task": "horizon-20 · ส่งงาน DONE",
    "since": "2026-12-13T22:05:55+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-13T06:10:57+07:00",
+   "since": "2026-12-13T22:09:13+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -376,6 +376,20 @@
    "from": "142-chart",
    "to": "14-horizon",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-13T22:09:15+07:00",
+   "kind": "hey",
+   "from": "142-chart",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-13T22:09:19+07:00",
+   "kind": "done",
+   "from": "142-chart",
+   "to": "14-horizon",
+   "brief": "horizon-20"
   }
  ],
  "projects": [
@@ -579,8 +593,8 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-11T22:08:54+07:00",
-   "updatedAt": "2026-12-11T22:08:54+07:00"
+   "since": "2026-12-11T22:11:44+07:00",
+   "updatedAt": "2026-12-11T22:11:44+07:00"
   }
  ],
  "warnings": [
