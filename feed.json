@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-15T06:05:56+07:00",
+ "updatedAt": "2026-12-15T06:07:23+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -105,9 +105,9 @@
   },
   {
    "id": "141-scout",
-   "status": "working",
+   "status": "idle",
    "task": "รับงาน",
-   "since": "2026-12-15T06:05:06+07:00",
+   "since": "2026-12-15T06:06:45+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
