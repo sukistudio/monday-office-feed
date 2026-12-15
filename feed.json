@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-15T22:08:36+07:00",
+ "updatedAt": "2026-12-15T22:09:26+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -194,13 +194,6 @@
  ],
  "events": [
   {
-   "ts": "2026-12-13T22:09:19+07:00",
-   "kind": "done",
-   "from": "142-chart",
-   "to": "14-horizon",
-   "brief": "horizon-20"
-  },
-  {
    "ts": "2026-12-13T22:12:39+07:00",
    "kind": "ack",
    "from": "142-chart",
@@ -310,6 +303,27 @@
    "kind": "hey",
    "from": "14-horizon",
    "to": "142-chart",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-15T22:08:45+07:00",
+   "kind": "hey",
+   "from": "142-chart",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-15T22:09:16+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "141-scout",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-15T22:09:23+07:00",
+   "kind": "hey",
+   "from": "141-scout",
+   "to": "14-horizon",
    "brief": ""
   }
  ],
@@ -501,8 +515,8 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-13T22:09:15+07:00",
-   "updatedAt": "2026-12-13T22:09:15+07:00"
+   "since": "2026-12-13T22:10:24+07:00",
+   "updatedAt": "2026-12-13T22:10:24+07:00"
   }
  ],
  "warnings": [
