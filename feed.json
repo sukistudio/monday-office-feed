@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-16T06:09:03+07:00",
+ "updatedAt": "2026-12-16T06:10:38+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-15T22:24:18+07:00",
+   "since": "2026-12-16T06:10:38+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -121,9 +121,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-16T06:08:23+07:00",
+   "since": "2026-12-16T06:10:38+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -193,13 +193,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-14T06:10:18+07:00",
-   "kind": "ack",
-   "from": "141-scout",
-   "to": "14-horizon",
-   "brief": ""
-  },
   {
    "ts": "2026-12-14T06:11:21+07:00",
    "kind": "brief",
@@ -324,6 +317,20 @@
    "kind": "hey",
    "from": "143-sextant",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-16T06:10:14+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-16T06:10:18+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "10-monday",
    "brief": ""
   }
  ],
@@ -497,17 +504,6 @@
  ],
  "briefs": [
   {
-   "id": "horizon-19",
-   "title": "horizon-19",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "done",
-   "since": "2026-12-14T06:09:50+07:00",
-   "updatedAt": "2026-12-14T06:15:45+07:00"
-  },
-  {
    "id": "horizon-20",
    "title": "horizon-20",
    "project": null,
@@ -515,8 +511,19 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-14T06:09:55+07:00",
-   "updatedAt": "2026-12-14T06:09:55+07:00"
+   "since": "2026-12-14T22:19:09+07:00",
+   "updatedAt": "2026-12-14T22:19:09+07:00"
+  },
+  {
+   "id": "horizon-19",
+   "title": "horizon-19",
+   "project": null,
+   "lead": "14-horizon",
+   "assignees": [],
+   "qa": null,
+   "status": "done",
+   "since": "2026-12-14T06:11:25+07:00",
+   "updatedAt": "2026-12-14T06:15:45+07:00"
   }
  ],
  "warnings": [
