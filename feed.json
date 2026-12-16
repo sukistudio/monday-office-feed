@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-17T06:54:30+07:00",
+ "updatedAt": "2026-12-17T06:55:20+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -40,9 +40,9 @@
   },
   {
    "id": "113-shore",
-   "status": "working",
+   "status": "idle",
    "task": "ตรวจผ่าน",
-   "since": "2026-12-17T06:51:23+07:00",
+   "since": "2026-12-17T06:55:20+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -702,6 +702,13 @@
    "kind": "qa-pass",
    "from": "113-shore",
    "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:54:33+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "10-monday",
    "brief": ""
   }
  ],
