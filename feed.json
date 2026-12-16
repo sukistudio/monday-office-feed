@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-16T15:05:20+07:00",
+ "updatedAt": "2026-12-16T15:06:12+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -105,9 +105,9 @@
   },
   {
    "id": "141-scout",
-   "status": "working",
+   "status": "idle",
    "task": "รับงาน",
-   "since": "2026-12-16T15:04:27+07:00",
+   "since": "2026-12-16T15:06:12+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -194,13 +194,6 @@
  ],
  "events": [
   {
-   "ts": "2026-12-14T15:05:46+07:00",
-   "kind": "ack",
-   "from": "14-horizon",
-   "to": "141-scout",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-14T22:18:26+07:00",
    "kind": "ack",
    "from": "141-scout",
@@ -275,6 +268,13 @@
    "kind": "hey",
    "from": "141-scout",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-16T15:05:48+07:00",
+   "kind": "ack",
+   "from": "14-horizon",
+   "to": "141-scout",
    "brief": ""
   }
  ],
