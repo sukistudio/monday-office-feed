@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-16T18:12:04+07:00",
+ "updatedAt": "2026-12-16T18:14:15+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -16,9 +16,9 @@
   },
   {
    "id": "11-tide",
-   "status": "idle",
+   "status": "working",
    "task": "ส่งงาน DONE",
-   "since": "2026-12-16T18:10:35+07:00",
+   "since": "2026-12-16T18:14:15+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -463,6 +463,13 @@
    "ts": "2026-12-16T18:11:28+07:00",
    "kind": "progress",
    "from": "111-ripple",
+   "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-16T18:14:15+07:00",
+   "kind": "qa-pass",
+   "from": "113-shore",
    "to": "11-tide",
    "brief": ""
   }
