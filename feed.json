@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-17T06:34:40+07:00",
+ "updatedAt": "2026-12-17T06:35:25+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -56,17 +56,17 @@
   },
   {
    "id": "121-glow",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-12T01:30:30+07:00",
+   "since": "2026-12-17T06:35:25+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "123-pulse",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-12T01:45:26+07:00",
+   "since": "2026-12-17T06:35:25+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -130,16 +130,16 @@
   {
    "id": "15-atlas",
    "status": "working",
-   "task": "ส่งงาน DONE",
+   "task": "รับงาน",
    "since": "2026-12-17T06:33:55+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "151-survey",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-11-24T15:53:35+07:00",
+   "since": "2026-12-17T06:35:25+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -169,9 +169,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-12T01:43:03+07:00",
+   "since": "2026-12-17T06:35:25+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -583,6 +583,34 @@
    "kind": "hey",
    "from": "13-harbor",
    "to": "133-lantern",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:34:45+07:00",
+   "kind": "ack",
+   "from": "13-harbor",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:35:18+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:35:24+07:00",
+   "kind": "ack",
+   "from": "15-atlas",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:35:24+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "123-pulse",
    "brief": ""
   }
  ],
