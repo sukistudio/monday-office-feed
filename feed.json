@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-16T18:15:10+07:00",
+ "updatedAt": "2026-12-16T18:16:52+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -16,17 +16,17 @@
   },
   {
    "id": "11-tide",
-   "status": "working",
+   "status": "idle",
    "task": "ส่งงาน DONE",
-   "since": "2026-12-16T18:14:15+07:00",
+   "since": "2026-12-16T18:16:52+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "111-ripple",
-   "status": "working",
+   "status": "idle",
    "task": "ส่ง PROGRESS",
-   "since": "2026-12-16T18:15:10+07:00",
+   "since": "2026-12-16T18:16:52+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -485,6 +485,13 @@
    "kind": "hey",
    "from": "11-tide",
    "to": "111-ripple",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-16T18:15:13+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "113-shore",
    "brief": ""
   }
  ],
