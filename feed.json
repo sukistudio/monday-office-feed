@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-16T17:32:44+07:00",
+ "updatedAt": "2026-12-16T17:33:33+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -16,9 +16,9 @@
   },
   {
    "id": "11-tide",
-   "status": "idle",
+   "status": "working",
    "task": "ส่ง PROGRESS",
-   "since": "2026-12-16T17:31:11+07:00",
+   "since": "2026-12-16T17:33:33+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -336,6 +336,13 @@
   {
    "ts": "2026-12-16T17:32:27+07:00",
    "kind": "progress",
+   "from": "15-atlas",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-16T17:33:31+07:00",
+   "kind": "hey",
    "from": "15-atlas",
    "to": "10-monday",
    "brief": ""
