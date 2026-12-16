@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-16T17:48:48+07:00",
+ "updatedAt": "2026-12-16T17:49:32+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -17,7 +17,7 @@
   {
    "id": "11-tide",
    "status": "working",
-   "task": "ส่งงาน DONE",
+   "task": "รับงาน",
    "since": "2026-12-16T17:33:33+07:00",
    "model": "fable",
    "engine": "claude"
@@ -408,6 +408,20 @@
    "kind": "hey",
    "from": "13-harbor",
    "to": "133-lantern",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-16T17:49:05+07:00",
+   "kind": "hey",
+   "from": "15-atlas",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-16T17:49:13+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "10-monday",
    "brief": ""
   }
  ],
