@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-16T22:06:16+07:00",
+ "updatedAt": "2026-12-16T22:09:08+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -96,9 +96,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "idle",
+   "status": "working",
    "task": "แจกงาน",
-   "since": "2026-12-16T15:30:52+07:00",
+   "since": "2026-12-16T22:09:08+07:00",
    "model": "fable",
    "brief": "horizon-19",
    "engine": "claude"
@@ -113,9 +113,9 @@
   },
   {
    "id": "142-chart",
-   "status": "idle",
+   "status": "working",
    "task": "horizon-20 · รับงาน",
-   "since": "2026-12-16T15:26:34+07:00",
+   "since": "2026-12-16T22:09:08+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -401,6 +401,20 @@
    "kind": "qa-pass",
    "from": "113-shore",
    "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-16T22:08:51+07:00",
+   "kind": "hey",
+   "from": "141-scout",
+   "to": "142-chart",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-16T22:08:55+07:00",
+   "kind": "hey",
+   "from": "141-scout",
+   "to": "14-horizon",
    "brief": ""
   }
  ],
