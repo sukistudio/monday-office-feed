@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-17T06:46:37+07:00",
+ "updatedAt": "2026-12-17T06:47:26+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -24,9 +24,9 @@
   },
   {
    "id": "111-ripple",
-   "status": "idle",
+   "status": "working",
    "task": "ส่ง PROGRESS",
-   "since": "2026-12-17T06:46:37+07:00",
+   "since": "2026-12-17T06:47:26+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -623,6 +623,20 @@
   {
    "ts": "2026-12-17T06:46:17+07:00",
    "kind": "hey",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:47:08+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "111-ripple",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:47:13+07:00",
+   "kind": "ack",
    "from": "11-tide",
    "to": "10-monday",
    "brief": ""
