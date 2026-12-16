@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-16T17:31:54+07:00",
+ "updatedAt": "2026-12-16T17:32:44+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-16T17:27:02+07:00",
+   "since": "2026-12-16T17:32:44+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -130,7 +130,7 @@
   {
    "id": "15-atlas",
    "status": "working",
-   "task": "",
+   "task": "ส่ง PROGRESS",
    "since": "2026-12-16T17:31:54+07:00",
    "model": "fable",
    "engine": "claude"
@@ -331,6 +331,13 @@
    "kind": "hey",
    "from": "11-tide",
    "to": "113-shore",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-16T17:32:27+07:00",
+   "kind": "progress",
+   "from": "15-atlas",
+   "to": "10-monday",
    "brief": ""
   }
  ],
