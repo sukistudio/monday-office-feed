@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-17T06:37:48+07:00",
+ "updatedAt": "2026-12-17T06:39:22+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -17,16 +17,16 @@
   {
    "id": "11-tide",
    "status": "working",
-   "task": "ส่งงาน DONE",
+   "task": "แจกงาน",
    "since": "2026-12-17T06:09:29+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "111-ripple",
-   "status": "idle",
+   "status": "working",
    "task": "ส่ง PROGRESS",
-   "since": "2026-12-16T18:16:52+07:00",
+   "since": "2026-12-17T06:38:41+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -48,9 +48,9 @@
   },
   {
    "id": "12-beam",
-   "status": "working",
+   "status": "idle",
    "task": "ส่งงาน DONE",
-   "since": "2026-12-17T06:33:55+07:00",
+   "since": "2026-12-17T06:38:41+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -425,48 +425,6 @@
    "brief": "horizon-20"
   },
   {
-   "ts": "2026-12-17T06:08:16+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-17T06:08:20+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-17T06:08:29+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "141-scout",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-17T06:09:07+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-17T06:09:09+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-17T06:09:13+07:00",
-   "kind": "hey",
-   "from": "141-scout",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-17T06:11:10+07:00",
    "kind": "hey",
    "from": "14-horizon",
@@ -681,6 +639,20 @@
    "kind": "done",
    "from": "12-beam",
    "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:38:42+07:00",
+   "kind": "brief",
+   "from": "11-tide",
+   "to": "111-ripple",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:39:08+07:00",
+   "kind": "hey",
+   "from": "111-ripple",
+   "to": "11-tide",
    "brief": ""
   }
  ],
