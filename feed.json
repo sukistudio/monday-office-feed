@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-16T17:29:24+07:00",
+ "updatedAt": "2026-12-16T17:30:16+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -40,9 +40,9 @@
   },
   {
    "id": "113-shore",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-10T08:33:22+07:00",
+   "since": "2026-12-16T17:30:16+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -324,6 +324,13 @@
    "kind": "hey",
    "from": "11-tide",
    "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-16T17:29:35+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "113-shore",
    "brief": ""
   }
  ],
