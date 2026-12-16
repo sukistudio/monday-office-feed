@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-17T06:35:25+07:00",
+ "updatedAt": "2026-12-17T06:36:11+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
@@ -49,7 +49,7 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "",
+   "task": "รับงาน",
    "since": "2026-12-17T06:33:55+07:00",
    "model": "fable",
    "engine": "claude"
@@ -57,7 +57,7 @@
   {
    "id": "121-glow",
    "status": "working",
-   "task": "",
+   "task": "รับงาน",
    "since": "2026-12-17T06:35:25+07:00",
    "model": "opus",
    "engine": "claude"
@@ -80,9 +80,9 @@
   },
   {
    "id": "131-ledger",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-17T06:34:40+07:00",
+   "since": "2026-12-17T06:36:11+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -425,13 +425,6 @@
    "brief": "horizon-20"
   },
   {
-   "ts": "2026-12-17T06:06:07+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-17T06:08:16+07:00",
    "kind": "hey",
    "from": "14-horizon",
@@ -611,6 +604,62 @@
    "kind": "hey",
    "from": "12-beam",
    "to": "123-pulse",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:35:29+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "124-halo-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:35:29+07:00",
+   "kind": "hey",
+   "from": "15-atlas",
+   "to": "151-survey",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:35:31+07:00",
+   "kind": "ack",
+   "from": "121-glow",
+   "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:35:33+07:00",
+   "kind": "hey",
+   "from": "15-atlas",
+   "to": "152-hearth",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:35:38+07:00",
+   "kind": "hey",
+   "from": "15-atlas",
+   "to": "153-plumb",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:35:41+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:35:43+07:00",
+   "kind": "ack",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:35:50+07:00",
+   "kind": "hey",
+   "from": "13-harbor",
+   "to": "10-monday",
    "brief": ""
   }
  ],
