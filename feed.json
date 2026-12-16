@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-17T06:36:11+07:00",
+ "updatedAt": "2026-12-17T06:36:58+07:00",
  "pending": 17,
  "pendingNow": 12,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-17T06:32:27+07:00",
+   "since": "2026-12-17T06:36:58+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -64,17 +64,17 @@
   },
   {
    "id": "123-pulse",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-17T06:35:25+07:00",
+   "since": "2026-12-17T06:36:58+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
   {
    "id": "13-harbor",
-   "status": "working",
+   "status": "idle",
    "task": "รับงาน",
-   "since": "2026-12-17T06:33:55+07:00",
+   "since": "2026-12-17T06:36:58+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -88,9 +88,9 @@
   },
   {
    "id": "133-lantern",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-17T06:34:40+07:00",
+   "since": "2026-12-17T06:36:58+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -129,17 +129,17 @@
   },
   {
    "id": "15-atlas",
-   "status": "working",
+   "status": "idle",
    "task": "รับงาน",
-   "since": "2026-12-17T06:33:55+07:00",
+   "since": "2026-12-17T06:36:58+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "151-survey",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-17T06:35:25+07:00",
+   "since": "2026-12-17T06:36:58+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -169,9 +169,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-17T06:35:25+07:00",
+   "since": "2026-12-17T06:36:58+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -659,6 +659,20 @@
    "ts": "2026-12-17T06:35:50+07:00",
    "kind": "hey",
    "from": "13-harbor",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:36:14+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T06:36:18+07:00",
+   "kind": "done",
+   "from": "11-tide",
    "to": "10-monday",
    "brief": ""
   }
