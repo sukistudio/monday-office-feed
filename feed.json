@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-17T14:10:08+07:00",
+ "updatedAt": "2026-12-17T14:11:01+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-17T06:59:31+07:00",
+   "since": "2026-12-17T14:11:01+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -554,6 +554,20 @@
    "ts": "2026-12-17T06:57:15+07:00",
    "kind": "done",
    "from": "11-tide",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T14:10:16+07:00",
+   "kind": "done",
+   "from": "15-atlas",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-17T14:10:56+07:00",
+   "kind": "ack",
+   "from": "15-atlas",
    "to": "10-monday",
    "brief": ""
   }
