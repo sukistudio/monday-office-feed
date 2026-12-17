@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-17T07:19:23+07:00",
+ "updatedAt": "2026-12-17T07:23:24+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -516,13 +516,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-17T06:51:03+07:00",
-   "kind": "hey",
-   "from": "111-ripple",
-   "to": "113-shore",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-17T06:51:07+07:00",
    "kind": "progress",
    "from": "111-ripple",
@@ -534,13 +527,6 @@
    "kind": "ack",
    "from": "11-tide",
    "to": "111-ripple",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-17T06:51:36+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "10-monday",
    "brief": ""
   },
   {
