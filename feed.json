@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-18T06:36:37+07:00",
+ "updatedAt": "2026-12-18T06:37:25+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-18T06:34:34+07:00",
+   "since": "2026-12-18T06:37:25+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -572,24 +572,24 @@
    "brief": "horizon-20"
   },
   {
-   "ts": "2026-12-18T06:07:18+07:00",
-   "kind": "hey",
-   "from": "141-scout",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-18T06:07:22+07:00",
+   "ts": "2026-12-18T06:08:05+07:00",
    "kind": "hey",
    "from": "141-scout",
    "to": "14-horizon",
    "brief": ""
   },
   {
-   "ts": "2026-12-18T06:07:23+07:00",
+   "ts": "2026-12-18T06:08:08+07:00",
    "kind": "hey",
    "from": "14-horizon",
    "to": "141-scout",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-18T06:08:10+07:00",
+   "kind": "hey",
+   "from": "141-scout",
+   "to": "143-sextant",
    "brief": ""
   },
   {
@@ -614,13 +614,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-18T06:09:26+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "141-scout",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-18T06:09:30+07:00",
    "kind": "hey",
    "from": "14-horizon",
@@ -628,17 +621,17 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-18T06:10:04+07:00",
+   "ts": "2026-12-18T06:10:15+07:00",
    "kind": "hey",
-   "from": "141-scout",
-   "to": "14-horizon",
+   "from": "14-horizon",
+   "to": "141-scout",
    "brief": ""
   },
   {
-   "ts": "2026-12-18T06:10:08+07:00",
+   "ts": "2026-12-18T06:10:29+07:00",
    "kind": "hey",
    "from": "141-scout",
-   "to": "143-sextant",
+   "to": "14-horizon",
    "brief": ""
   },
   {
@@ -646,6 +639,13 @@
    "kind": "hey",
    "from": "143-sextant",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-18T06:10:58+07:00",
+   "kind": "hey",
+   "from": "141-scout",
+   "to": "143-sextant",
    "brief": ""
   },
   {
@@ -786,6 +786,20 @@
    "kind": "hey",
    "from": "14-horizon",
    "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-18T06:37:02+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-18T06:37:06+07:00",
+   "kind": "ack",
+   "from": "14-horizon",
+   "to": "10-monday",
    "brief": ""
   }
  ],
