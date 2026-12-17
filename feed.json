@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-17T14:11:01+07:00",
+ "updatedAt": "2026-12-17T14:13:13+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-17T14:11:01+07:00",
+   "since": "2026-12-17T14:12:31+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -129,9 +129,9 @@
   },
   {
    "id": "15-atlas",
-   "status": "working",
+   "status": "idle",
    "task": "รับงาน",
-   "since": "2026-12-17T14:10:08+07:00",
+   "since": "2026-12-17T14:11:52+07:00",
    "model": "fable",
    "engine": "claude"
   },
