@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-18T06:43:23+07:00",
+ "updatedAt": "2026-12-18T06:44:07+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -33,9 +33,9 @@
   },
   {
    "id": "112-swell",
-   "status": "working",
+   "status": "idle",
    "task": "tide-76 · ส่ง PROGRESS",
-   "since": "2026-12-18T06:39:45+07:00",
+   "since": "2026-12-18T06:44:07+07:00",
    "model": "opus",
    "brief": "tide-76",
    "engine": "claude"
@@ -123,9 +123,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-18T06:41:18+07:00",
+   "since": "2026-12-18T06:44:07+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -581,31 +581,17 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-18T06:13:27+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-18T06:13:35+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "141-scout",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-18T06:13:40+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "142-chart",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-18T06:14:16+07:00",
    "kind": "hey",
    "from": "143-sextant",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-18T06:15:15+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "142-chart",
    "brief": ""
   },
   {
@@ -775,6 +761,13 @@
    "from": "112-swell",
    "to": "11-tide",
    "brief": "tide-76"
+  },
+  {
+   "ts": "2026-12-18T06:44:06+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
   }
  ],
  "projects": [
