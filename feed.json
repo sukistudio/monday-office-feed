@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-17T22:08:39+07:00",
+ "updatedAt": "2026-12-17T22:10:07+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -105,9 +105,9 @@
   },
   {
    "id": "141-scout",
-   "status": "idle",
+   "status": "working",
    "task": "รับงาน",
-   "since": "2026-12-17T22:07:07+07:00",
+   "since": "2026-12-17T22:10:07+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -193,13 +193,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-15T22:09:58+07:00",
-   "kind": "done",
-   "from": "142-chart",
-   "to": "14-horizon",
-   "brief": ""
-  },
   {
    "ts": "2026-12-15T22:12:37+07:00",
    "kind": "ack",
@@ -577,6 +570,13 @@
    "from": "142-chart",
    "to": "14-horizon",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-17T22:10:01+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "141-scout",
+   "brief": ""
   }
  ],
  "projects": [
@@ -767,8 +767,8 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-15T22:08:45+07:00",
-   "updatedAt": "2026-12-15T22:08:45+07:00"
+   "since": "2026-12-15T22:12:37+07:00",
+   "updatedAt": "2026-12-15T22:12:37+07:00"
   }
  ],
  "warnings": [
