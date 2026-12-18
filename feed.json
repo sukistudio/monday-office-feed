@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-18T17:59:13+07:00",
+ "updatedAt": "2026-12-18T18:03:13+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -195,13 +195,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-16T18:02:56+07:00",
-   "kind": "qa-pass",
-   "from": "113-shore",
-   "to": "11-tide",
-   "brief": ""
-  },
   {
    "ts": "2026-12-16T18:08:37+07:00",
    "kind": "done",
