@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-18T09:00:11+07:00",
+ "updatedAt": "2026-12-18T09:01:05+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -16,11 +16,11 @@
   },
   {
    "id": "11-tide",
-   "status": "idle",
+   "status": "working",
    "task": "tide-76 · รับงาน",
-   "since": "2026-12-18T06:53:55+07:00",
+   "since": "2026-12-18T09:01:05+07:00",
    "model": "fable",
-   "brief": "tide-76",
+   "brief": "tide-71",
    "engine": "claude"
   },
   {
@@ -691,6 +691,13 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-18T09:00:24+07:00",
+   "kind": "hey",
+   "from": "111-ripple",
+   "to": "11-tide",
+   "brief": ""
   }
  ],
  "projects": [
@@ -862,6 +869,17 @@
   }
  ],
  "briefs": [
+  {
+   "id": "tide-71",
+   "title": "tide-71",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-18T09:00:24+07:00",
+   "updatedAt": "2026-12-18T09:00:24+07:00"
+  },
   {
    "id": "tide-76",
    "title": "tide-76",
