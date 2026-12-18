@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-18T09:26:40+07:00",
+ "updatedAt": "2026-12-18T09:29:03+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -16,9 +16,9 @@
   },
   {
    "id": "11-tide",
-   "status": "working",
+   "status": "idle",
    "task": "tide-71 · แจกงาน",
-   "since": "2026-12-18T09:25:50+07:00",
+   "since": "2026-12-18T09:28:18+07:00",
    "model": "fable",
    "brief": "tide-71",
    "engine": "claude"
