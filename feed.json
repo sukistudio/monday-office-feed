@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-18T22:11:09+07:00",
+ "updatedAt": "2026-12-18T22:12:40+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -98,9 +98,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "working",
+   "status": "idle",
    "task": "ส่งงาน DONE",
-   "since": "2026-12-18T22:08:03+07:00",
+   "since": "2026-12-18T22:12:40+07:00",
    "model": "fable",
    "brief": "horizon-19",
    "engine": "claude"
