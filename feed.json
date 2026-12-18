@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-18T09:10:22+07:00",
+ "updatedAt": "2026-12-18T09:11:16+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -16,9 +16,9 @@
   },
   {
    "id": "11-tide",
-   "status": "idle",
+   "status": "working",
    "task": "tide-71 · แจกงาน",
-   "since": "2026-12-18T09:05:25+07:00",
+   "since": "2026-12-18T09:11:16+07:00",
    "model": "fable",
    "brief": "tide-71",
    "engine": "claude"
@@ -42,9 +42,9 @@
   },
   {
    "id": "113-shore",
-   "status": "idle",
+   "status": "working",
    "task": "tide-76 · ตรวจผ่าน",
-   "since": "2026-12-18T06:46:26+07:00",
+   "since": "2026-12-18T09:11:16+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -712,6 +712,20 @@
    "from": "111-ripple",
    "to": "11-tide",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-18T09:11:09+07:00",
+   "kind": "hey",
+   "from": "111-ripple",
+   "to": "113-shore",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-18T09:11:13+07:00",
+   "kind": "hey",
+   "from": "111-ripple",
+   "to": "11-tide",
+   "brief": ""
   }
  ],
  "projects": [
@@ -889,7 +903,7 @@
    "project": null,
    "lead": "11-tide",
    "assignees": [],
-   "qa": null,
+   "qa": "113-shore",
    "status": "open",
    "since": "2026-12-18T09:00:24+07:00",
    "updatedAt": "2026-12-18T09:00:24+07:00"
