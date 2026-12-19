@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-20T06:44:55+07:00",
+ "updatedAt": "2026-12-20T06:45:56+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -194,13 +194,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-18T06:45:32+07:00",
-   "kind": "qa-pass",
-   "from": "113-shore",
-   "to": "11-tide",
-   "brief": "tide-76"
-  },
   {
    "ts": "2026-12-18T06:46:14+07:00",
    "kind": "done",
@@ -510,7 +503,7 @@
    "assignees": [],
    "qa": "113-shore",
    "status": "open",
-   "since": "2026-12-18T06:45:32+07:00",
+   "since": "2026-12-18T06:46:14+07:00",
    "updatedAt": "2026-12-18T06:46:22+07:00"
   }
  ],
