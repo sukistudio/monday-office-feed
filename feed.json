@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-19T15:52:11+07:00",
+ "updatedAt": "2026-12-19T15:56:48+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -388,13 +388,6 @@
    "ts": "2026-12-18T22:13:25+07:00",
    "kind": "done",
    "from": "142-chart",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-19T15:22:17+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
    "to": "14-horizon",
    "brief": ""
   }
