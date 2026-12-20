@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-20T09:35:04+07:00",
+ "updatedAt": "2026-12-20T09:37:39+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -20,7 +20,6 @@
    "task": "",
    "since": "2026-12-18T09:36:45+07:00",
    "model": "fable",
-   "brief": "tide-71",
    "engine": "claude"
   },
   {
@@ -427,17 +426,6 @@
    "status": "open",
    "since": "2026-12-18T22:10:35+07:00",
    "updatedAt": "2026-12-18T22:10:35+07:00"
-  },
-  {
-   "id": "tide-71",
-   "title": "tide-71",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-18T09:35:14+07:00",
-   "updatedAt": "2026-12-18T09:35:14+07:00"
   }
  ],
  "warnings": [
