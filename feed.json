@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-20T09:30:36+07:00",
+ "updatedAt": "2026-12-20T09:35:04+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -42,7 +42,7 @@
   {
    "id": "113-shore",
    "status": "idle",
-   "task": "tide-71 · ตรวจผ่าน",
+   "task": "",
    "since": "2026-12-18T09:35:52+07:00",
    "model": "sonnet",
    "engine": "claude"
@@ -194,13 +194,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-18T09:34:43+07:00",
-   "kind": "qa-pass",
-   "from": "113-shore",
-   "to": "11-tide",
-   "brief": "tide-71"
-  },
   {
    "ts": "2026-12-18T22:13:21+07:00",
    "kind": "done",
@@ -443,8 +436,8 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-18T09:34:43+07:00",
-   "updatedAt": "2026-12-18T09:34:43+07:00"
+   "since": "2026-12-18T09:35:14+07:00",
+   "updatedAt": "2026-12-18T09:35:14+07:00"
   }
  ],
  "warnings": [
