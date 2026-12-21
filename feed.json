@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-21T15:08:56+07:00",
+ "updatedAt": "2026-12-21T15:09:42+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -16,9 +16,9 @@
   },
   {
    "id": "11-tide",
-   "status": "working",
-   "task": "tide-77 · แจกงาน",
-   "since": "2026-12-21T15:04:55+07:00",
+   "status": "idle",
+   "task": "tide-77 · รับงาน",
+   "since": "2026-12-21T15:09:42+07:00",
    "model": "fable",
    "brief": "tide-77",
    "engine": "claude"
@@ -334,6 +334,20 @@
    "from": "11-tide",
    "to": "111-ripple",
    "brief": "tide-77"
+  },
+  {
+   "ts": "2026-12-21T15:09:06+07:00",
+   "kind": "hey",
+   "from": "111-ripple",
+   "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-21T15:09:27+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "111-ripple",
+   "brief": "tide-77"
   }
  ],
  "projects": [
@@ -516,7 +530,7 @@
    "qa": null,
    "status": "open",
    "since": "2026-12-21T15:05:20+07:00",
-   "updatedAt": "2026-12-21T15:05:20+07:00"
+   "updatedAt": "2026-12-21T15:09:27+07:00"
   },
   {
    "id": "horizon-19",
