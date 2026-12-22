@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-22T22:19:10+07:00",
+ "updatedAt": "2026-12-22T22:21:14+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -115,7 +115,7 @@
    "id": "142-chart",
    "status": "working",
    "task": "horizon-20 · ส่งงาน DONE",
-   "since": "2026-12-22T22:14:05+07:00",
+   "since": "2026-12-22T22:21:14+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -395,6 +395,20 @@
    "from": "142-chart",
    "to": "143-sextant",
    "brief": "horizon-20"
+  },
+  {
+   "ts": "2026-12-22T22:21:03+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-22T22:21:10+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "142-chart",
+   "brief": ""
   }
  ],
  "projects": [
