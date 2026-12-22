@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-22T15:22:43+07:00",
+ "updatedAt": "2026-12-22T15:24:16+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -121,9 +121,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-22T15:21:51+07:00",
+   "since": "2026-12-22T15:23:36+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
