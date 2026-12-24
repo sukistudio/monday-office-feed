@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T02:38:42+07:00",
+ "updatedAt": "2026-12-25T02:39:24+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -41,9 +41,9 @@
   },
   {
    "id": "113-shore",
-   "status": "idle",
+   "status": "working",
    "task": "tide-83 · รับงาน",
-   "since": "2026-12-25T02:38:42+07:00",
+   "since": "2026-12-25T02:39:24+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -851,7 +851,7 @@
    "brief": "tide-81"
   },
   {
-   "ts": "2026-12-25T02:09:19+07:00",
+   "ts": "2026-12-25T02:09:58+07:00",
    "kind": "hey",
    "from": "11-tide",
    "to": "10-monday",
@@ -1053,6 +1053,14 @@
    "to": "",
    "brief": "",
    "title": "PR #13 ผังทีม · เปิด PR"
+  },
+  {
+   "ts": "2026-12-25T02:39:11+07:00",
+   "kind": "pr-open",
+   "from": "",
+   "to": "",
+   "brief": "",
+   "title": "PR #49 ออฟฟิศ 3D · เปิด PR"
   }
  ],
  "projects": [
