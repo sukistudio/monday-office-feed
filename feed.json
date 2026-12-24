@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-24T18:20:40+07:00",
+ "updatedAt": "2026-12-24T18:21:20+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-24T18:20:06+07:00",
+   "since": "2026-12-24T18:21:20+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -518,13 +518,6 @@
    "brief": "beam-13"
   },
   {
-   "ts": "2026-12-24T17:50:46+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-24T17:52:07+07:00",
    "kind": "hey",
    "from": "12-beam",
@@ -550,6 +543,13 @@
    "kind": "hey",
    "from": "124-halo-omx",
    "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-24T17:52:30+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "10-monday",
    "brief": ""
   },
   {
@@ -641,6 +641,13 @@
    "kind": "hey",
    "from": "12-beam",
    "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-24T18:20:41+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "12-beam",
    "brief": ""
   }
  ],
