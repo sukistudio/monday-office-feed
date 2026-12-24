@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T03:18:11+07:00",
+ "updatedAt": "2026-12-25T03:18:51+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -17,7 +17,7 @@
   {
    "id": "11-tide",
    "status": "working",
-   "task": "รับงาน",
+   "task": "ส่งงาน DONE",
    "since": "2026-12-25T03:16:54+07:00",
    "model": "fable",
    "brief": "tide-79-2",
@@ -33,17 +33,17 @@
   },
   {
    "id": "112-swell",
-   "status": "idle",
+   "status": "working",
    "task": "ส่ง PROGRESS",
-   "since": "2026-12-25T03:18:11+07:00",
+   "since": "2026-12-25T03:18:51+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "113-shore",
-   "status": "working",
+   "status": "idle",
    "task": "ตรวจผ่าน",
-   "since": "2026-12-25T03:16:54+07:00",
+   "since": "2026-12-25T03:18:51+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -1154,6 +1154,21 @@
    "kind": "qa-pass",
    "from": "113-shore",
    "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-25T03:18:20+07:00",
+   "kind": "merged",
+   "from": "",
+   "to": "",
+   "brief": "",
+   "title": "PR #50 ออฟฟิศ 3D · MERGED"
+  },
+  {
+   "ts": "2026-12-25T03:18:47+07:00",
+   "kind": "done",
+   "from": "11-tide",
+   "to": "10-monday",
    "brief": ""
   }
  ],
