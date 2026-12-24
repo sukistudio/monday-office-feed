@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-24T15:33:16+07:00",
+ "updatedAt": "2026-12-24T15:37:23+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -248,13 +248,6 @@
    "from": "12-beam",
    "to": "10-monday",
    "brief": "beam-13"
-  },
-  {
-   "ts": "2026-12-24T15:03:57+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "141-scout",
-   "brief": ""
   },
   {
    "ts": "2026-12-24T15:09:22+07:00",
