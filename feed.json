@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-24T17:09:03+07:00",
+ "updatedAt": "2026-12-24T17:10:19+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-24T17:07:55+07:00",
+   "since": "2026-12-24T17:09:44+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -49,9 +49,9 @@
   },
   {
    "id": "12-beam",
-   "status": "idle",
+   "status": "working",
    "task": "beam-13 · ส่ง PROGRESS",
-   "since": "2026-12-24T17:07:20+07:00",
+   "since": "2026-12-24T17:09:44+07:00",
    "model": "fable",
    "brief": "beam-13",
    "engine": "claude"
@@ -336,13 +336,6 @@
    "brief": "tide-78"
   },
   {
-   "ts": "2026-12-24T16:40:11+07:00",
-   "kind": "hey",
-   "from": "111-ripple",
-   "to": "113-shore",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-24T16:40:22+07:00",
    "kind": "progress",
    "from": "111-ripple",
@@ -355,6 +348,13 @@
    "from": "11-tide",
    "to": "111-ripple",
    "brief": "tide-78"
+  },
+  {
+   "ts": "2026-12-24T16:41:44+07:00",
+   "kind": "hey",
+   "from": "111-ripple",
+   "to": "113-shore",
+   "brief": ""
   },
   {
    "ts": "2026-12-24T16:41:48+07:00",
@@ -396,13 +396,6 @@
    "kind": "hey",
    "from": "113-shore",
    "to": "11-tide",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-24T16:43:11+07:00",
-   "kind": "hey",
-   "from": "111-ripple",
-   "to": "113-shore",
    "brief": ""
   },
   {
@@ -669,6 +662,13 @@
    "kind": "progress",
    "from": "12-beam",
    "to": "10-monday",
+   "brief": "beam-13"
+  },
+  {
+   "ts": "2026-12-24T17:10:05+07:00",
+   "kind": "progress",
+   "from": "124-halo-omx",
+   "to": "12-beam",
    "brief": "beam-13"
   }
  ],
