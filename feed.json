@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-24T16:46:25+07:00",
+ "updatedAt": "2026-12-24T16:47:04+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -41,9 +41,9 @@
   },
   {
    "id": "113-shore",
-   "status": "working",
+   "status": "idle",
    "task": "tide-78 · ตรวจผ่าน",
-   "since": "2026-12-24T16:45:45+07:00",
+   "since": "2026-12-24T16:47:04+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -578,6 +578,27 @@
    "from": "113-shore",
    "to": "11-tide",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-24T16:46:36+07:00",
+   "kind": "done",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": "tide-78"
+  },
+  {
+   "ts": "2026-12-24T16:46:41+07:00",
+   "kind": "done",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": "tide-78"
+  },
+  {
+   "ts": "2026-12-24T16:46:45+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "111-ripple",
+   "brief": "tide-78"
   }
  ],
  "projects": [
@@ -758,7 +779,7 @@
    "qa": "113-shore",
    "status": "open",
    "since": "2026-12-24T16:24:35+07:00",
-   "updatedAt": "2026-12-24T16:45:24+07:00"
+   "updatedAt": "2026-12-24T16:46:45+07:00"
   },
   {
    "id": "beam-13",
