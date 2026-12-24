@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T02:34:12+07:00",
+ "updatedAt": "2026-12-25T02:35:27+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-25T02:32:22+07:00",
+   "since": "2026-12-25T02:35:27+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -98,7 +98,7 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "tide-83 · รับงาน",
+   "task": "tide-83 · ส่งงาน DONE",
    "since": "2026-12-25T02:28:03+07:00",
    "model": "fable",
    "brief": "horizon-20",
@@ -114,17 +114,17 @@
   },
   {
    "id": "142-chart",
-   "status": "idle",
+   "status": "working",
    "task": "ส่งงาน DONE",
-   "since": "2026-12-25T01:42:07+07:00",
+   "since": "2026-12-25T02:35:27+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-25T02:32:57+07:00",
+   "since": "2026-12-25T02:35:27+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -830,20 +830,6 @@
    "brief": "tide-79"
   },
   {
-   "ts": "2026-12-25T02:04:57+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-25T02:05:26+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-25T02:05:40+07:00",
    "kind": "hey",
    "from": "14-horizon",
@@ -1024,6 +1010,27 @@
    "from": "143-sextant",
    "to": "14-horizon",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-25T02:35:07+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "141-scout",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-25T02:35:11+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "142-chart",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-25T02:35:20+07:00",
+   "kind": "done",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": "tide-83"
   }
  ],
  "projects": [
