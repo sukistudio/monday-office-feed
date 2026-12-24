@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T01:58:30+07:00",
+ "updatedAt": "2026-12-25T01:59:10+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-25T01:57:50+07:00",
+   "since": "2026-12-25T01:59:10+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -20,7 +20,7 @@
    "task": "tide-80 · ส่งงาน DONE",
    "since": "2026-12-25T01:53:42+07:00",
    "model": "fable",
-   "brief": "tide-79",
+   "brief": "tide-79-2",
    "engine": "claude"
   },
   {
@@ -926,6 +926,13 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": "tide-79"
+  },
+  {
+   "ts": "2026-12-25T01:58:38+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
+   "brief": ""
   }
  ],
  "projects": [
@@ -1097,6 +1104,17 @@
   }
  ],
  "briefs": [
+  {
+   "id": "tide-79-2",
+   "title": "tide-79-2",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-25T01:58:38+07:00",
+   "updatedAt": "2026-12-25T01:58:38+07:00"
+  },
   {
    "id": "tide-80",
    "title": "tide-80",
