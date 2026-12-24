@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-24T16:32:35+07:00",
+ "updatedAt": "2026-12-24T16:33:15+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -17,7 +17,7 @@
   {
    "id": "11-tide",
    "status": "working",
-   "task": "tide-78 · แจกงาน",
+   "task": "tide-78 · ส่ง PROGRESS",
    "since": "2026-12-24T16:30:41+07:00",
    "model": "fable",
    "brief": "tide-78",
@@ -361,6 +361,27 @@
    "from": "111-ripple",
    "to": "11-tide",
    "brief": "tide-78"
+  },
+  {
+   "ts": "2026-12-24T16:32:40+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "111-ripple",
+   "brief": "tide-78"
+  },
+  {
+   "ts": "2026-12-24T16:32:44+07:00",
+   "kind": "ack",
+   "from": "11-tide",
+   "to": "112-swell",
+   "brief": "tide-78"
+  },
+  {
+   "ts": "2026-12-24T16:32:49+07:00",
+   "kind": "progress",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": "tide-78"
   }
  ],
  "projects": [
@@ -539,9 +560,9 @@
    "lead": "11-tide",
    "assignees": [],
    "qa": "113-shore",
-   "status": "open",
+   "status": "progress",
    "since": "2026-12-24T16:24:35+07:00",
-   "updatedAt": "2026-12-24T16:28:38+07:00"
+   "updatedAt": "2026-12-24T16:32:49+07:00"
   },
   {
    "id": "beam-13",
