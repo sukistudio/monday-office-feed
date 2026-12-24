@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T02:41:26+07:00",
+ "updatedAt": "2026-12-25T02:42:06+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -42,7 +42,7 @@
   {
    "id": "113-shore",
    "status": "working",
-   "task": "tide-83 · ตรวจผ่าน",
+   "task": "tide-83 · ตรวจไม่ผ่าน",
    "since": "2026-12-25T02:39:24+07:00",
    "model": "sonnet",
    "engine": "claude"
@@ -851,13 +851,6 @@
    "brief": "tide-81"
   },
   {
-   "ts": "2026-12-25T02:11:50+07:00",
-   "kind": "hey",
-   "from": "112-swell",
-   "to": "113-shore",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-25T02:11:55+07:00",
    "kind": "progress",
    "from": "112-swell",
@@ -1110,6 +1103,28 @@
    "from": "113-shore",
    "to": "11-tide",
    "brief": "tide-83"
+  },
+  {
+   "ts": "2026-12-25T02:41:26+07:00",
+   "kind": "qa-fail",
+   "from": "113-shore",
+   "to": "11-tide",
+   "brief": "tide-83"
+  },
+  {
+   "ts": "2026-12-25T02:41:40+07:00",
+   "kind": "merged",
+   "from": "",
+   "to": "",
+   "brief": "",
+   "title": "PR #49 ออฟฟิศ 3D · MERGED"
+  },
+  {
+   "ts": "2026-12-25T02:41:42+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "145-beacon-gemini",
+   "brief": ""
   }
  ],
  "projects": [
