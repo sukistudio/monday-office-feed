@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T01:41:12+07:00",
+ "updatedAt": "2026-12-25T01:42:07+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -10,7 +10,7 @@
    "id": "10-monday",
    "status": "idle",
    "task": "",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -18,7 +18,7 @@
    "id": "11-tide",
    "status": "working",
    "task": "tide-80 · ส่ง PROGRESS",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "fable",
    "brief": "tide-79",
    "engine": "claude"
@@ -27,7 +27,7 @@
    "id": "111-ripple",
    "status": "idle",
    "task": "tide-80 · ส่ง PROGRESS",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "opus",
    "brief": "tide-80",
    "engine": "claude"
@@ -36,7 +36,7 @@
    "id": "112-swell",
    "status": "idle",
    "task": "tide-78 · ส่ง PROGRESS",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -44,7 +44,7 @@
    "id": "113-shore",
    "status": "idle",
    "task": "tide-80 · ตรวจผ่าน",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -52,7 +52,7 @@
    "id": "12-beam",
    "status": "idle",
    "task": "beam-13 · ส่งงาน DONE",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -60,7 +60,7 @@
    "id": "121-glow",
    "status": "idle",
    "task": "beam-13 · ส่งงาน DONE",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -68,7 +68,7 @@
    "id": "123-pulse",
    "status": "idle",
    "task": "",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -76,7 +76,7 @@
    "id": "13-harbor",
    "status": "idle",
    "task": "",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -84,7 +84,7 @@
    "id": "131-ledger",
    "status": "idle",
    "task": "",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -92,7 +92,7 @@
    "id": "133-lantern",
    "status": "idle",
    "task": "",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -100,7 +100,7 @@
    "id": "14-horizon",
    "status": "working",
    "task": "tide-79 · ส่งงาน DONE",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "fable",
    "brief": "horizon-20",
    "engine": "claude"
@@ -109,7 +109,7 @@
    "id": "141-scout",
    "status": "idle",
    "task": "ส่งงาน DONE",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -117,15 +117,15 @@
    "id": "142-chart",
    "status": "idle",
    "task": "ส่งงาน DONE",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -133,7 +133,7 @@
    "id": "15-atlas",
    "status": "idle",
    "task": "",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -141,7 +141,7 @@
    "id": "151-survey",
    "status": "idle",
    "task": "",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -149,7 +149,7 @@
    "id": "152-hearth",
    "status": "idle",
    "task": "",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -157,7 +157,7 @@
    "id": "153-plumb",
    "status": "idle",
    "task": "",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -165,7 +165,7 @@
    "id": "114-eddy-omx",
    "status": "idle",
    "task": "",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -173,7 +173,7 @@
    "id": "124-halo-omx",
    "status": "idle",
    "task": "beam-13 · ส่งงาน DONE",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -181,7 +181,7 @@
    "id": "144-buoy-omx",
    "status": "idle",
    "task": "",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -189,9 +189,17 @@
    "id": "115-sonar-grok",
    "status": "idle",
    "task": "",
-   "since": "2026-12-25T01:40:31+07:00",
+   "since": "2026-12-25T01:42:07+07:00",
    "model": "grok",
    "engine": "grok"
+  },
+  {
+   "id": "145-beacon-gemini",
+   "status": "idle",
+   "task": "",
+   "since": "2026-12-25T01:42:07+07:00",
+   "model": "gemini",
+   "engine": "gemini"
   }
  ],
  "events": [
@@ -876,6 +884,20 @@
    "kind": "hey",
    "from": "11-tide",
    "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-25T01:41:18+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-25T01:41:45+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
    "brief": ""
   }
  ],
