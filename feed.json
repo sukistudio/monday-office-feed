@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T02:00:59+07:00",
+ "updatedAt": "2026-12-25T02:01:39+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -98,7 +98,7 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "tide-79 · ส่ง PROGRESS",
+   "task": "tide-79 · ส่งงาน DONE",
    "since": "2026-12-25T01:53:02+07:00",
    "model": "fable",
    "brief": "horizon-20",
@@ -939,6 +939,20 @@
    "kind": "hey",
    "from": "14-horizon",
    "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-25T02:01:00+07:00",
+   "kind": "done",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": "tide-79"
+  },
+  {
+   "ts": "2026-12-25T02:01:06+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
    "brief": ""
   }
  ],
