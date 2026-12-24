@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-24T16:45:45+07:00",
+ "updatedAt": "2026-12-24T16:46:25+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -25,9 +25,9 @@
   },
   {
    "id": "111-ripple",
-   "status": "working",
+   "status": "idle",
    "task": "tide-78 · ส่งงาน DONE",
-   "since": "2026-12-24T16:45:10+07:00",
+   "since": "2026-12-24T16:46:25+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -570,6 +570,13 @@
    "kind": "hey",
    "from": "112-swell",
    "to": "113-shore",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-24T16:45:53+07:00",
+   "kind": "hey",
+   "from": "113-shore",
+   "to": "11-tide",
    "brief": ""
   }
  ],
