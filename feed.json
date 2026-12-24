@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T03:36:45+07:00",
+ "updatedAt": "2026-12-25T03:40:57+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -1035,13 +1035,6 @@
    "kind": "brief",
    "from": "14-horizon",
    "to": "145-beacon-gemini",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-25T03:09:52+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
    "brief": ""
   },
   {
