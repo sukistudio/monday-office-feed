@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T02:39:24+07:00",
+ "updatedAt": "2026-12-25T02:40:04+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-25T02:36:48+07:00",
+   "since": "2026-12-25T02:40:04+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -26,7 +26,7 @@
   {
    "id": "111-ripple",
    "status": "working",
-   "task": "tide-80 · ส่ง PROGRESS",
+   "task": "tide-83 · ส่ง PROGRESS",
    "since": "2026-12-25T02:37:23+07:00",
    "model": "opus",
    "engine": "claude"
@@ -851,7 +851,7 @@
    "brief": "tide-81"
   },
   {
-   "ts": "2026-12-25T02:09:58+07:00",
+   "ts": "2026-12-25T02:10:44+07:00",
    "kind": "hey",
    "from": "11-tide",
    "to": "10-monday",
@@ -1061,6 +1061,27 @@
    "to": "",
    "brief": "",
    "title": "PR #49 ออฟฟิศ 3D · เปิด PR"
+  },
+  {
+   "ts": "2026-12-25T02:39:25+07:00",
+   "kind": "done",
+   "from": "111-ripple",
+   "to": "113-shore",
+   "brief": "tide-83"
+  },
+  {
+   "ts": "2026-12-25T02:39:29+07:00",
+   "kind": "progress",
+   "from": "111-ripple",
+   "to": "11-tide",
+   "brief": "tide-83"
+  },
+  {
+   "ts": "2026-12-25T02:39:47+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": ""
   }
  ],
  "projects": [
