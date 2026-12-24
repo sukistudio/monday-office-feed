@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T01:45:46+07:00",
+ "updatedAt": "2026-12-25T01:47:35+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -17,7 +17,7 @@
   {
    "id": "11-tide",
    "status": "working",
-   "task": "tide-80 · ส่ง PROGRESS",
+   "task": "tide-80 · ส่งงาน DONE",
    "since": "2026-12-25T01:45:11+07:00",
    "model": "fable",
    "brief": "tide-79",
@@ -29,7 +29,6 @@
    "task": "tide-80 · ส่ง PROGRESS",
    "since": "2026-12-25T01:42:07+07:00",
    "model": "opus",
-   "brief": "tide-80",
    "engine": "claude"
   },
   {
@@ -906,6 +905,27 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": "tide-79"
+  },
+  {
+   "ts": "2026-12-25T01:47:11+07:00",
+   "kind": "done",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": "tide-80"
+  },
+  {
+   "ts": "2026-12-25T01:47:16+07:00",
+   "kind": "done",
+   "from": "11-tide",
+   "to": "111-ripple",
+   "brief": "tide-80"
+  },
+  {
+   "ts": "2026-12-25T01:47:20+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "113-shore",
+   "brief": ""
   }
  ],
  "projects": [
@@ -1078,6 +1098,19 @@
  ],
  "briefs": [
   {
+   "id": "tide-80",
+   "title": "tide-80",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [
+    "111-ripple"
+   ],
+   "qa": "113-shore",
+   "status": "done",
+   "since": "2026-12-25T01:22:43+07:00",
+   "updatedAt": "2026-12-25T01:47:16+07:00"
+  },
+  {
    "id": "tide-79",
    "title": "tide-79",
    "project": null,
@@ -1087,19 +1120,6 @@
    "status": "open",
    "since": "2026-12-25T00:55:07+07:00",
    "updatedAt": "2026-12-25T01:40:44+07:00"
-  },
-  {
-   "id": "tide-80",
-   "title": "tide-80",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [
-    "111-ripple"
-   ],
-   "qa": "113-shore",
-   "status": "progress",
-   "since": "2026-12-25T01:22:43+07:00",
-   "updatedAt": "2026-12-25T01:36:26+07:00"
   },
   {
    "id": "beam-13",
