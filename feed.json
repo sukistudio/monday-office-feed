@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T01:30:44+07:00",
+ "updatedAt": "2026-12-25T01:31:59+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -733,6 +733,14 @@
    "from": "111-ripple",
    "to": "11-tide",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-25T01:31:57+07:00",
+   "kind": "pr-open",
+   "from": "",
+   "to": "",
+   "brief": "",
+   "title": "PR #12 ผังทีม · เปิด PR"
   }
  ],
  "projects": [
