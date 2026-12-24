@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T02:07:20+07:00",
+ "updatedAt": "2026-12-25T02:09:44+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-25T02:04:48+07:00",
+   "since": "2026-12-25T02:08:35+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -18,7 +18,7 @@
    "id": "11-tide",
    "status": "working",
    "task": "tide-81 · ส่ง PROGRESS",
-   "since": "2026-12-25T02:05:23+07:00",
+   "since": "2026-12-25T02:08:35+07:00",
    "model": "fable",
    "brief": "tide-81",
    "engine": "claude"
@@ -42,9 +42,9 @@
   },
   {
    "id": "113-shore",
-   "status": "working",
+   "status": "idle",
    "task": "tide-81 · รับงาน",
-   "since": "2026-12-25T02:06:41+07:00",
+   "since": "2026-12-25T02:08:00+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -98,9 +98,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "working",
+   "status": "idle",
    "task": "tide-79 · ส่งงาน DONE",
-   "since": "2026-12-25T01:53:02+07:00",
+   "since": "2026-12-25T02:08:00+07:00",
    "model": "fable",
    "brief": "horizon-20",
    "engine": "claude"
@@ -774,13 +774,6 @@
    "brief": "tide-79"
   },
   {
-   "ts": "2026-12-25T01:37:33+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-25T01:38:00+07:00",
    "kind": "done",
    "from": "14-horizon",
@@ -995,6 +988,13 @@
    "ts": "2026-12-25T02:07:11+07:00",
    "kind": "hey",
    "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-25T02:09:19+07:00",
+   "kind": "hey",
+   "from": "11-tide",
    "to": "10-monday",
    "brief": ""
   }
