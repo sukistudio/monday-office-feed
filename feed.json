@@ -1,24 +1,24 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T02:48:58+07:00",
+ "updatedAt": "2026-12-25T02:51:23+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-25T02:48:58+07:00",
+   "since": "2026-12-25T02:50:12+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
-   "status": "working",
+   "status": "idle",
    "task": "tide-83 · ส่งงาน DONE",
-   "since": "2026-12-25T02:42:25+07:00",
+   "since": "2026-12-25T02:49:38+07:00",
    "model": "fable",
    "brief": "tide-79-2",
    "engine": "claude"
