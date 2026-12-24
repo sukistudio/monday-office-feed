@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T02:09:44+07:00",
+ "updatedAt": "2026-12-25T02:12:11+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-25T02:08:35+07:00",
+   "since": "2026-12-25T02:10:24+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -20,7 +20,7 @@
    "task": "tide-81 · ส่ง PROGRESS",
    "since": "2026-12-25T02:08:35+07:00",
    "model": "fable",
-   "brief": "tide-81",
+   "brief": "tide-82",
    "engine": "claude"
   },
   {
@@ -34,7 +34,7 @@
   {
    "id": "112-swell",
    "status": "working",
-   "task": "tide-78 · ส่ง PROGRESS",
+   "task": "tide-81 · ส่ง PROGRESS",
    "since": "2026-12-25T02:06:41+07:00",
    "model": "opus",
    "brief": "tide-81",
@@ -42,9 +42,9 @@
   },
   {
    "id": "113-shore",
-   "status": "idle",
+   "status": "working",
    "task": "tide-81 · รับงาน",
-   "since": "2026-12-25T02:08:00+07:00",
+   "since": "2026-12-25T02:12:11+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -199,6 +199,7 @@
    "task": "",
    "since": "2026-12-25T01:42:07+07:00",
    "model": "gemini",
+   "brief": "tide-82",
    "engine": "gemini"
   }
  ],
@@ -796,31 +797,17 @@
    "title": "PR #48 ออฟฟิศ 3D · MERGED"
   },
   {
-   "ts": "2026-12-25T01:40:07+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-25T01:40:44+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-25T01:41:18+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-25T01:41:45+07:00",
+   "ts": "2026-12-25T01:42:19+07:00",
    "kind": "hey",
    "from": "143-sextant",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-25T01:42:29+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
    "brief": ""
   },
   {
@@ -997,6 +984,20 @@
    "from": "11-tide",
    "to": "10-monday",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-25T02:11:50+07:00",
+   "kind": "hey",
+   "from": "112-swell",
+   "to": "113-shore",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-25T02:11:55+07:00",
+   "kind": "progress",
+   "from": "112-swell",
+   "to": "11-tide",
+   "brief": "tide-81"
   }
  ],
  "projects": [
@@ -1168,6 +1169,19 @@
   }
  ],
  "briefs": [
+  {
+   "id": "tide-82",
+   "title": "tide-82",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [
+    "145-beacon-gemini"
+   ],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-25T02:09:58+07:00",
+   "updatedAt": "2026-12-25T02:10:58+07:00"
+  },
   {
    "id": "tide-81",
    "title": "tide-81",
