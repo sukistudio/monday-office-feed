@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T03:25:16+07:00",
+ "updatedAt": "2026-12-25T03:25:56+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -16,18 +16,18 @@
   },
   {
    "id": "11-tide",
-   "status": "idle",
+   "status": "working",
    "task": "tide-83 · แจกงาน",
-   "since": "2026-12-25T03:25:16+07:00",
+   "since": "2026-12-25T03:25:56+07:00",
    "model": "fable",
    "brief": "tide-83",
    "engine": "claude"
   },
   {
    "id": "111-ripple",
-   "status": "working",
+   "status": "idle",
    "task": "tide-83 · ส่ง PROGRESS",
-   "since": "2026-12-25T03:23:56+07:00",
+   "since": "2026-12-25T03:25:56+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -42,7 +42,7 @@
   {
    "id": "113-shore",
    "status": "working",
-   "task": "tide-83 · รับงาน",
+   "task": "tide-83 · ตรวจผ่าน",
    "since": "2026-12-25T03:25:16+07:00",
    "model": "sonnet",
    "engine": "claude"
@@ -1260,6 +1260,20 @@
    "ts": "2026-12-25T03:24:55+07:00",
    "kind": "progress",
    "from": "111-ripple",
+   "to": "11-tide",
+   "brief": "tide-83"
+  },
+  {
+   "ts": "2026-12-25T03:25:43+07:00",
+   "kind": "qa-pass",
+   "from": "113-shore",
+   "to": "11-tide",
+   "brief": "tide-83"
+  },
+  {
+   "ts": "2026-12-25T03:25:52+07:00",
+   "kind": "qa-pass",
+   "from": "113-shore",
    "to": "11-tide",
    "brief": "tide-83"
   }
