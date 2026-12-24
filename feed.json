@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T03:32:37+07:00",
+ "updatedAt": "2026-12-25T03:36:45+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -1022,13 +1022,6 @@
    "from": "11-tide",
    "to": "10-monday",
    "brief": "tide-83"
-  },
-  {
-   "ts": "2026-12-25T03:04:27+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
   },
   {
    "ts": "2026-12-25T03:04:31+07:00",
