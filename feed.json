@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-24T14:58:33+07:00",
+ "updatedAt": "2026-12-24T14:59:13+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -49,7 +49,7 @@
   {
    "id": "12-beam",
    "status": "idle",
-   "task": "",
+   "task": "beam-13 · ส่ง PROGRESS",
    "since": "2026-12-24T14:58:33+07:00",
    "model": "fable",
    "brief": "beam-13",
@@ -171,7 +171,7 @@
   {
    "id": "124-halo-omx",
    "status": "working",
-   "task": "",
+   "task": "beam-13 · ส่ง PROGRESS",
    "since": "2026-12-24T14:57:16+07:00",
    "model": "codex",
    "engine": "codex"
@@ -263,6 +263,20 @@
    "from": "12-beam",
    "to": "123-pulse",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-24T14:58:42+07:00",
+   "kind": "progress",
+   "from": "124-halo-omx",
+   "to": "12-beam",
+   "brief": "beam-13"
+  },
+  {
+   "ts": "2026-12-24T14:58:55+07:00",
+   "kind": "progress",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-13"
   }
  ],
  "projects": [
@@ -441,9 +455,9 @@
    "lead": "12-beam",
    "assignees": [],
    "qa": "123-pulse",
-   "status": "open",
+   "status": "progress",
    "since": "2026-12-24T14:57:02+07:00",
-   "updatedAt": "2026-12-24T14:57:02+07:00"
+   "updatedAt": "2026-12-24T14:58:55+07:00"
   },
   {
    "id": "horizon-19",
