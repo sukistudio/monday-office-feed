@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T01:08:29+07:00",
+ "updatedAt": "2026-12-25T01:09:44+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -97,9 +97,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "idle",
+   "status": "working",
    "task": "tide-79 · รับงาน",
-   "since": "2026-12-25T00:58:21+07:00",
+   "since": "2026-12-25T01:09:44+07:00",
    "model": "fable",
    "brief": "horizon-20",
    "engine": "claude"
@@ -679,6 +679,13 @@
   },
   {
    "ts": "2026-12-25T01:03:56+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-25T01:09:21+07:00",
    "kind": "hey",
    "from": "11-tide",
    "to": "10-monday",
