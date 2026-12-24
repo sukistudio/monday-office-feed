@@ -1,24 +1,24 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T02:04:08+07:00",
+ "updatedAt": "2026-12-25T02:05:23+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-25T02:02:53+07:00",
+   "since": "2026-12-25T02:04:48+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
-   "status": "idle",
+   "status": "working",
    "task": "tide-80 · ส่งงาน DONE",
-   "since": "2026-12-25T01:53:42+07:00",
+   "since": "2026-12-25T02:05:23+07:00",
    "model": "fable",
    "brief": "tide-79-2",
    "engine": "claude"
@@ -737,13 +737,6 @@
    "title": "PR #12 ผังทีม · MERGED"
   },
   {
-   "ts": "2026-12-25T01:34:53+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "111-ripple",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-25T01:35:08+07:00",
    "kind": "progress",
    "from": "11-tide",
@@ -957,6 +950,13 @@
   },
   {
    "ts": "2026-12-25T02:02:36+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-25T02:04:57+07:00",
    "kind": "hey",
    "from": "14-horizon",
    "to": "10-monday",
