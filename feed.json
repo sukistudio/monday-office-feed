@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T02:06:41+07:00",
+ "updatedAt": "2026-12-25T02:07:20+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -17,7 +17,7 @@
   {
    "id": "11-tide",
    "status": "working",
-   "task": "tide-81 · แจกงาน",
+   "task": "tide-81 · ส่ง PROGRESS",
    "since": "2026-12-25T02:05:23+07:00",
    "model": "fable",
    "brief": "tide-81",
@@ -43,7 +43,7 @@
   {
    "id": "113-shore",
    "status": "working",
-   "task": "tide-80 · ตรวจผ่าน",
+   "task": "tide-81 · รับงาน",
    "since": "2026-12-25T02:06:41+07:00",
    "model": "sonnet",
    "engine": "claude"
@@ -123,9 +123,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-25T02:06:03+07:00",
+   "since": "2026-12-25T02:07:20+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -760,32 +760,11 @@
    "brief": "tide-80"
   },
   {
-   "ts": "2026-12-25T01:36:48+07:00",
-   "kind": "hey",
-   "from": "111-ripple",
-   "to": "113-shore",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-25T01:36:53+07:00",
    "kind": "progress",
    "from": "111-ripple",
    "to": "11-tide",
    "brief": "tide-80"
-  },
-  {
-   "ts": "2026-12-25T01:37:12+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-25T01:37:13+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "111-ripple",
-   "brief": ""
   },
   {
    "ts": "2026-12-25T01:37:16+07:00",
@@ -990,6 +969,34 @@
    "from": "11-tide",
    "to": "113-shore",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-25T02:06:46+07:00",
+   "kind": "ack",
+   "from": "113-shore",
+   "to": "11-tide",
+   "brief": "tide-81"
+  },
+  {
+   "ts": "2026-12-25T02:06:54+07:00",
+   "kind": "hey",
+   "from": "112-swell",
+   "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-25T02:07:05+07:00",
+   "kind": "progress",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": "tide-81"
+  },
+  {
+   "ts": "2026-12-25T02:07:11+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
   }
  ],
  "projects": [
@@ -1170,9 +1177,9 @@
     "112-swell"
    ],
    "qa": "113-shore",
-   "status": "open",
+   "status": "progress",
    "since": "2026-12-25T02:05:26+07:00",
-   "updatedAt": "2026-12-25T02:05:26+07:00"
+   "updatedAt": "2026-12-25T02:07:05+07:00"
   },
   {
    "id": "tide-79-2",
