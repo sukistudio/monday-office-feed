@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-24T17:29:20+07:00",
+ "updatedAt": "2026-12-24T17:32:19+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -49,26 +49,26 @@
   },
   {
    "id": "12-beam",
-   "status": "idle",
+   "status": "working",
    "task": "beam-13 · ส่ง PROGRESS",
-   "since": "2026-12-24T17:12:14+07:00",
+   "since": "2026-12-24T17:32:19+07:00",
    "model": "fable",
    "brief": "beam-13",
    "engine": "claude"
   },
   {
    "id": "121-glow",
-   "status": "idle",
+   "status": "working",
    "task": "beam-13 · รับงาน",
-   "since": "2026-12-24T17:07:20+07:00",
+   "since": "2026-12-24T17:32:19+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "123-pulse",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-24T17:06:41+07:00",
+   "since": "2026-12-24T17:32:19+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -172,7 +172,7 @@
   {
    "id": "124-halo-omx",
    "status": "working",
-   "task": "beam-13 · ส่ง PROGRESS",
+   "task": "beam-13 · ส่งงาน DONE",
    "since": "2026-12-24T17:04:43+07:00",
    "model": "codex",
    "engine": "codex"
@@ -441,39 +441,11 @@
    "brief": "tide-78"
   },
   {
-   "ts": "2026-12-24T17:00:08+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "111-ripple",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-24T17:00:49+07:00",
-   "kind": "hey",
-   "from": "111-ripple",
-   "to": "11-tide",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-24T17:00:53+07:00",
-   "kind": "hey",
-   "from": "111-ripple",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-24T17:01:26+07:00",
    "kind": "ack",
    "from": "11-tide",
    "to": "111-ripple",
    "brief": "tide-78"
-  },
-  {
-   "ts": "2026-12-24T17:01:31+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": ""
   },
   {
    "ts": "2026-12-24T17:02:22+07:00",
@@ -558,6 +530,27 @@
    "from": "12-beam",
    "to": "124-halo-omx",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-24T17:31:52+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "123-pulse",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-24T17:31:56+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "121-glow",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-24T17:32:01+07:00",
+   "kind": "done",
+   "from": "124-halo-omx",
+   "to": "12-beam",
+   "brief": "beam-13"
   }
  ],
  "projects": [
