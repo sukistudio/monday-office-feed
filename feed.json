@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T03:16:54+07:00",
+ "updatedAt": "2026-12-25T03:18:11+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -33,16 +33,16 @@
   },
   {
    "id": "112-swell",
-   "status": "working",
+   "status": "idle",
    "task": "ส่ง PROGRESS",
-   "since": "2026-12-25T03:14:58+07:00",
+   "since": "2026-12-25T03:18:11+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "113-shore",
    "status": "working",
-   "task": "รับงาน",
+   "task": "ตรวจผ่าน",
    "since": "2026-12-25T03:16:54+07:00",
    "model": "sonnet",
    "engine": "claude"
@@ -1016,13 +1016,6 @@
    "brief": "tide-83"
   },
   {
-   "ts": "2026-12-25T02:47:04+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "115-sonar-grok",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-25T02:48:50+07:00",
    "kind": "done",
    "from": "11-tide",
@@ -1146,6 +1139,20 @@
    "ts": "2026-12-25T03:16:50+07:00",
    "kind": "progress",
    "from": "112-swell",
+   "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-25T03:17:55+07:00",
+   "kind": "ack",
+   "from": "14-horizon",
+   "to": "145-beacon-gemini",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-25T03:18:02+07:00",
+   "kind": "qa-pass",
+   "from": "113-shore",
    "to": "11-tide",
    "brief": ""
   }
