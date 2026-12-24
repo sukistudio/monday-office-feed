@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-25T03:04:33+07:00",
+ "updatedAt": "2026-12-25T03:05:14+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -98,7 +98,7 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "ส่ง PROGRESS",
+   "task": "แจกงาน",
    "since": "2026-12-25T02:42:25+07:00",
    "model": "fable",
    "brief": "horizon-20",
@@ -900,20 +900,6 @@
    "brief": "tide-83"
   },
   {
-   "ts": "2026-12-25T02:35:07+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "141-scout",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-25T02:35:11+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "142-chart",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-25T02:35:16+07:00",
    "kind": "hey",
    "from": "14-horizon",
@@ -1153,6 +1139,13 @@
    "kind": "progress",
    "from": "14-horizon",
    "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-25T03:05:11+07:00",
+   "kind": "brief",
+   "from": "14-horizon",
+   "to": "145-beacon-gemini",
    "brief": ""
   }
  ],
