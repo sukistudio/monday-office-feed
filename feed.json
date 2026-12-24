@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-24T17:50:17+07:00",
+ "updatedAt": "2026-12-24T17:50:58+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -53,6 +53,7 @@
    "task": "beam-13 · ส่งงาน DONE",
    "since": "2026-12-24T17:50:17+07:00",
    "model": "fable",
+   "brief": "beam-13",
    "engine": "claude"
   },
   {
@@ -543,6 +544,13 @@
    "from": "12-beam",
    "to": "124-halo-omx",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-24T17:50:46+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": ""
   }
  ],
  "projects": [
@@ -721,9 +729,9 @@
    "lead": "12-beam",
    "assignees": [],
    "qa": "123-pulse",
-   "status": "done",
+   "status": "open",
    "since": "2026-12-24T14:57:02+07:00",
-   "updatedAt": "2026-12-24T17:34:09+07:00"
+   "updatedAt": "2026-12-24T17:50:46+07:00"
   },
   {
    "id": "tide-78",
