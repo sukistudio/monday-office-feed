@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T04:31:37+07:00",
+ "updatedAt": "2026-12-26T04:32:17+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -50,25 +50,24 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "beam-14 · ส่ง PROGRESS",
+   "task": "beam-14 · ส่งงาน DONE",
    "since": "2026-12-26T04:31:02+07:00",
    "model": "fable",
-   "brief": "beam-14",
    "engine": "claude"
   },
   {
    "id": "121-glow",
-   "status": "working",
+   "status": "idle",
    "task": "beam-14 · ส่งงาน DONE",
-   "since": "2026-12-26T04:29:47+07:00",
+   "since": "2026-12-26T04:32:17+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "123-pulse",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-26T04:31:37+07:00",
+   "since": "2026-12-26T04:32:17+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -204,13 +203,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T22:22:09+07:00",
-   "kind": "ack",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
   {
    "ts": "2026-12-24T22:22:13+07:00",
    "kind": "done",
@@ -1447,13 +1439,6 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T04:03:53+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "12-beam",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T04:06:06+07:00",
    "kind": "hey",
    "from": "124-halo-omx",
@@ -1893,6 +1878,20 @@
    "from": "121-glow",
    "to": "12-beam",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:32:11+07:00",
+   "kind": "done",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T04:32:16+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "124-halo-omx",
+   "brief": ""
   }
  ],
  "projects": [
@@ -2071,9 +2070,9 @@
    "lead": "12-beam",
    "assignees": [],
    "qa": "123-pulse",
-   "status": "progress",
+   "status": "done",
    "since": "2026-12-26T02:38:45+07:00",
-   "updatedAt": "2026-12-26T04:29:28+07:00"
+   "updatedAt": "2026-12-26T04:32:11+07:00"
   },
   {
    "id": "horizon-23",
