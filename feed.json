@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T03:30:36+07:00",
+ "updatedAt": "2026-12-26T03:33:00+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -97,9 +97,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "working",
+   "status": "idle",
    "task": "ส่ง PROGRESS",
-   "since": "2026-12-26T03:30:01+07:00",
+   "since": "2026-12-26T03:31:51+07:00",
    "model": "fable",
    "brief": "horizon-23",
    "engine": "claude"
@@ -122,9 +122,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T03:24:21+07:00",
+   "since": "2026-12-26T03:31:16+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -1467,31 +1467,10 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T03:01:03+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "124-halo-omx",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T03:02:22+07:00",
-   "kind": "hey",
-   "from": "15-atlas",
-   "to": "153-plumb",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T03:02:27+07:00",
    "kind": "stuck",
    "from": "15-atlas",
    "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T03:02:31+07:00",
-   "kind": "hey",
-   "from": "153-plumb",
-   "to": "15-atlas",
    "brief": ""
   },
   {
