@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T04:58:03+07:00",
+ "updatedAt": "2026-12-26T04:59:53+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -58,9 +58,9 @@
   },
   {
    "id": "121-glow",
-   "status": "working",
+   "status": "idle",
    "task": "beam-14 · ส่งงาน DONE",
-   "since": "2026-12-26T04:52:54+07:00",
+   "since": "2026-12-26T04:58:44+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -1415,41 +1415,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T04:28:25+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "12-beam",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T04:28:44+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "144-buoy-omx",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T04:29:20+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T04:29:24+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "123-pulse",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T04:29:27+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "121-glow",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T04:29:28+07:00",
    "kind": "progress",
    "from": "12-beam",
@@ -1457,10 +1422,17 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T04:29:31+07:00",
+   "ts": "2026-12-26T04:30:03+07:00",
    "kind": "hey",
    "from": "124-halo-omx",
-   "to": "123-pulse",
+   "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:31:04+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "121-glow",
    "brief": ""
   },
   {
@@ -1489,13 +1461,6 @@
    "kind": "hey",
    "from": "12-beam",
    "to": "123-pulse",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T04:32:24+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "121-glow",
    "brief": ""
   },
   {
@@ -1833,6 +1798,13 @@
    "from": "121-glow",
    "to": "12-beam",
    "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T04:59:29+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
   }
  ],
  "projects": [
