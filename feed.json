@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T02:26:51+07:00",
+ "updatedAt": "2026-12-26T02:27:32+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-26T02:24:14+07:00",
+   "since": "2026-12-26T02:27:32+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -98,7 +98,7 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "horizon-22 · ส่ง PROGRESS",
+   "task": "รับงาน",
    "since": "2026-12-26T02:26:10+07:00",
    "model": "fable",
    "brief": "horizon-22",
@@ -1675,6 +1675,13 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": "horizon-22"
+  },
+  {
+   "ts": "2026-12-26T02:26:52+07:00",
+   "kind": "ack",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
   }
  ],
  "projects": [
