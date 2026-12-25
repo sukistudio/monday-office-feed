@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T05:25:54+07:00",
+ "updatedAt": "2026-12-26T05:27:09+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-26T05:23:10+07:00",
+   "since": "2026-12-26T05:27:09+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -49,9 +49,9 @@
   },
   {
    "id": "12-beam",
-   "status": "working",
+   "status": "idle",
    "task": "beam-14 · รับงาน",
-   "since": "2026-12-26T05:21:09+07:00",
+   "since": "2026-12-26T05:27:09+07:00",
    "model": "fable",
    "brief": "beam-14",
    "engine": "claude"
@@ -100,7 +100,7 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "ส่งงาน DONE",
+   "task": "รับงาน",
    "since": "2026-12-26T05:13:39+07:00",
    "model": "fable",
    "brief": "horizon-24",
@@ -124,9 +124,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T05:25:13+07:00",
+   "since": "2026-12-26T05:26:34+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -172,9 +172,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "working",
+   "status": "idle",
    "task": "beam-14 · ส่ง PROGRESS",
-   "since": "2026-12-26T05:25:13+07:00",
+   "since": "2026-12-26T05:26:34+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -205,21 +205,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:41:26+07:00",
-   "kind": "qa-fail",
-   "from": "113-shore",
-   "to": "11-tide",
-   "brief": "tide-83"
-  },
-  {
-   "ts": "2026-12-25T02:41:40+07:00",
-   "kind": "merged",
-   "from": "",
-   "to": "",
-   "brief": "",
-   "title": "PR #49 ออฟฟิศ 3D · MERGED"
-  },
   {
    "ts": "2026-12-25T02:42:44+07:00",
    "kind": "qa-pass",
@@ -1888,6 +1873,20 @@
    "from": "12-beam",
    "to": "121-glow",
    "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T05:26:59+07:00",
+   "kind": "stuck",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:27:03+07:00",
+   "kind": "ack",
+   "from": "14-horizon",
+   "to": "145-beacon-gemini",
+   "brief": ""
   }
  ],
  "projects": [
