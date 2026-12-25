@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T02:52:24+07:00",
+ "updatedAt": "2026-12-26T02:53:39+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T02:52:24+07:00",
+   "since": "2026-12-26T02:53:39+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -50,7 +50,7 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "beam-14 · ส่ง PROGRESS",
+   "task": "beam-14 · รับงาน",
    "since": "2026-12-26T02:51:44+07:00",
    "model": "fable",
    "brief": "beam-14",
@@ -58,9 +58,9 @@
   },
   {
    "id": "121-glow",
-   "status": "idle",
+   "status": "working",
    "task": "beam-13 · ส่งงาน DONE",
-   "since": "2026-12-26T02:43:30+07:00",
+   "since": "2026-12-26T02:53:04+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -1377,45 +1377,10 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T02:22:25+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T02:22:29+07:00",
-   "kind": "hey",
-   "from": "121-glow",
-   "to": "12-beam",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T02:22:41+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T02:22:43+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "12-beam",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T02:22:45+07:00",
    "kind": "ack",
    "from": "14-horizon",
    "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T02:22:46+07:00",
-   "kind": "hey",
-   "from": "13-harbor",
-   "to": "131-ledger",
    "brief": ""
   },
   {
@@ -1426,38 +1391,10 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T02:22:51+07:00",
-   "kind": "hey",
-   "from": "13-harbor",
-   "to": "133-lantern",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T02:22:55+07:00",
-   "kind": "hey",
-   "from": "13-harbor",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T02:23:01+07:00",
    "kind": "done",
    "from": "12-beam",
    "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T02:23:04+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T02:23:17+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "141-scout",
    "brief": ""
   },
   {
@@ -1468,10 +1405,10 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T02:23:22+07:00",
+   "ts": "2026-12-26T02:23:40+07:00",
    "kind": "hey",
    "from": "14-horizon",
-   "to": "143-sextant",
+   "to": "141-scout",
    "brief": ""
   },
   {
@@ -1489,13 +1426,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T02:25:18+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "141-scout",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T02:25:46+07:00",
    "kind": "done",
    "from": "141-scout",
@@ -1508,6 +1438,13 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": "horizon-22"
+  },
+  {
+   "ts": "2026-12-26T02:26:48+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "141-scout",
+   "brief": ""
   },
   {
    "ts": "2026-12-26T02:26:52+07:00",
@@ -1739,6 +1676,27 @@
    "from": "12-beam",
    "to": "10-monday",
    "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T02:53:05+07:00",
+   "kind": "brief",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T02:53:09+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "124-halo-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T02:53:30+07:00",
+   "kind": "ack",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-14"
   }
  ],
  "projects": [
@@ -1917,9 +1875,9 @@
    "lead": "12-beam",
    "assignees": [],
    "qa": "123-pulse",
-   "status": "progress",
+   "status": "open",
    "since": "2026-12-26T02:38:45+07:00",
-   "updatedAt": "2026-12-26T02:52:24+07:00"
+   "updatedAt": "2026-12-26T02:53:30+07:00"
   },
   {
    "id": "horizon-23",
