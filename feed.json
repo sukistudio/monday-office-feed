@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T04:48:24+07:00",
+ "updatedAt": "2026-12-26T04:49:40+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -97,9 +97,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "working",
-   "task": "ส่ง PROGRESS",
-   "since": "2026-12-26T04:47:44+07:00",
+   "status": "stuck",
+   "task": "ติด รอช่วย",
+   "since": "2026-12-26T04:49:40+07:00",
    "model": "fable",
    "brief": "horizon-23",
    "engine": "claude"
@@ -203,21 +203,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:34:44+07:00",
-   "kind": "merged",
-   "from": "",
-   "to": "",
-   "brief": "",
-   "title": "PR #12 ผังทีม · MERGED"
-  },
-  {
-   "ts": "2026-12-25T01:35:08+07:00",
-   "kind": "progress",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": "tide-80"
-  },
   {
    "ts": "2026-12-25T01:36:25+07:00",
    "kind": "pr-open",
@@ -1466,13 +1451,6 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T04:18:52+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "12-beam",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T04:19:38+07:00",
    "kind": "progress",
    "from": "12-beam",
@@ -1813,6 +1791,20 @@
    "kind": "progress",
    "from": "14-horizon",
    "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:49:11+07:00",
+   "kind": "stuck",
+   "from": "144-buoy-omx",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:49:32+07:00",
+   "kind": "stuck",
+   "from": "14-horizon",
+   "to": "144-buoy-omx",
    "brief": ""
   }
  ],
