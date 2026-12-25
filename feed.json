@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T04:11:56+07:00",
+ "updatedAt": "2026-12-26T04:13:46+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T04:11:56+07:00",
+   "since": "2026-12-26T04:13:11+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -50,7 +50,7 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "beam-14 · ส่ง PROGRESS",
+   "task": "beam-14 · แจกงาน",
    "since": "2026-12-26T03:53:20+07:00",
    "model": "fable",
    "brief": "beam-14",
@@ -58,9 +58,9 @@
   },
   {
    "id": "121-glow",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · ส่งงาน DONE",
-   "since": "2026-12-26T04:04:20+07:00",
+   "since": "2026-12-26T04:13:46+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -98,9 +98,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "working",
+   "status": "idle",
    "task": "ส่ง PROGRESS",
-   "since": "2026-12-26T04:07:24+07:00",
+   "since": "2026-12-26T04:13:11+07:00",
    "model": "fable",
    "brief": "horizon-23",
    "engine": "claude"
@@ -204,13 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T18:24:47+07:00",
-   "kind": "progress",
-   "from": "124-halo-omx",
-   "to": "12-beam",
-   "brief": "beam-13"
-  },
   {
    "ts": "2026-12-24T18:25:07+07:00",
    "kind": "progress",
@@ -1454,20 +1447,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T03:49:33+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T03:49:37+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "123-pulse",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T03:49:41+07:00",
    "kind": "hey",
    "from": "12-beam",
@@ -1892,6 +1871,27 @@
    "kind": "hey",
    "from": "14-horizon",
    "to": "144-buoy-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:13:21+07:00",
+   "kind": "brief",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T04:13:25+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "124-halo-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:13:29+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "10-monday",
    "brief": ""
   }
  ],
