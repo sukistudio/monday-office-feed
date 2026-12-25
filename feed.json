@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T02:11:14+07:00",
+ "updatedAt": "2026-12-26T02:12:29+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T02:09:24+07:00",
+   "since": "2026-12-26T02:12:29+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -101,7 +101,7 @@
    "task": "รับงาน",
    "since": "2026-12-26T02:10:05+07:00",
    "model": "fable",
-   "brief": "horizon-22b",
+   "brief": "horizon-22",
    "engine": "claude"
   },
   {
@@ -1311,6 +1311,13 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T02:12:20+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
   }
  ],
  "projects": [
@@ -1483,6 +1490,17 @@
  ],
  "briefs": [
   {
+   "id": "horizon-22",
+   "title": "horizon-22",
+   "project": null,
+   "lead": "14-horizon",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-26T01:11:40+07:00",
+   "updatedAt": "2026-12-26T02:12:20+07:00"
+  },
+  {
    "id": "horizon-22b",
    "title": "horizon-22b",
    "project": null,
@@ -1492,17 +1510,6 @@
    "status": "open",
    "since": "2026-12-26T01:16:42+07:00",
    "updatedAt": "2026-12-26T01:16:42+07:00"
-  },
-  {
-   "id": "horizon-22",
-   "title": "horizon-22",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-26T01:11:40+07:00",
-   "updatedAt": "2026-12-26T01:11:40+07:00"
   },
   {
    "id": "horizon-21",
