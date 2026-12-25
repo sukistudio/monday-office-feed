@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T03:06:01+07:00",
+ "updatedAt": "2026-12-26T03:07:17+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -51,7 +51,7 @@
    "id": "12-beam",
    "status": "working",
    "task": "beam-14 · ส่ง PROGRESS",
-   "since": "2026-12-26T03:04:41+07:00",
+   "since": "2026-12-26T03:07:17+07:00",
    "model": "fable",
    "brief": "beam-14",
    "engine": "claude"
@@ -204,13 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T16:30:43+07:00",
-   "kind": "progress",
-   "from": "111-ripple",
-   "to": "11-tide",
-   "brief": "tide-78"
-  },
   {
    "ts": "2026-12-24T16:31:58+07:00",
    "kind": "progress",
@@ -1398,13 +1391,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T02:36:29+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T02:37:35+07:00",
    "kind": "ack",
    "from": "14-horizon",
@@ -1850,6 +1836,20 @@
    "kind": "progress",
    "from": "12-beam",
    "to": "10-monday",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T03:07:04+07:00",
+   "kind": "hey",
+   "from": "121-glow",
+   "to": "124-halo-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T03:07:08+07:00",
+   "kind": "done",
+   "from": "121-glow",
+   "to": "12-beam",
    "brief": "beam-14"
   }
  ],
