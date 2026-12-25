@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T03:28:06+07:00",
+ "updatedAt": "2026-12-26T03:29:22+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -97,9 +97,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "working",
+   "status": "idle",
    "task": "ส่งงาน DONE",
-   "since": "2026-12-26T03:24:55+07:00",
+   "since": "2026-12-26T03:29:22+07:00",
    "model": "fable",
    "brief": "horizon-23",
    "engine": "claude"
@@ -1446,24 +1446,10 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T02:59:17+07:00",
+   "ts": "2026-12-26T02:59:52+07:00",
    "kind": "hey",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T02:59:22+07:00",
-   "kind": "hey",
-   "from": "12-beam",
+   "from": "121-glow",
    "to": "124-halo-omx",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T02:59:42+07:00",
-   "kind": "hey",
-   "from": "144-buoy-omx",
-   "to": "14-horizon",
    "brief": ""
   },
   {
@@ -1472,6 +1458,13 @@
    "from": "121-glow",
    "to": "12-beam",
    "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T03:00:02+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "144-buoy-omx",
+   "brief": ""
   },
   {
    "ts": "2026-12-26T03:00:06+07:00",
@@ -1891,6 +1884,13 @@
    "kind": "hey",
    "from": "14-horizon",
    "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T03:28:14+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "144-buoy-omx",
    "brief": ""
   }
  ],
