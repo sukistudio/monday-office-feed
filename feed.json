@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T05:24:33+07:00",
+ "updatedAt": "2026-12-26T05:25:13+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -50,10 +50,9 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "beam-14 · แจกงาน",
+   "task": "beam-14 · ส่งงาน DONE",
    "since": "2026-12-26T05:21:09+07:00",
    "model": "fable",
-   "brief": "beam-14",
    "engine": "claude"
   },
   {
@@ -123,9 +122,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-26T05:22:29+07:00",
+   "since": "2026-12-26T05:25:13+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -171,9 +170,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · ส่ง PROGRESS",
-   "since": "2026-12-26T05:23:50+07:00",
+   "since": "2026-12-26T05:25:13+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -204,28 +203,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:39:11+07:00",
-   "kind": "pr-open",
-   "from": "",
-   "to": "",
-   "brief": "",
-   "title": "PR #49 ออฟฟิศ 3D · เปิด PR"
-  },
-  {
-   "ts": "2026-12-25T02:39:25+07:00",
-   "kind": "done",
-   "from": "111-ripple",
-   "to": "113-shore",
-   "brief": "tide-83"
-  },
-  {
-   "ts": "2026-12-25T02:39:29+07:00",
-   "kind": "progress",
-   "from": "111-ripple",
-   "to": "11-tide",
-   "brief": "tide-83"
-  },
   {
    "ts": "2026-12-25T02:41:17+07:00",
    "kind": "qa-pass",
@@ -1526,32 +1503,11 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T05:04:29+07:00",
-   "kind": "hey",
-   "from": "121-glow",
-   "to": "124-halo-omx",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T05:04:33+07:00",
    "kind": "done",
    "from": "121-glow",
    "to": "12-beam",
    "brief": "beam-14"
-  },
-  {
-   "ts": "2026-12-26T05:04:46+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "124-halo-omx",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:04:50+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": ""
   },
   {
    "ts": "2026-12-26T05:05:25+07:00",
@@ -1888,6 +1844,48 @@
    "from": "143-sextant",
    "to": "14-horizon",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:24:34+07:00",
+   "kind": "hey",
+   "from": "121-glow",
+   "to": "124-halo-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:24:35+07:00",
+   "kind": "done",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T05:24:38+07:00",
+   "kind": "done",
+   "from": "121-glow",
+   "to": "12-beam",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T05:24:40+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "124-halo-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:24:44+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "123-pulse",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:25:13+07:00",
+   "kind": "done",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
   }
  ],
  "projects": [
@@ -2066,9 +2064,9 @@
    "lead": "12-beam",
    "assignees": [],
    "qa": "123-pulse",
-   "status": "open",
+   "status": "done",
    "since": "2026-12-26T02:38:45+07:00",
-   "updatedAt": "2026-12-26T05:22:08+07:00"
+   "updatedAt": "2026-12-26T05:24:35+07:00"
   },
   {
    "id": "horizon-24",
