@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T05:22:29+07:00",
+ "updatedAt": "2026-12-26T05:23:10+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T05:21:49+07:00",
+   "since": "2026-12-26T05:23:10+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -50,7 +50,7 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "beam-14 · รับงาน",
+   "task": "beam-14 · แจกงาน",
    "since": "2026-12-26T05:21:09+07:00",
    "model": "fable",
    "brief": "beam-14",
@@ -58,17 +58,17 @@
   },
   {
    "id": "121-glow",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · ส่งงาน DONE",
-   "since": "2026-12-26T05:22:29+07:00",
+   "since": "2026-12-26T05:23:10+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "123-pulse",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-26T05:22:29+07:00",
+   "since": "2026-12-26T05:23:10+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -204,13 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:37:27+07:00",
-   "kind": "ack",
-   "from": "113-shore",
-   "to": "11-tide",
-   "brief": "tide-83"
-  },
   {
    "ts": "2026-12-25T02:38:37+07:00",
    "kind": "pr-open",
@@ -1527,13 +1520,6 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T04:56:45+07:00",
-   "kind": "hey",
-   "from": "144-buoy-omx",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T04:57:28+07:00",
    "kind": "hey",
    "from": "121-glow",
@@ -1889,6 +1875,20 @@
    "from": "12-beam",
    "to": "10-monday",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:23:00+07:00",
+   "kind": "hey",
+   "from": "144-buoy-omx",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:23:08+07:00",
+   "kind": "brief",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": "beam-14"
   }
  ],
  "projects": [
