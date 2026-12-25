@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T06:03:30+07:00",
+ "updatedAt": "2026-12-26T06:04:10+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -49,9 +49,9 @@
   },
   {
    "id": "12-beam",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · ส่งงาน DONE",
-   "since": "2026-12-26T06:01:00+07:00",
+   "since": "2026-12-26T06:04:10+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -203,13 +203,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T03:25:52+07:00",
-   "kind": "qa-pass",
-   "from": "113-shore",
-   "to": "11-tide",
-   "brief": "tide-83"
-  },
   {
    "ts": "2026-12-25T15:03:35+07:00",
    "kind": "done",
@@ -1471,13 +1464,6 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T05:35:21+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "121-glow",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T05:35:22+07:00",
    "kind": "stuck",
    "from": "14-horizon",
@@ -1882,6 +1868,20 @@
    "from": "14-horizon",
    "to": "144-buoy-omx",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:03:39+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:03:51+07:00",
+   "kind": "done",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-14"
   }
  ],
  "projects": [
