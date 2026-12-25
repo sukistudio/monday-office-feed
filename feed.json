@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T06:17:05+07:00",
+ "updatedAt": "2026-12-26T06:18:54+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -122,9 +122,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T06:16:24+07:00",
+   "since": "2026-12-26T06:18:54+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -1810,6 +1810,13 @@
    "ts": "2026-12-26T06:16:43+07:00",
    "kind": "stuck",
    "from": "144-buoy-omx",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:18:09+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
    "to": "14-horizon",
    "brief": ""
   }
