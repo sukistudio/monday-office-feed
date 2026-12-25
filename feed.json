@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T05:30:20+07:00",
+ "updatedAt": "2026-12-26T05:31:34+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -100,7 +100,7 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "horizon-25 · ส่งงาน DONE",
+   "task": "ส่งงาน DONE",
    "since": "2026-12-26T05:13:39+07:00",
    "model": "fable",
    "brief": "horizon-25",
@@ -172,9 +172,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · ส่ง PROGRESS",
-   "since": "2026-12-26T05:26:34+07:00",
+   "since": "2026-12-26T05:31:00+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -205,13 +205,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:43:29+07:00",
-   "kind": "ack",
-   "from": "14-horizon",
-   "to": "145-beacon-gemini",
-   "brief": ""
-  },
   {
    "ts": "2026-12-25T02:44:01+07:00",
    "kind": "merged",
@@ -1504,13 +1497,6 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T05:11:50+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "121-glow",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T05:11:54+07:00",
    "kind": "hey",
    "from": "124-halo-omx",
@@ -1886,6 +1872,20 @@
    "kind": "hey",
    "from": "143-sextant",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:30:30+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:31:27+07:00",
+   "kind": "done",
+   "from": "14-horizon",
+   "to": "10-monday",
    "brief": ""
   }
  ],
