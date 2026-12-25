@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T04:00:22+07:00",
+ "updatedAt": "2026-12-26T04:01:03+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -204,13 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T17:06:39+07:00",
-   "kind": "progress",
-   "from": "12-beam",
-   "to": "10-monday",
-   "brief": "beam-13"
-  },
   {
    "ts": "2026-12-24T17:10:05+07:00",
    "kind": "progress",
@@ -1517,13 +1510,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T03:30:25+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "144-buoy-omx",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T03:30:29+07:00",
    "kind": "progress",
    "from": "14-horizon",
@@ -1851,6 +1837,27 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:00:26+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "144-buoy-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:00:28+07:00",
+   "kind": "hey",
+   "from": "121-glow",
+   "to": "124-halo-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:00:32+07:00",
+   "kind": "done",
+   "from": "121-glow",
+   "to": "12-beam",
+   "brief": "beam-14"
   }
  ],
  "projects": [
