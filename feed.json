@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T04:51:40+07:00",
+ "updatedAt": "2026-12-26T04:53:28+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -50,7 +50,7 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "beam-14 · ส่งงาน DONE",
+   "task": "beam-14 · แจกงาน",
    "since": "2026-12-26T04:51:00+07:00",
    "model": "fable",
    "brief": "beam-14",
@@ -58,9 +58,9 @@
   },
   {
    "id": "121-glow",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · ส่งงาน DONE",
-   "since": "2026-12-26T04:32:17+07:00",
+   "since": "2026-12-26T04:52:54+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -100,7 +100,7 @@
    "id": "14-horizon",
    "status": "working",
    "task": "แจกงาน",
-   "since": "2026-12-26T04:50:20+07:00",
+   "since": "2026-12-26T04:53:28+07:00",
    "model": "fable",
    "brief": "horizon-23",
    "engine": "claude"
@@ -171,9 +171,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-26T04:31:02+07:00",
+   "since": "2026-12-26T04:52:54+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -204,28 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:38:00+07:00",
-   "kind": "done",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": "tide-79"
-  },
-  {
-   "ts": "2026-12-25T01:38:50+07:00",
-   "kind": "qa-pass",
-   "from": "113-shore",
-   "to": "11-tide",
-   "brief": "tide-80"
-  },
-  {
-   "ts": "2026-12-25T01:39:05+07:00",
-   "kind": "merged",
-   "from": "",
-   "to": "",
-   "brief": "",
-   "title": "PR #48 ออฟฟิศ 3D · MERGED"
-  },
   {
    "ts": "2026-12-25T01:43:21+07:00",
    "kind": "done",
@@ -1444,13 +1422,6 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T04:22:32+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T04:22:36+07:00",
    "kind": "ack",
    "from": "12-beam",
@@ -1458,25 +1429,11 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T04:22:54+07:00",
-   "kind": "hey",
-   "from": "121-glow",
-   "to": "124-halo-omx",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T04:22:58+07:00",
    "kind": "done",
    "from": "121-glow",
    "to": "12-beam",
    "brief": "beam-14"
-  },
-  {
-   "ts": "2026-12-26T04:23:15+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "124-halo-omx",
-   "brief": ""
   },
   {
    "ts": "2026-12-26T04:24:00+07:00",
@@ -1784,6 +1741,34 @@
    "kind": "hey",
    "from": "12-beam",
    "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:52:55+07:00",
+   "kind": "brief",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T04:52:59+07:00",
+   "kind": "brief",
+   "from": "12-beam",
+   "to": "124-halo-omx",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T04:53:03+07:00",
+   "kind": "brief",
+   "from": "12-beam",
+   "to": "123-pulse",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T04:53:22+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "12-beam",
    "brief": ""
   }
  ],
