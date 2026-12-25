@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T06:32:39+07:00",
+ "updatedAt": "2026-12-26T06:33:53+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -179,7 +179,7 @@
   {
    "id": "144-buoy-omx",
    "status": "working",
-   "task": "ติด รอช่วย",
+   "task": "ส่ง PROGRESS",
    "since": "2026-12-26T06:30:07+07:00",
    "model": "codex",
    "engine": "codex"
@@ -203,13 +203,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:14:07+07:00",
-   "kind": "done",
-   "from": "142-chart",
-   "to": "14-horizon",
-   "brief": ""
-  },
   {
    "ts": "2026-12-25T22:15:23+07:00",
    "kind": "done",
@@ -1541,27 +1534,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T06:03:13+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T06:03:18+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "144-buoy-omx",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T06:03:39+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "12-beam",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T06:03:51+07:00",
    "kind": "done",
    "from": "12-beam",
@@ -1791,6 +1763,20 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": "horizon-27"
+  },
+  {
+   "ts": "2026-12-26T06:33:19+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:33:31+07:00",
+   "kind": "progress",
+   "from": "144-buoy-omx",
+   "to": "14-horizon",
+   "brief": ""
   }
  ],
  "projects": [
