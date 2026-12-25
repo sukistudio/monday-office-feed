@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T02:51:04+07:00",
+ "updatedAt": "2026-12-26T02:51:44+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -49,9 +49,9 @@
   },
   {
    "id": "12-beam",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · รับงาน",
-   "since": "2026-12-26T02:49:20+07:00",
+   "since": "2026-12-26T02:51:44+07:00",
    "model": "fable",
    "brief": "beam-14",
    "engine": "claude"
@@ -1370,38 +1370,10 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T02:21:56+07:00",
-   "kind": "hey",
-   "from": "15-atlas",
-   "to": "151-survey",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T02:21:58+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "114-eddy-omx",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T02:22:00+07:00",
    "kind": "ack",
    "from": "113-shore",
    "to": "11-tide",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T02:22:01+07:00",
-   "kind": "hey",
-   "from": "15-atlas",
-   "to": "152-hearth",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T02:22:03+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "115-sonar-grok",
    "brief": ""
   },
   {
@@ -1482,6 +1454,13 @@
    "brief": ""
   },
   {
+   "ts": "2026-12-26T02:22:41+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
    "ts": "2026-12-26T02:22:43+07:00",
    "kind": "hey",
    "from": "124-halo-omx",
@@ -1531,6 +1510,13 @@
    "brief": ""
   },
   {
+   "ts": "2026-12-26T02:23:04+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
    "ts": "2026-12-26T02:23:17+07:00",
    "kind": "hey",
    "from": "14-horizon",
@@ -1542,6 +1528,13 @@
    "kind": "ack",
    "from": "141-scout",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T02:23:22+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
    "brief": ""
   },
   {
@@ -1794,6 +1787,13 @@
    "kind": "hey",
    "from": "14-horizon",
    "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T02:51:25+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "12-beam",
    "brief": ""
   }
  ],
