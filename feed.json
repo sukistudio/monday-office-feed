@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T05:54:37+07:00",
+ "updatedAt": "2026-12-26T05:55:51+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -49,18 +49,18 @@
   },
   {
    "id": "12-beam",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · รับงาน",
-   "since": "2026-12-26T05:53:58+07:00",
+   "since": "2026-12-26T05:55:16+07:00",
    "model": "fable",
    "brief": "beam-14",
    "engine": "claude"
   },
   {
    "id": "121-glow",
-   "status": "working",
+   "status": "idle",
    "task": "beam-14 · ส่งงาน DONE",
-   "since": "2026-12-26T05:53:18+07:00",
+   "since": "2026-12-26T05:55:51+07:00",
    "model": "opus",
    "brief": "beam-14",
    "engine": "claude"
@@ -172,9 +172,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · ส่ง PROGRESS",
-   "since": "2026-12-26T05:54:37+07:00",
+   "since": "2026-12-26T05:55:16+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -205,13 +205,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T03:18:47+07:00",
-   "kind": "done",
-   "from": "11-tide",
-   "to": "10-monday",
-   "brief": ""
-  },
   {
    "ts": "2026-12-25T03:20:37+07:00",
    "kind": "done",
@@ -1445,38 +1438,10 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T05:24:40+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "124-halo-omx",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:24:44+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "123-pulse",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:25:08+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T05:25:13+07:00",
    "kind": "done",
    "from": "14-horizon",
    "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:25:22+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "12-beam",
    "brief": ""
   },
   {
@@ -1485,13 +1450,6 @@
    "from": "12-beam",
    "to": "121-glow",
    "brief": "beam-14"
-  },
-  {
-   "ts": "2026-12-26T05:25:39+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
   },
   {
    "ts": "2026-12-26T05:26:59+07:00",
@@ -1842,6 +1800,34 @@
    "from": "124-halo-omx",
    "to": "123-pulse",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:54:52+07:00",
+   "kind": "hey",
+   "from": "121-glow",
+   "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:55:22+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "124-halo-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:55:26+07:00",
+   "kind": "ack",
+   "from": "12-beam",
+   "to": "123-pulse",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T05:55:32+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "12-beam",
+   "brief": ""
   }
  ],
  "projects": [
@@ -2024,7 +2010,7 @@
    "qa": "123-pulse",
    "status": "open",
    "since": "2026-12-26T02:38:45+07:00",
-   "updatedAt": "2026-12-26T05:44:51+07:00"
+   "updatedAt": "2026-12-26T05:55:26+07:00"
   },
   {
    "id": "horizon-25",
