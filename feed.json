@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T04:29:47+07:00",
+ "updatedAt": "2026-12-26T04:31:37+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -51,7 +51,7 @@
    "id": "12-beam",
    "status": "working",
    "task": "beam-14 · ส่ง PROGRESS",
-   "since": "2026-12-26T04:28:26+07:00",
+   "since": "2026-12-26T04:31:02+07:00",
    "model": "fable",
    "brief": "beam-14",
    "engine": "claude"
@@ -66,9 +66,9 @@
   },
   {
    "id": "123-pulse",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T04:29:47+07:00",
+   "since": "2026-12-26T04:31:37+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -171,9 +171,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T03:49:36+07:00",
+   "since": "2026-12-26T04:31:02+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -1440,13 +1440,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T04:03:14+07:00",
-   "kind": "hey",
-   "from": "121-glow",
-   "to": "124-halo-omx",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T04:03:18+07:00",
    "kind": "done",
    "from": "121-glow",
@@ -1892,6 +1885,13 @@
    "kind": "hey",
    "from": "124-halo-omx",
    "to": "123-pulse",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:31:05+07:00",
+   "kind": "hey",
+   "from": "121-glow",
+   "to": "12-beam",
    "brief": ""
   }
  ],
