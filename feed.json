@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T05:41:55+07:00",
+ "updatedAt": "2026-12-26T05:42:35+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-26T05:40:00+07:00",
+   "since": "2026-12-26T05:42:35+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -50,7 +50,7 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "beam-14 · รับงาน",
+   "task": "beam-14 · ส่ง PROGRESS",
    "since": "2026-12-26T05:40:35+07:00",
    "model": "fable",
    "brief": "beam-14",
@@ -172,9 +172,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "working",
+   "status": "idle",
    "task": "beam-14 · ส่ง PROGRESS",
-   "since": "2026-12-26T05:31:00+07:00",
+   "since": "2026-12-26T05:42:35+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -205,14 +205,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T03:16:33+07:00",
-   "kind": "pr-open",
-   "from": "",
-   "to": "",
-   "brief": "",
-   "title": "PR #50 ออฟฟิศ 3D · เปิด PR"
-  },
   {
    "ts": "2026-12-25T03:16:46+07:00",
    "kind": "done",
@@ -1454,20 +1446,6 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T05:19:24+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "123-pulse",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:19:27+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "121-glow",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T05:19:32+07:00",
    "kind": "hey",
    "from": "124-halo-omx",
@@ -1886,6 +1864,27 @@
    "from": "124-halo-omx",
    "to": "12-beam",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:42:16+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "123-pulse",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:42:20+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:42:24+07:00",
+   "kind": "progress",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-14"
   }
  ],
  "projects": [
@@ -2066,9 +2065,9 @@
     "121-glow"
    ],
    "qa": "123-pulse",
-   "status": "open",
+   "status": "progress",
    "since": "2026-12-26T02:38:45+07:00",
-   "updatedAt": "2026-12-26T05:37:41+07:00"
+   "updatedAt": "2026-12-26T05:42:24+07:00"
   },
   {
    "id": "horizon-25",
