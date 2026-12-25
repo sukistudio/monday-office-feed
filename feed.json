@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T05:23:10+07:00",
+ "updatedAt": "2026-12-26T05:23:50+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -171,9 +171,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "working",
+   "status": "idle",
    "task": "beam-14 · ส่ง PROGRESS",
-   "since": "2026-12-26T05:21:49+07:00",
+   "since": "2026-12-26T05:23:50+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -204,14 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:38:37+07:00",
-   "kind": "pr-open",
-   "from": "",
-   "to": "",
-   "brief": "",
-   "title": "PR #13 ผังทีม · เปิด PR"
-  },
   {
    "ts": "2026-12-25T02:39:11+07:00",
    "kind": "pr-open",
@@ -1888,6 +1880,13 @@
    "kind": "brief",
    "from": "12-beam",
    "to": "121-glow",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T05:23:12+07:00",
+   "kind": "brief",
+   "from": "12-beam",
+   "to": "123-pulse",
    "brief": "beam-14"
   }
  ],
