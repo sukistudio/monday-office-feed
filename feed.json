@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T04:39:00+07:00",
+ "updatedAt": "2026-12-26T04:39:40+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -203,13 +203,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:25:47+07:00",
-   "kind": "brief",
-   "from": "11-tide",
-   "to": "111-ripple",
-   "brief": "tide-80"
-  },
   {
    "ts": "2026-12-25T01:25:57+07:00",
    "kind": "ack",
@@ -1446,32 +1439,11 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T04:09:08+07:00",
-   "kind": "hey",
-   "from": "121-glow",
-   "to": "124-halo-omx",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T04:09:12+07:00",
    "kind": "done",
    "from": "121-glow",
    "to": "12-beam",
    "brief": "beam-14"
-  },
-  {
-   "ts": "2026-12-26T04:09:16+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "145-beacon-gemini",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T04:09:20+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "144-buoy-omx",
-   "brief": ""
   },
   {
    "ts": "2026-12-26T04:09:24+07:00",
@@ -1891,6 +1863,20 @@
    "kind": "progress",
    "from": "144-buoy-omx",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:39:07+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "144-buoy-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:39:11+07:00",
+   "kind": "progress",
+   "from": "14-horizon",
+   "to": "10-monday",
    "brief": ""
   }
  ],
