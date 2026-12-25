@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T06:25:42+07:00",
+ "updatedAt": "2026-12-26T06:26:22+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -122,9 +122,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-26T06:25:07+07:00",
+   "since": "2026-12-26T06:26:22+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -1506,20 +1506,6 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T05:56:02+07:00",
-   "kind": "hey",
-   "from": "144-buoy-omx",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:56:06+07:00",
-   "kind": "hey",
-   "from": "144-buoy-omx",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T05:56:56+07:00",
    "kind": "stuck",
    "from": "14-horizon",
@@ -1538,6 +1524,13 @@
    "kind": "hey",
    "from": "124-halo-omx",
    "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:57:14+07:00",
+   "kind": "hey",
+   "from": "144-buoy-omx",
+   "to": "14-horizon",
    "brief": ""
   },
   {
@@ -1826,6 +1819,13 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": "horizon-28"
+  },
+  {
+   "ts": "2026-12-26T06:26:09+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
   }
  ],
  "projects": [
