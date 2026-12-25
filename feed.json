@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T04:17:02+07:00",
+ "updatedAt": "2026-12-26T04:17:42+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -50,7 +50,7 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "beam-14 · แจกงาน",
+   "task": "beam-14 · ส่ง PROGRESS",
    "since": "2026-12-26T04:16:21+07:00",
    "model": "fable",
    "brief": "beam-14",
@@ -204,13 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T18:30:14+07:00",
-   "kind": "progress",
-   "from": "12-beam",
-   "to": "10-monday",
-   "brief": "beam-13"
-  },
   {
    "ts": "2026-12-24T18:31:01+07:00",
    "kind": "done",
@@ -1893,6 +1886,13 @@
    "from": "12-beam",
    "to": "121-glow",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:17:07+07:00",
+   "kind": "progress",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-14"
   }
  ],
  "projects": [
@@ -2073,7 +2073,7 @@
    "qa": "123-pulse",
    "status": "progress",
    "since": "2026-12-26T02:38:45+07:00",
-   "updatedAt": "2026-12-26T04:11:31+07:00"
+   "updatedAt": "2026-12-26T04:17:07+07:00"
   },
   {
    "id": "horizon-23",
