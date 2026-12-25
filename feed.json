@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T06:19:34+07:00",
+ "updatedAt": "2026-12-26T06:21:22+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -101,7 +101,7 @@
    "task": "รับงาน",
    "since": "2026-12-26T06:07:53+07:00",
    "model": "fable",
-   "brief": "horizon-23",
+   "brief": "horizon-28",
    "engine": "claude"
   },
   {
@@ -122,9 +122,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-26T06:18:54+07:00",
+   "since": "2026-12-26T06:21:22+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -1819,6 +1819,27 @@
    "from": "14-horizon",
    "to": "144-buoy-omx",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:19:43+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "145-beacon-gemini",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:20:57+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:21:01+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "144-buoy-omx",
+   "brief": ""
   }
  ],
  "projects": [
@@ -1990,6 +2011,17 @@
   }
  ],
  "briefs": [
+  {
+   "id": "horizon-28",
+   "title": "horizon-28",
+   "project": null,
+   "lead": "14-horizon",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-26T06:20:57+07:00",
+   "updatedAt": "2026-12-26T06:20:57+07:00"
+  },
   {
    "id": "horizon-23",
    "title": "horizon-23",
