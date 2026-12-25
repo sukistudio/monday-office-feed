@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T06:34:33+07:00",
+ "updatedAt": "2026-12-26T06:35:14+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -203,20 +203,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:15:23+07:00",
-   "kind": "done",
-   "from": "142-chart",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-25T22:15:44+07:00",
-   "kind": "ack",
-   "from": "14-horizon",
-   "to": "142-chart",
-   "brief": "horizon-21"
-  },
   {
    "ts": "2026-12-25T22:17:04+07:00",
    "kind": "done",
@@ -1784,6 +1770,27 @@
    "from": "143-sextant",
    "to": "14-horizon",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:34:37+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "144-buoy-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:34:42+07:00",
+   "kind": "done",
+   "from": "14-horizon",
+   "to": "145-beacon-gemini",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:34:46+07:00",
+   "kind": "done",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": "horizon-27"
   }
  ],
  "projects": [
@@ -1964,7 +1971,7 @@
    "qa": null,
    "status": "done",
    "since": "2026-12-26T06:14:09+07:00",
-   "updatedAt": "2026-12-26T06:32:30+07:00"
+   "updatedAt": "2026-12-26T06:34:46+07:00"
   },
   {
    "id": "horizon-28",
