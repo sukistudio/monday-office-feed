@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T04:54:08+07:00",
+ "updatedAt": "2026-12-26T04:55:23+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -51,7 +51,7 @@
    "id": "12-beam",
    "status": "working",
    "task": "beam-14 · แจกงาน",
-   "since": "2026-12-26T04:51:00+07:00",
+   "since": "2026-12-26T04:55:23+07:00",
    "model": "fable",
    "brief": "beam-14",
    "engine": "claude"
@@ -59,7 +59,7 @@
   {
    "id": "121-glow",
    "status": "working",
-   "task": "beam-14 · ส่งงาน DONE",
+   "task": "beam-14 · ส่ง PROGRESS",
    "since": "2026-12-26T04:52:54+07:00",
    "model": "opus",
    "engine": "claude"
@@ -204,13 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:43:21+07:00",
-   "kind": "done",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": "tide-79"
-  },
   {
    "ts": "2026-12-25T01:47:11+07:00",
    "kind": "done",
@@ -1436,13 +1429,6 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T04:24:53+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "144-buoy-omx",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T04:24:57+07:00",
    "kind": "progress",
    "from": "14-horizon",
@@ -1784,6 +1770,27 @@
    "from": "144-buoy-omx",
    "to": "14-horizon",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:54:45+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:55:17+07:00",
+   "kind": "hey",
+   "from": "121-glow",
+   "to": "124-halo-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:55:22+07:00",
+   "kind": "progress",
+   "from": "121-glow",
+   "to": "12-beam",
+   "brief": "beam-14"
   }
  ],
  "projects": [
