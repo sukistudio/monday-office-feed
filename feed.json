@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T06:31:56+07:00",
+ "updatedAt": "2026-12-26T06:32:39+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -98,7 +98,7 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "horizon-28 · ส่งงาน DONE",
+   "task": "horizon-27 · ส่งงาน DONE",
    "since": "2026-12-26T06:07:53+07:00",
    "model": "fable",
    "brief": "horizon-23",
@@ -203,13 +203,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T22:10:33+07:00",
-   "kind": "ack",
-   "from": "14-horizon",
-   "to": "141-scout",
-   "brief": ""
-  },
   {
    "ts": "2026-12-25T22:14:07+07:00",
    "kind": "done",
@@ -1541,31 +1534,17 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T06:02:10+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T06:02:29+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T06:02:36+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T06:03:09+07:00",
    "kind": "done",
    "from": "14-horizon",
    "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:03:13+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
    "brief": ""
   },
   {
@@ -1805,6 +1784,13 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:32:30+07:00",
+   "kind": "done",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": "horizon-27"
   }
  ],
  "projects": [
@@ -1977,6 +1963,17 @@
  ],
  "briefs": [
   {
+   "id": "horizon-27",
+   "title": "horizon-27",
+   "project": null,
+   "lead": "14-horizon",
+   "assignees": [],
+   "qa": null,
+   "status": "done",
+   "since": "2026-12-26T06:14:09+07:00",
+   "updatedAt": "2026-12-26T06:32:30+07:00"
+  },
+  {
    "id": "horizon-28",
    "title": "horizon-28",
    "project": null,
@@ -1997,17 +1994,6 @@
    "status": "stuck",
    "since": "2026-12-26T02:38:40+07:00",
    "updatedAt": "2026-12-26T06:19:11+07:00"
-  },
-  {
-   "id": "horizon-27",
-   "title": "horizon-27",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-26T06:14:09+07:00",
-   "updatedAt": "2026-12-26T06:14:09+07:00"
   },
   {
    "id": "horizon-26",
