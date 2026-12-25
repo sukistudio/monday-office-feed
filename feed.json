@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T06:26:22+07:00",
+ "updatedAt": "2026-12-26T06:28:46+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -122,9 +122,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T06:26:22+07:00",
+   "since": "2026-12-26T06:28:46+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -1513,55 +1513,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T05:57:01+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "144-buoy-omx",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:57:11+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "12-beam",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:57:14+07:00",
-   "kind": "hey",
-   "from": "144-buoy-omx",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:57:24+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:57:26+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "123-pulse",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:58:11+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "123-pulse",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:58:17+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T05:58:26+07:00",
    "kind": "ack",
    "from": "14-horizon",
@@ -1569,10 +1520,10 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T05:58:45+07:00",
+   "ts": "2026-12-26T05:59:02+07:00",
    "kind": "hey",
-   "from": "144-buoy-omx",
-   "to": "143-sextant",
+   "from": "143-sextant",
+   "to": "14-horizon",
    "brief": ""
   },
   {
@@ -1587,6 +1538,13 @@
    "kind": "hey",
    "from": "12-beam",
    "to": "124-halo-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:59:54+07:00",
+   "kind": "hey",
+   "from": "144-buoy-omx",
+   "to": "143-sextant",
    "brief": ""
   },
   {
@@ -1611,13 +1569,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T06:00:19+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T06:00:42+07:00",
    "kind": "done",
    "from": "14-horizon",
@@ -1625,17 +1576,17 @@
    "brief": ""
   },
   {
+   "ts": "2026-12-26T06:01:07+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
    "ts": "2026-12-26T06:02:10+07:00",
    "kind": "hey",
    "from": "14-horizon",
    "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T06:02:29+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
    "brief": ""
   },
   {
@@ -1825,6 +1776,27 @@
    "kind": "hey",
    "from": "14-horizon",
    "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:27:18+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:27:36+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:28:43+07:00",
+   "kind": "hey",
+   "from": "144-buoy-omx",
+   "to": "14-horizon",
    "brief": ""
   }
  ],
