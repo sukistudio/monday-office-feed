@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T04:49:40+07:00",
+ "updatedAt": "2026-12-26T04:50:20+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -97,9 +97,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "stuck",
+   "status": "working",
    "task": "ติด รอช่วย",
-   "since": "2026-12-26T04:49:40+07:00",
+   "since": "2026-12-26T04:50:20+07:00",
    "model": "fable",
    "brief": "horizon-23",
    "engine": "claude"
@@ -178,9 +178,9 @@
   },
   {
    "id": "144-buoy-omx",
-   "status": "working",
+   "status": "stuck",
    "task": "ติด รอช่วย",
-   "since": "2026-12-26T04:42:22+07:00",
+   "since": "2026-12-26T04:50:20+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -203,14 +203,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:36:25+07:00",
-   "kind": "pr-open",
-   "from": "",
-   "to": "",
-   "brief": "",
-   "title": "PR #48 ออฟฟิศ 3D · เปิด PR"
-  },
   {
    "ts": "2026-12-25T01:36:26+07:00",
    "kind": "progress",
@@ -1458,53 +1450,25 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T04:19:42+07:00",
-   "kind": "hey",
+   "ts": "2026-12-26T04:20:17+07:00",
+   "kind": "ack",
    "from": "12-beam",
-   "to": "123-pulse",
-   "brief": ""
+   "to": "121-glow",
+   "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T04:19:45+07:00",
+   "ts": "2026-12-26T04:21:18+07:00",
    "kind": "hey",
    "from": "121-glow",
    "to": "12-beam",
    "brief": ""
   },
   {
-   "ts": "2026-12-26T04:19:46+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T04:19:54+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "121-glow",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T04:19:59+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "123-pulse",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T04:20:13+07:00",
+   "ts": "2026-12-26T04:21:34+07:00",
    "kind": "hey",
    "from": "12-beam",
    "to": "124-halo-omx",
    "brief": ""
-  },
-  {
-   "ts": "2026-12-26T04:20:17+07:00",
-   "kind": "ack",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": "beam-14"
   },
   {
    "ts": "2026-12-26T04:21:38+07:00",
@@ -1540,13 +1504,6 @@
    "from": "121-glow",
    "to": "12-beam",
    "brief": "beam-14"
-  },
-  {
-   "ts": "2026-12-26T04:23:15+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "124-halo-omx",
-   "brief": ""
   },
   {
    "ts": "2026-12-26T04:24:00+07:00",
@@ -1805,6 +1762,20 @@
    "kind": "stuck",
    "from": "14-horizon",
    "to": "144-buoy-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:50:05+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:50:11+07:00",
+   "kind": "stuck",
+   "from": "144-buoy-omx",
+   "to": "14-horizon",
    "brief": ""
   }
  ],
