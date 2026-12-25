@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T06:10:23+07:00",
+ "updatedAt": "2026-12-26T06:11:38+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T06:09:49+07:00",
+   "since": "2026-12-26T06:11:04+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -1478,24 +1478,10 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T05:40:31+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "144-buoy-omx",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T05:40:35+07:00",
    "kind": "ack",
    "from": "14-horizon",
    "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:41:34+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "123-pulse",
    "brief": ""
   },
   {
