@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T04:34:06+07:00",
+ "updatedAt": "2026-12-26T04:34:46+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -98,7 +98,7 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "ติด รอช่วย",
+   "task": "ส่ง PROGRESS",
    "since": "2026-12-26T04:34:06+07:00",
    "model": "fable",
    "brief": "horizon-23",
@@ -203,13 +203,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T22:23:28+07:00",
-   "kind": "ack",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
   {
    "ts": "2026-12-25T00:56:57+07:00",
    "kind": "ack",
@@ -1891,6 +1884,13 @@
    "kind": "progress",
    "from": "144-buoy-omx",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:34:19+07:00",
+   "kind": "progress",
+   "from": "14-horizon",
+   "to": "10-monday",
    "brief": ""
   }
  ],
