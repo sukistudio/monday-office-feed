@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T06:48:34+07:00",
+ "updatedAt": "2026-12-26T06:49:49+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-26T06:44:23+07:00",
+   "since": "2026-12-26T06:49:49+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -1555,13 +1555,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T06:19:43+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "145-beacon-gemini",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T06:20:57+07:00",
    "kind": "hey",
    "from": "14-horizon",
@@ -1762,6 +1755,20 @@
    "kind": "progress",
    "from": "144-buoy-omx",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:49:38+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "144-buoy-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T06:49:42+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "10-monday",
    "brief": ""
   }
  ],
