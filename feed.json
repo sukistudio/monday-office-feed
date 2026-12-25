@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T05:17:58+07:00",
+ "updatedAt": "2026-12-26T05:18:38+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -49,9 +49,9 @@
   },
   {
    "id": "12-beam",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · รับงาน",
-   "since": "2026-12-26T05:15:34+07:00",
+   "since": "2026-12-26T05:18:38+07:00",
    "model": "fable",
    "brief": "beam-14",
    "engine": "claude"
@@ -204,13 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T02:35:20+07:00",
-   "kind": "done",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": "tide-83"
-  },
   {
    "ts": "2026-12-25T02:35:37+07:00",
    "kind": "done",
@@ -1875,6 +1868,13 @@
    "from": "14-horizon",
    "to": "143-sextant",
    "brief": "horizon-24"
+  },
+  {
+   "ts": "2026-12-26T05:18:26+07:00",
+   "kind": "progress",
+   "from": "124-halo-omx",
+   "to": "12-beam",
+   "brief": "beam-14"
   }
  ],
  "projects": [
