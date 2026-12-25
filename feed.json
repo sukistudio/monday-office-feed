@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T04:41:41+07:00",
+ "updatedAt": "2026-12-26T04:42:22+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -97,9 +97,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "working",
-   "task": "แจกงาน",
-   "since": "2026-12-26T04:39:00+07:00",
+   "status": "stuck",
+   "task": "ติด รอช่วย",
+   "since": "2026-12-26T04:42:22+07:00",
    "model": "fable",
    "brief": "horizon-23",
    "engine": "claude"
@@ -178,9 +178,9 @@
   },
   {
    "id": "144-buoy-omx",
-   "status": "stuck",
+   "status": "working",
    "task": "ติด รอช่วย",
-   "since": "2026-12-26T04:41:01+07:00",
+   "since": "2026-12-26T04:42:22+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -203,13 +203,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-25T01:32:14+07:00",
-   "kind": "progress",
-   "from": "111-ripple",
-   "to": "11-tide",
-   "brief": "tide-80"
-  },
   {
    "ts": "2026-12-25T01:33:07+07:00",
    "kind": "ack",
@@ -1459,13 +1452,6 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T04:11:51+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "144-buoy-omx",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T04:13:21+07:00",
    "kind": "brief",
    "from": "12-beam",
@@ -1876,6 +1862,13 @@
    "kind": "hey",
    "from": "14-horizon",
    "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:41:58+07:00",
+   "kind": "stuck",
+   "from": "14-horizon",
+   "to": "144-buoy-omx",
    "brief": ""
   }
  ],
