@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T02:26:10+07:00",
+ "updatedAt": "2026-12-26T02:26:51+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -98,7 +98,7 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "รับงาน",
+   "task": "horizon-22 · ส่ง PROGRESS",
    "since": "2026-12-26T02:26:10+07:00",
    "model": "fable",
    "brief": "horizon-22",
@@ -122,9 +122,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-26T02:26:10+07:00",
+   "since": "2026-12-26T02:26:51+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -1668,6 +1668,13 @@
    "from": "141-scout",
    "to": "14-horizon",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T02:26:44+07:00",
+   "kind": "progress",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": "horizon-22"
   }
  ],
  "projects": [
@@ -1846,9 +1853,9 @@
    "lead": "14-horizon",
    "assignees": [],
    "qa": null,
-   "status": "open",
+   "status": "progress",
    "since": "2026-12-26T01:11:40+07:00",
-   "updatedAt": "2026-12-26T02:21:14+07:00"
+   "updatedAt": "2026-12-26T02:26:44+07:00"
   },
   {
    "id": "horizon-22b",
