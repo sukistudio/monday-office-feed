@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T04:11:16+07:00",
+ "updatedAt": "2026-12-26T04:11:56+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-26T04:01:44+07:00",
+   "since": "2026-12-26T04:11:56+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -50,7 +50,7 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "beam-14 · รับงาน",
+   "task": "beam-14 · ส่ง PROGRESS",
    "since": "2026-12-26T03:53:20+07:00",
    "model": "fable",
    "brief": "beam-14",
@@ -204,27 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-24T18:01:36+07:00",
-   "kind": "progress",
-   "from": "124-halo-omx",
-   "to": "12-beam",
-   "brief": "beam-13"
-  },
-  {
-   "ts": "2026-12-24T18:01:45+07:00",
-   "kind": "progress",
-   "from": "12-beam",
-   "to": "10-monday",
-   "brief": "beam-13"
-  },
-  {
-   "ts": "2026-12-24T18:08:12+07:00",
-   "kind": "ack",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": "beam-13"
-  },
   {
    "ts": "2026-12-24T18:24:47+07:00",
    "kind": "progress",
@@ -1475,13 +1454,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T03:49:29+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "124-halo-omx",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T03:49:33+07:00",
    "kind": "hey",
    "from": "12-beam",
@@ -1893,6 +1865,34 @@
    "from": "12-beam",
    "to": "124-halo-omx",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:11:26+07:00",
+   "kind": "done",
+   "from": "14-horizon",
+   "to": "145-beacon-gemini",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:11:30+07:00",
+   "kind": "progress",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:11:31+07:00",
+   "kind": "progress",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T04:11:51+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "144-buoy-omx",
+   "brief": ""
   }
  ],
  "projects": [
@@ -2071,9 +2071,9 @@
    "lead": "12-beam",
    "assignees": [],
    "qa": "123-pulse",
-   "status": "open",
+   "status": "progress",
    "since": "2026-12-26T02:38:45+07:00",
-   "updatedAt": "2026-12-26T04:09:01+07:00"
+   "updatedAt": "2026-12-26T04:11:31+07:00"
   },
   {
    "id": "horizon-23",
