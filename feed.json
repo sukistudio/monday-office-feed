@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T05:50:14+07:00",
+ "updatedAt": "2026-12-26T05:52:03+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -49,9 +49,9 @@
   },
   {
    "id": "12-beam",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · รับงาน",
-   "since": "2026-12-26T05:47:02+07:00",
+   "since": "2026-12-26T05:52:03+07:00",
    "model": "fable",
    "brief": "beam-14",
    "engine": "claude"
@@ -1403,45 +1403,10 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T05:20:36+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:20:50+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:21:17+07:00",
-   "kind": "hey",
-   "from": "121-glow",
-   "to": "12-beam",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T05:21:27+07:00",
    "kind": "done",
    "from": "14-horizon",
    "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:21:32+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "144-buoy-omx",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T05:21:35+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "124-halo-omx",
    "brief": ""
   },
   {
@@ -1452,17 +1417,17 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T05:21:45+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "12-beam",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T05:22:08+07:00",
    "kind": "hey",
    "from": "12-beam",
    "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:22:50+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "12-beam",
    "brief": ""
   },
   {
@@ -1883,6 +1848,13 @@
    "kind": "stuck",
    "from": "14-horizon",
    "to": "144-buoy-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T05:51:55+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "12-beam",
    "brief": ""
   }
  ],
