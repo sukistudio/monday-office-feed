@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T04:04:20+07:00",
+ "updatedAt": "2026-12-26T04:06:43+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -1496,13 +1496,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T03:37:59+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T03:45:05+07:00",
    "kind": "hey",
    "from": "144-buoy-omx",
@@ -1889,6 +1882,13 @@
   },
   {
    "ts": "2026-12-26T04:03:53+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T04:06:06+07:00",
    "kind": "hey",
    "from": "124-halo-omx",
    "to": "12-beam",
