@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T02:41:26+07:00",
+ "updatedAt": "2026-12-26T02:42:08+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -50,7 +50,7 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "ส่งงาน DONE",
+   "task": "beam-14 · ส่ง PROGRESS",
    "since": "2026-12-26T02:37:35+07:00",
    "model": "fable",
    "brief": "beam-14",
@@ -58,9 +58,9 @@
   },
   {
    "id": "121-glow",
-   "status": "idle",
+   "status": "working",
    "task": "beam-13 · ส่งงาน DONE",
-   "since": "2026-12-26T02:23:33+07:00",
+   "since": "2026-12-26T02:42:08+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -171,17 +171,17 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "idle",
+   "status": "working",
    "task": "beam-13 · ส่งงาน DONE",
-   "since": "2026-12-26T02:23:33+07:00",
+   "since": "2026-12-26T02:42:08+07:00",
    "model": "codex",
    "engine": "codex"
   },
   {
    "id": "144-buoy-omx",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-25T02:42:25+07:00",
+   "since": "2026-12-26T02:42:08+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -1321,13 +1321,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T02:15:24+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T02:17:54+07:00",
    "kind": "progress",
    "from": "141-scout",
@@ -1349,13 +1342,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T02:19:44+07:00",
-   "kind": "hey",
-   "from": "141-scout",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T02:19:52+07:00",
    "kind": "done",
    "from": "141-scout",
@@ -1372,13 +1358,6 @@
   {
    "ts": "2026-12-26T02:19:57+07:00",
    "kind": "ack",
-   "from": "14-horizon",
-   "to": "141-scout",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T02:20:34+07:00",
-   "kind": "hey",
    "from": "14-horizon",
    "to": "141-scout",
    "brief": ""
@@ -1732,6 +1711,48 @@
    "from": "12-beam",
    "to": "10-monday",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T02:41:41+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "124-halo-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T02:41:45+07:00",
+   "kind": "brief",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T02:41:49+07:00",
+   "kind": "brief",
+   "from": "12-beam",
+   "to": "123-pulse",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T02:41:54+07:00",
+   "kind": "progress",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T02:42:00+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "144-buoy-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T02:42:07+07:00",
+   "kind": "hey",
+   "from": "121-glow",
+   "to": "12-beam",
+   "brief": ""
   }
  ],
  "projects": [
@@ -1909,10 +1930,10 @@
    "project": null,
    "lead": "12-beam",
    "assignees": [],
-   "qa": null,
-   "status": "open",
+   "qa": "123-pulse",
+   "status": "progress",
    "since": "2026-12-26T02:38:45+07:00",
-   "updatedAt": "2026-12-26T02:38:45+07:00"
+   "updatedAt": "2026-12-26T02:41:54+07:00"
   },
   {
    "id": "horizon-23",
