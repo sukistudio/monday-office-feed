@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T01:09:58+07:00",
+ "updatedAt": "2026-12-26T01:11:50+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -98,17 +98,17 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "รับงาน",
+   "task": "horizon-22 · แจกงาน",
    "since": "2026-12-26T01:08:49+07:00",
    "model": "fable",
-   "brief": "horizon-21",
+   "brief": "horizon-22",
    "engine": "claude"
   },
   {
    "id": "141-scout",
-   "status": "idle",
+   "status": "working",
    "task": "ส่งงาน DONE",
-   "since": "2026-12-25T22:10:01+07:00",
+   "since": "2026-12-26T01:11:50+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -1262,6 +1262,13 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T01:11:40+07:00",
+   "kind": "brief",
+   "from": "14-horizon",
+   "to": "141-scout",
+   "brief": "horizon-22"
   }
  ],
  "projects": [
@@ -1433,6 +1440,17 @@
   }
  ],
  "briefs": [
+  {
+   "id": "horizon-22",
+   "title": "horizon-22",
+   "project": null,
+   "lead": "14-horizon",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-26T01:11:40+07:00",
+   "updatedAt": "2026-12-26T01:11:40+07:00"
+  },
   {
    "id": "horizon-21",
    "title": "horizon-21",
