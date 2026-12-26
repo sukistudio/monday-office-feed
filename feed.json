@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T16:38:12+07:00",
+ "updatedAt": "2026-12-26T16:41:47+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -49,9 +49,9 @@
   },
   {
    "id": "12-beam",
-   "status": "idle",
+   "status": "working",
    "task": "beam-16 · รับงาน",
-   "since": "2026-12-26T15:47:01+07:00",
+   "since": "2026-12-26T16:41:47+07:00",
    "model": "fable",
    "brief": "beam-16",
    "engine": "claude"
@@ -2067,7 +2067,7 @@
    "assignees": [],
    "qa": "113-shore",
    "status": "open",
-   "since": "2026-12-24T16:40:11+07:00",
+   "since": "2026-12-24T16:41:48+07:00",
    "updatedAt": "2026-12-24T17:01:26+07:00"
   }
  ],
