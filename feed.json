@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T12:06:31+07:00",
+ "updatedAt": "2026-12-26T12:07:11+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T12:05:56+07:00",
+   "since": "2026-12-26T12:07:11+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -53,7 +53,7 @@
    "task": "beam-13 · รับงาน",
    "since": "2026-12-26T12:06:31+07:00",
    "model": "fable",
-   "brief": "beam-13",
+   "brief": "beam-15",
    "engine": "claude"
   },
   {
@@ -1722,6 +1722,13 @@
    "from": "12-beam",
    "to": "121-glow",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T12:06:44+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": ""
   }
  ],
  "projects": [
@@ -1893,6 +1900,17 @@
   }
  ],
  "briefs": [
+  {
+   "id": "beam-15",
+   "title": "beam-15",
+   "project": null,
+   "lead": "12-beam",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-26T12:06:44+07:00",
+   "updatedAt": "2026-12-26T12:06:44+07:00"
+  },
   {
    "id": "beam-13",
    "title": "beam-13",
