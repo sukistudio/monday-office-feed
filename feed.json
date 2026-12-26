@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T08:30:27+07:00",
+ "updatedAt": "2026-12-26T08:32:19+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -103,14 +103,14 @@
    "task": "horizon-28 · ส่งงาน DONE",
    "since": "2026-12-26T08:29:47+07:00",
    "model": "fable",
-   "brief": "horizon-23",
+   "brief": "horizon-30",
    "engine": "claude"
   },
   {
    "id": "141-scout",
-   "status": "working",
+   "status": "idle",
    "task": "ส่งงาน DONE",
-   "since": "2026-12-26T08:30:27+07:00",
+   "since": "2026-12-26T08:31:45+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -180,9 +180,9 @@
   },
   {
    "id": "144-buoy-omx",
-   "status": "working",
+   "status": "idle",
    "task": "ติด รอช่วย",
-   "since": "2026-12-26T08:24:08+07:00",
+   "since": "2026-12-26T08:31:45+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -1550,48 +1550,6 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T08:10:30+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "124-halo-omx",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T08:10:32+07:00",
-   "kind": "hey",
-   "from": "144-buoy-omx",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T08:10:35+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T08:10:39+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "123-pulse",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T08:10:53+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T08:11:54+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T08:12:26+07:00",
    "kind": "hey",
    "from": "121-glow",
@@ -1884,6 +1842,48 @@
    "from": "144-buoy-omx",
    "to": "143-sextant",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T08:30:29+07:00",
+   "kind": "hey",
+   "from": "144-buoy-omx",
+   "to": "141-scout",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T08:30:34+07:00",
+   "kind": "hey",
+   "from": "144-buoy-omx",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T08:30:36+07:00",
+   "kind": "hey",
+   "from": "141-scout",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T08:30:37+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T08:32:10+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T08:32:16+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "144-buoy-omx",
+   "brief": ""
   }
  ],
  "projects": [
@@ -2055,6 +2055,17 @@
   }
  ],
  "briefs": [
+  {
+   "id": "horizon-30",
+   "title": "horizon-30",
+   "project": null,
+   "lead": "14-horizon",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-26T08:30:37+07:00",
+   "updatedAt": "2026-12-26T08:30:37+07:00"
+  },
   {
    "id": "horizon-28",
    "title": "horizon-28",
