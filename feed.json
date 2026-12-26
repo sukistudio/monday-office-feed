@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-27T00:39:32+07:00",
+ "updatedAt": "2026-12-27T00:40:12+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -204,13 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:57:32+07:00",
-   "kind": "done",
-   "from": "121-glow",
-   "to": "12-beam",
-   "brief": "beam-14"
-  },
   {
    "ts": "2026-12-26T05:03:58+07:00",
    "kind": "progress",
@@ -1736,6 +1729,13 @@
    "from": "124-halo-omx",
    "to": "12-beam",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-27T00:39:42+07:00",
+   "kind": "done",
+   "from": "121-glow",
+   "to": "12-beam",
+   "brief": "beam-17"
   }
  ],
  "projects": [
