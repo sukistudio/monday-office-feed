@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T08:09:15+07:00",
+ "updatedAt": "2026-12-26T08:09:55+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -50,9 +50,10 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "beam-14 · แจกงาน",
+   "task": "beam-14 · ส่ง PROGRESS",
    "since": "2026-12-26T07:57:42+07:00",
    "model": "fable",
+   "brief": "beam-14",
    "engine": "claude"
   },
   {
@@ -61,6 +62,7 @@
    "task": "beam-14 · ส่งงาน DONE",
    "since": "2026-12-26T08:04:15+07:00",
    "model": "opus",
+   "brief": "beam-14",
    "engine": "claude"
   },
   {
@@ -97,9 +99,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "working",
+   "status": "idle",
    "task": "horizon-23 · ส่งงาน DONE",
-   "since": "2026-12-26T08:00:18+07:00",
+   "since": "2026-12-26T08:09:55+07:00",
    "model": "fable",
    "brief": "horizon-29",
    "engine": "claude"
@@ -122,9 +124,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T08:08:06+07:00",
+   "since": "2026-12-26T08:09:55+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -203,13 +205,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T02:37:35+07:00",
-   "kind": "ack",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
   {
    "ts": "2026-12-26T02:41:45+07:00",
    "kind": "brief",
@@ -1520,13 +1515,6 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T07:55:19+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T07:55:28+07:00",
    "kind": "hey",
    "from": "143-sextant",
@@ -1882,6 +1870,20 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": "horizon-23"
+  },
+  {
+   "ts": "2026-12-26T08:09:29+07:00",
+   "kind": "progress",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T08:09:36+07:00",
+   "kind": "hey",
+   "from": "121-glow",
+   "to": "12-beam",
+   "brief": ""
   }
  ],
  "projects": [
@@ -2054,6 +2056,19 @@
  ],
  "briefs": [
   {
+   "id": "beam-14",
+   "title": "beam-14",
+   "project": null,
+   "lead": "12-beam",
+   "assignees": [
+    "121-glow"
+   ],
+   "qa": "123-pulse",
+   "status": "progress",
+   "since": "2026-12-26T02:38:45+07:00",
+   "updatedAt": "2026-12-26T08:09:29+07:00"
+  },
+  {
    "id": "horizon-23",
    "title": "horizon-23",
    "project": null,
@@ -2063,19 +2078,6 @@
    "status": "done",
    "since": "2026-12-26T02:38:40+07:00",
    "updatedAt": "2026-12-26T08:09:08+07:00"
-  },
-  {
-   "id": "beam-14",
-   "title": "beam-14",
-   "project": null,
-   "lead": "12-beam",
-   "assignees": [
-    "121-glow"
-   ],
-   "qa": "123-pulse",
-   "status": "done",
-   "since": "2026-12-26T02:38:45+07:00",
-   "updatedAt": "2026-12-26T07:35:57+07:00"
   },
   {
    "id": "horizon-29",
