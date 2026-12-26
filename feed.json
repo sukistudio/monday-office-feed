@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T15:04:17+07:00",
+ "updatedAt": "2026-12-26T15:05:31+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -50,25 +50,25 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "beam-16 · ส่ง PROGRESS",
+   "task": "beam-16 · ส่งงาน DONE",
    "since": "2026-12-26T12:06:31+07:00",
    "model": "fable",
-   "brief": "beam-16",
+   "brief": "beam-15",
    "engine": "claude"
   },
   {
    "id": "121-glow",
-   "status": "idle",
+   "status": "working",
    "task": "beam-16 · ส่ง PROGRESS",
-   "since": "2026-12-26T14:40:25+07:00",
+   "since": "2026-12-26T15:05:31+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "123-pulse",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · ตรวจไม่ผ่าน",
-   "since": "2026-12-26T14:41:00+07:00",
+   "since": "2026-12-26T15:05:31+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -171,9 +171,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "idle",
+   "status": "working",
    "task": "beam-16 · ส่ง PROGRESS",
-   "since": "2026-12-26T15:02:21+07:00",
+   "since": "2026-12-26T15:05:31+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -204,13 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:41:10+07:00",
-   "kind": "brief",
-   "from": "14-horizon",
-   "to": "145-beacon-gemini",
-   "brief": ""
-  },
   {
    "ts": "2026-12-26T04:41:58+07:00",
    "kind": "stuck",
@@ -1687,6 +1680,27 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T15:05:21+07:00",
+   "kind": "done",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-16"
+  },
+  {
+   "ts": "2026-12-26T15:05:26+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "123-pulse",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T15:05:30+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": ""
   }
  ],
  "projects": [
@@ -1865,9 +1879,9 @@
    "lead": "12-beam",
    "assignees": [],
    "qa": "123-pulse",
-   "status": "progress",
+   "status": "done",
    "since": "2026-12-26T13:02:23+07:00",
-   "updatedAt": "2026-12-26T14:51:26+07:00"
+   "updatedAt": "2026-12-26T15:05:21+07:00"
   },
   {
    "id": "beam-15",
