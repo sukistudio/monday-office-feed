@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T07:32:52+07:00",
+ "updatedAt": "2026-12-26T07:34:45+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -51,16 +51,16 @@
    "id": "12-beam",
    "status": "working",
    "task": "beam-14 · รับงาน",
-   "since": "2026-12-26T07:32:12+07:00",
+   "since": "2026-12-26T07:34:45+07:00",
    "model": "fable",
    "brief": "beam-14",
    "engine": "claude"
   },
   {
    "id": "121-glow",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · ส่งงาน DONE",
-   "since": "2026-12-26T07:29:06+07:00",
+   "since": "2026-12-26T07:33:33+07:00",
    "model": "opus",
    "brief": "beam-14",
    "engine": "claude"
@@ -69,7 +69,7 @@
    "id": "123-pulse",
    "status": "idle",
    "task": "",
-   "since": "2026-12-26T07:27:11+07:00",
+   "since": "2026-12-26T07:34:45+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -172,9 +172,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "working",
+   "status": "idle",
    "task": "beam-14 · ส่ง PROGRESS",
-   "since": "2026-12-26T07:29:06+07:00",
+   "since": "2026-12-26T07:34:10+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -1543,27 +1543,6 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T07:06:21+07:00",
-   "kind": "hey",
-   "from": "144-buoy-omx",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T07:06:25+07:00",
-   "kind": "hey",
-   "from": "144-buoy-omx",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T07:07:31+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T07:08:07+07:00",
    "kind": "hey",
    "from": "143-sextant",
@@ -1854,6 +1833,55 @@
    "ts": "2026-12-26T07:32:13+07:00",
    "kind": "hey",
    "from": "124-halo-omx",
+   "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T07:33:01+07:00",
+   "kind": "hey",
+   "from": "143-sextant",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T07:33:06+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T07:33:11+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "123-pulse",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T07:33:48+07:00",
+   "kind": "hey",
+   "from": "144-buoy-omx",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T07:33:52+07:00",
+   "kind": "hey",
+   "from": "144-buoy-omx",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T07:33:54+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T07:34:18+07:00",
+   "kind": "hey",
+   "from": "121-glow",
    "to": "12-beam",
    "brief": ""
   }
