@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-27T00:56:23+07:00",
+ "updatedAt": "2026-12-27T00:57:39+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -49,9 +49,9 @@
   },
   {
    "id": "12-beam",
-   "status": "idle",
+   "status": "working",
    "task": "beam-17 · ส่ง PROGRESS",
-   "since": "2026-12-27T00:54:38+07:00",
+   "since": "2026-12-27T00:57:39+07:00",
    "model": "fable",
    "brief": "beam-17",
    "engine": "claude"
@@ -1514,20 +1514,6 @@
    "brief": "beam-17"
   },
   {
-   "ts": "2026-12-27T00:26:33+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "124-halo-omx",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-27T00:26:38+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "123-pulse",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-27T00:27:54+07:00",
    "kind": "hey",
    "from": "121-glow",
@@ -1820,6 +1806,13 @@
    "from": "124-halo-omx",
    "to": "12-beam",
    "brief": "beam-17"
+  },
+  {
+   "ts": "2026-12-27T00:57:30+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "12-beam",
+   "brief": ""
   }
  ],
  "projects": [
@@ -2306,7 +2299,7 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-25T00:56:57+07:00",
+   "since": "2026-12-25T01:03:56+07:00",
    "updatedAt": "2026-12-25T01:40:44+07:00"
   }
  ],
