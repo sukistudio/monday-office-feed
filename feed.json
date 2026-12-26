@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T11:54:22+07:00",
+ "updatedAt": "2026-12-26T11:56:45+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -66,9 +66,9 @@
   },
   {
    "id": "123-pulse",
-   "status": "working",
+   "status": "idle",
    "task": "beam-14 · ตรวจไม่ผ่าน",
-   "since": "2026-12-26T11:46:47+07:00",
+   "since": "2026-12-26T11:55:36+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
