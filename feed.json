@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T15:38:55+07:00",
+ "updatedAt": "2026-12-26T15:40:48+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -58,17 +58,17 @@
   },
   {
    "id": "121-glow",
-   "status": "idle",
+   "status": "working",
    "task": "beam-16 · ส่ง PROGRESS",
-   "since": "2026-12-26T15:30:28+07:00",
+   "since": "2026-12-26T15:40:11+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "123-pulse",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · ตรวจไม่ผ่าน",
-   "since": "2026-12-26T15:31:43+07:00",
+   "since": "2026-12-26T15:40:11+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -171,9 +171,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "idle",
+   "status": "working",
    "task": "beam-16 · ส่ง PROGRESS",
-   "since": "2026-12-26T15:38:55+07:00",
+   "since": "2026-12-26T15:40:11+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -1577,25 +1577,11 @@
    "brief": "horizon-33"
   },
   {
-   "ts": "2026-12-26T15:09:18+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "124-halo-omx",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T15:09:22+07:00",
    "kind": "ack",
    "from": "12-beam",
    "to": "123-pulse",
    "brief": "beam-16"
-  },
-  {
-   "ts": "2026-12-26T15:09:26+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "10-monday",
-   "brief": ""
   },
   {
    "ts": "2026-12-26T15:09:27+07:00",
@@ -1678,6 +1664,34 @@
    "ts": "2026-12-26T15:37:47+07:00",
    "kind": "hey",
    "from": "124-halo-omx",
+   "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T15:40:07+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "123-pulse",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T15:40:11+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T15:40:16+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "124-halo-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T15:40:42+07:00",
+   "kind": "hey",
+   "from": "121-glow",
    "to": "12-beam",
    "brief": ""
   }
