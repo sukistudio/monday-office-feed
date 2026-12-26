@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T08:45:33+07:00",
+ "updatedAt": "2026-12-26T08:49:08+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -172,9 +172,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · ส่ง PROGRESS",
-   "since": "2026-12-26T08:45:33+07:00",
+   "since": "2026-12-26T08:49:08+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -1513,55 +1513,6 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": "horizon-23"
-  },
-  {
-   "ts": "2026-12-26T08:16:07+07:00",
-   "kind": "hey",
-   "from": "121-glow",
-   "to": "12-beam",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T08:16:17+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T08:16:21+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "123-pulse",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T08:18:18+07:00",
-   "kind": "hey",
-   "from": "121-glow",
-   "to": "12-beam",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T08:18:42+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "124-halo-omx",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T08:18:46+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "123-pulse",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T08:18:50+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": ""
   },
   {
    "ts": "2026-12-26T08:19:24+07:00",
