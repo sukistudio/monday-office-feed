@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T15:24:48+07:00",
+ "updatedAt": "2026-12-26T15:25:29+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -1673,6 +1673,13 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": "horizon-22"
+  },
+  {
+   "ts": "2026-12-26T15:25:28+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "12-beam",
+   "brief": ""
   }
  ],
  "projects": [
