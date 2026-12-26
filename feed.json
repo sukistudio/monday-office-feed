@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T10:52:40+07:00",
+ "updatedAt": "2026-12-26T10:53:20+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -58,9 +58,9 @@
   },
   {
    "id": "121-glow",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · ส่งงาน DONE",
-   "since": "2026-12-26T10:52:40+07:00",
+   "since": "2026-12-26T10:53:20+07:00",
    "model": "opus",
    "brief": "beam-14",
    "engine": "claude"
@@ -205,13 +205,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T03:10:28+07:00",
-   "kind": "progress",
-   "from": "12-beam",
-   "to": "10-monday",
-   "brief": "beam-14"
-  },
   {
    "ts": "2026-12-26T03:10:32+07:00",
    "kind": "done",
@@ -1709,6 +1702,27 @@
    "from": "124-halo-omx",
    "to": "12-beam",
    "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T10:52:45+07:00",
+   "kind": "progress",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T10:52:49+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "123-pulse",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T10:52:54+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": ""
   }
  ],
  "projects": [
@@ -1889,9 +1903,9 @@
     "121-glow"
    ],
    "qa": "123-pulse",
-   "status": "open",
+   "status": "progress",
    "since": "2026-12-26T02:38:45+07:00",
-   "updatedAt": "2026-12-26T10:34:07+07:00"
+   "updatedAt": "2026-12-26T10:52:45+07:00"
   },
   {
    "id": "horizon-23",
