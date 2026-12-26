@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-27T01:43:17+07:00",
+ "updatedAt": "2026-12-27T01:44:00+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -171,9 +171,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "idle",
+   "status": "working",
    "task": "beam-17 · ส่ง PROGRESS",
-   "since": "2026-12-27T01:40:49+07:00",
+   "since": "2026-12-27T01:44:00+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -1687,6 +1687,20 @@
    "from": "12-beam",
    "to": "121-glow",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-27T01:43:49+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "124-halo-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-27T01:43:53+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": ""
   }
  ],
  "projects": [
@@ -1865,9 +1879,9 @@
    "lead": "12-beam",
    "assignees": [],
    "qa": "123-pulse",
-   "status": "progress",
+   "status": "open",
    "since": "2026-12-27T00:17:04+07:00",
-   "updatedAt": "2026-12-27T01:42:52+07:00"
+   "updatedAt": "2026-12-27T01:43:53+07:00"
   },
   {
    "id": "horizon-35",
@@ -2153,6 +2167,17 @@
    "updatedAt": "2026-12-25T01:58:38+07:00"
   },
   {
+   "id": "tide-79",
+   "title": "tide-79",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-25T01:52:55+07:00",
+   "updatedAt": "2026-12-25T01:52:55+07:00"
+  },
+  {
    "id": "tide-80",
    "title": "tide-80",
    "project": null,
@@ -2162,17 +2187,6 @@
    "status": "done",
    "since": "2026-12-25T01:47:11+07:00",
    "updatedAt": "2026-12-25T01:47:16+07:00"
-  },
-  {
-   "id": "tide-79",
-   "title": "tide-79",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-25T01:43:21+07:00",
-   "updatedAt": "2026-12-25T01:43:21+07:00"
   }
  ],
  "warnings": [
