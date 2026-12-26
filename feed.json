@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T10:33:24+07:00",
+ "updatedAt": "2026-12-26T10:34:38+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-26T08:25:29+07:00",
+   "since": "2026-12-26T10:34:04+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -1578,13 +1578,6 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T10:04:38+07:00",
-   "kind": "hey",
-   "from": "121-glow",
-   "to": "12-beam",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T10:04:50+07:00",
    "kind": "hey",
    "from": "12-beam",
@@ -1688,6 +1681,13 @@
    "from": "12-beam",
    "to": "10-monday",
    "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T10:34:07+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": ""
   }
  ],
  "projects": [
@@ -1868,9 +1868,9 @@
     "121-glow"
    ],
    "qa": "123-pulse",
-   "status": "progress",
+   "status": "open",
    "since": "2026-12-26T02:38:45+07:00",
-   "updatedAt": "2026-12-26T10:32:58+07:00"
+   "updatedAt": "2026-12-26T10:34:07+07:00"
   },
   {
    "id": "horizon-23",
