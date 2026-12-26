@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T10:22:17+07:00",
+ "updatedAt": "2026-12-26T10:23:33+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -49,9 +49,9 @@
   },
   {
    "id": "12-beam",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · ส่งงาน DONE",
-   "since": "2026-12-26T10:18:10+07:00",
+   "since": "2026-12-26T10:23:33+07:00",
    "model": "fable",
    "brief": "beam-14",
    "engine": "claude"
@@ -1673,6 +1673,13 @@
    "kind": "hey",
    "from": "12-beam",
    "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T10:23:28+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "12-beam",
    "brief": ""
   }
  ],
