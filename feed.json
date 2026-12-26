@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T10:00:34+07:00",
+ "updatedAt": "2026-12-26T10:01:49+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -68,7 +68,7 @@
   {
    "id": "123-pulse",
    "status": "working",
-   "task": "beam-14 · ตรวจผ่าน",
+   "task": "beam-14 · ตรวจไม่ผ่าน",
    "since": "2026-12-26T10:00:34+07:00",
    "model": "sonnet",
    "engine": "claude"
@@ -205,13 +205,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T03:05:37+07:00",
-   "kind": "progress",
-   "from": "12-beam",
-   "to": "10-monday",
-   "brief": "beam-14"
-  },
   {
    "ts": "2026-12-26T03:07:08+07:00",
    "kind": "done",
@@ -1695,6 +1688,13 @@
    "from": "12-beam",
    "to": "121-glow",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T10:01:30+07:00",
+   "kind": "qa-fail",
+   "from": "123-pulse",
+   "to": "12-beam",
+   "brief": "beam-14"
   }
  ],
  "projects": [
