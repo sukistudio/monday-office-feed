@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T15:28:33+07:00",
+ "updatedAt": "2026-12-26T15:29:47+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -171,9 +171,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "idle",
+   "status": "working",
    "task": "beam-16 · ส่ง PROGRESS",
-   "since": "2026-12-26T15:26:44+07:00",
+   "since": "2026-12-26T15:29:47+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -204,13 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:49:11+07:00",
-   "kind": "stuck",
-   "from": "144-buoy-omx",
-   "to": "14-horizon",
-   "brief": ""
-  },
   {
    "ts": "2026-12-26T04:49:32+07:00",
    "kind": "stuck",
@@ -1708,6 +1701,20 @@
    "from": "12-beam",
    "to": "124-halo-omx",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T15:29:10+07:00",
+   "kind": "hey",
+   "from": "121-glow",
+   "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T15:29:27+07:00",
+   "kind": "ack",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": "beam-16"
   }
  ],
  "projects": [
@@ -1880,6 +1887,17 @@
  ],
  "briefs": [
   {
+   "id": "beam-16",
+   "title": "beam-16",
+   "project": null,
+   "lead": "12-beam",
+   "assignees": [],
+   "qa": "123-pulse",
+   "status": "open",
+   "since": "2026-12-26T13:02:23+07:00",
+   "updatedAt": "2026-12-26T15:29:27+07:00"
+  },
+  {
    "id": "horizon-22",
    "title": "horizon-22",
    "project": null,
@@ -1889,17 +1907,6 @@
    "status": "done",
    "since": "2026-12-26T01:11:40+07:00",
    "updatedAt": "2026-12-26T15:09:27+07:00"
-  },
-  {
-   "id": "beam-16",
-   "title": "beam-16",
-   "project": null,
-   "lead": "12-beam",
-   "assignees": [],
-   "qa": "123-pulse",
-   "status": "open",
-   "since": "2026-12-26T13:02:23+07:00",
-   "updatedAt": "2026-12-26T15:09:22+07:00"
   },
   {
    "id": "horizon-33",
