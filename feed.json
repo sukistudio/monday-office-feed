@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T12:36:41+07:00",
+ "updatedAt": "2026-12-26T12:37:55+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T12:36:41+07:00",
+   "since": "2026-12-26T12:37:55+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -50,17 +50,17 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "beam-15 · ส่งงาน DONE",
+   "task": "beam-15 · รับงาน",
    "since": "2026-12-26T12:06:31+07:00",
    "model": "fable",
-   "brief": "beam-13",
+   "brief": "beam-15",
    "engine": "claude"
   },
   {
    "id": "121-glow",
-   "status": "idle",
+   "status": "working",
    "task": "beam-15 · ส่งงาน DONE",
-   "since": "2026-12-26T12:26:49+07:00",
+   "since": "2026-12-26T12:37:55+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -204,13 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:11:30+07:00",
-   "kind": "progress",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": ""
-  },
   {
    "ts": "2026-12-26T04:11:31+07:00",
    "kind": "progress",
@@ -1535,13 +1528,6 @@
    "brief": "beam-13"
   },
   {
-   "ts": "2026-12-26T12:06:44+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T12:08:59+07:00",
    "kind": "brief",
    "from": "12-beam",
@@ -1743,6 +1729,20 @@
    "from": "12-beam",
    "to": "123-pulse",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T12:37:44+07:00",
+   "kind": "ack",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-15"
+  },
+  {
+   "ts": "2026-12-26T12:37:49+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": ""
   }
  ],
  "projects": [
@@ -1921,9 +1921,9 @@
    "lead": "12-beam",
    "assignees": [],
    "qa": "123-pulse",
-   "status": "done",
+   "status": "open",
    "since": "2026-12-26T12:06:44+07:00",
-   "updatedAt": "2026-12-26T12:36:17+07:00"
+   "updatedAt": "2026-12-26T12:37:44+07:00"
   },
   {
    "id": "beam-13",
