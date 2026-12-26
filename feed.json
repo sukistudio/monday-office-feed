@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T07:44:35+07:00",
+ "updatedAt": "2026-12-26T07:45:15+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -178,9 +178,9 @@
   },
   {
    "id": "144-buoy-omx",
-   "status": "stuck",
-   "task": "ติด รอช่วย",
-   "since": "2026-12-26T06:50:29+07:00",
+   "status": "working",
+   "task": "ส่ง PROGRESS",
+   "since": "2026-12-26T07:45:15+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -203,13 +203,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T02:19:52+07:00",
-   "kind": "done",
-   "from": "141-scout",
-   "to": "14-horizon",
-   "brief": ""
-  },
   {
    "ts": "2026-12-26T02:19:52+07:00",
    "kind": "stuck",
@@ -1854,6 +1847,13 @@
    "from": "12-beam",
    "to": "10-monday",
    "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T07:44:39+07:00",
+   "kind": "progress",
+   "from": "144-buoy-omx",
+   "to": "14-horizon",
+   "brief": ""
   }
  ],
  "projects": [
