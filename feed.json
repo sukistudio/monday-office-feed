@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-27T03:23:47+07:00",
+ "updatedAt": "2026-12-27T03:28:02+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -2038,17 +2038,6 @@
    "status": "open",
    "since": "2026-12-25T09:00:19+07:00",
    "updatedAt": "2026-12-25T09:00:19+07:00"
-  },
-  {
-   "id": "tide-83",
-   "title": "tide-83",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [],
-   "qa": "113-shore",
-   "status": "open",
-   "since": "2026-12-25T03:23:51+07:00",
-   "updatedAt": "2026-12-25T03:23:51+07:00"
   }
  ],
  "warnings": [
