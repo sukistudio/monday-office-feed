@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T10:14:31+07:00",
+ "updatedAt": "2026-12-26T10:17:30+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -1578,25 +1578,11 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T09:45:06+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "12-beam",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T09:46:39+07:00",
    "kind": "done",
    "from": "12-beam",
    "to": "123-pulse",
    "brief": "beam-14"
-  },
-  {
-   "ts": "2026-12-26T09:46:43+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": ""
   },
   {
    "ts": "2026-12-26T09:48:00+07:00",
@@ -1701,6 +1687,13 @@
    "kind": "hey",
    "from": "124-halo-omx",
    "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T10:17:08+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "10-monday",
    "brief": ""
   }
  ],
@@ -1884,7 +1877,7 @@
    "qa": "123-pulse",
    "status": "open",
    "since": "2026-12-26T02:38:45+07:00",
-   "updatedAt": "2026-12-26T09:59:47+07:00"
+   "updatedAt": "2026-12-26T10:17:08+07:00"
   },
   {
    "id": "horizon-23",
