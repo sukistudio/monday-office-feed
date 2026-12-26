@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T11:47:28+07:00",
+ "updatedAt": "2026-12-26T11:48:08+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-26T11:08:11+07:00",
+   "since": "2026-12-26T11:48:08+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -50,10 +50,10 @@
   {
    "id": "12-beam",
    "status": "working",
-   "task": "beam-13 · แจกงาน",
+   "task": "beam-14 · ส่งงาน DONE",
    "since": "2026-12-26T11:43:09+07:00",
    "model": "fable",
-   "brief": "beam-14",
+   "brief": "beam-13",
    "engine": "claude"
   },
   {
@@ -62,7 +62,6 @@
    "task": "beam-14 · ส่งงาน DONE",
    "since": "2026-12-26T11:46:47+07:00",
    "model": "opus",
-   "brief": "beam-14",
    "engine": "claude"
   },
   {
@@ -205,13 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T03:51:21+07:00",
-   "kind": "done",
-   "from": "121-glow",
-   "to": "12-beam",
-   "brief": "beam-14"
-  },
   {
    "ts": "2026-12-26T03:53:53+07:00",
    "kind": "progress",
@@ -1543,13 +1535,6 @@
    "brief": "beam-14"
   },
   {
-   "ts": "2026-12-26T11:17:29+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T11:21:16+07:00",
    "kind": "hey",
    "from": "121-glow",
@@ -1722,6 +1707,27 @@
    "kind": "hey",
    "from": "121-glow",
    "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T11:47:51+07:00",
+   "kind": "done",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T11:47:55+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "124-halo-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T11:47:59+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "123-pulse",
    "brief": ""
   }
  ],
@@ -1903,9 +1909,9 @@
     "121-glow"
    ],
    "qa": "123-pulse",
-   "status": "open",
+   "status": "done",
    "since": "2026-12-26T02:38:45+07:00",
-   "updatedAt": "2026-12-26T11:34:47+07:00"
+   "updatedAt": "2026-12-26T11:47:51+07:00"
   },
   {
    "id": "horizon-32",
