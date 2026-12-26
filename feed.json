@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T13:30:45+07:00",
+ "updatedAt": "2026-12-26T13:31:25+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T13:30:04+07:00",
+   "since": "2026-12-26T13:31:25+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -204,13 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:24:57+07:00",
-   "kind": "progress",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": ""
-  },
   {
    "ts": "2026-12-26T04:27:45+07:00",
    "kind": "stuck",
@@ -1563,18 +1556,18 @@
    "brief": "beam-15"
   },
   {
-   "ts": "2026-12-26T13:00:45+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "10-monday",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T13:00:50+07:00",
    "kind": "ack",
    "from": "12-beam",
    "to": "123-pulse",
    "brief": "beam-15"
+  },
+  {
+   "ts": "2026-12-26T13:02:23+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": ""
   },
   {
    "ts": "2026-12-26T13:02:28+07:00",
@@ -1708,6 +1701,20 @@
    "from": "12-beam",
    "to": "121-glow",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-26T13:30:56+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T13:31:07+07:00",
+   "kind": "progress",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": "beam-16"
   }
  ],
  "projects": [
@@ -1888,7 +1895,7 @@
    "qa": "123-pulse",
    "status": "progress",
    "since": "2026-12-26T13:02:23+07:00",
-   "updatedAt": "2026-12-26T13:04:31+07:00"
+   "updatedAt": "2026-12-26T13:31:07+07:00"
   },
   {
    "id": "beam-15",
