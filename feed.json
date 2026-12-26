@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-27T02:41:29+07:00",
+ "updatedAt": "2026-12-27T02:45:39+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -1542,20 +1542,6 @@
    "brief": "beam-18"
   },
   {
-   "ts": "2026-12-27T02:13:58+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "12-beam",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-27T02:14:23+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "124-halo-omx",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-27T02:21:35+07:00",
    "kind": "hey",
    "from": "124-halo-omx",
@@ -2127,7 +2113,7 @@
    ],
    "qa": "113-shore",
    "status": "open",
-   "since": "2026-12-25T02:41:49+07:00",
+   "since": "2026-12-25T02:48:50+07:00",
    "updatedAt": "2026-12-25T03:23:26+07:00"
   }
  ],
