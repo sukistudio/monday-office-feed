@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T07:36:00+07:00",
+ "updatedAt": "2026-12-26T07:36:41+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -1534,32 +1534,11 @@
    "brief": ""
   },
   {
-   "ts": "2026-12-26T07:08:47+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "144-buoy-omx",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T07:08:51+07:00",
    "kind": "ack",
    "from": "14-horizon",
    "to": "143-sextant",
    "brief": "horizon-23"
-  },
-  {
-   "ts": "2026-12-26T07:09:38+07:00",
-   "kind": "hey",
-   "from": "144-buoy-omx",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T07:10:25+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
   },
   {
    "ts": "2026-12-26T07:10:51+07:00",
@@ -1882,6 +1861,27 @@
    "from": "12-beam",
    "to": "10-monday",
    "brief": "beam-14"
+  },
+  {
+   "ts": "2026-12-26T07:36:01+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "124-halo-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T07:36:15+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "144-buoy-omx",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T07:36:26+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "12-beam",
+   "brief": ""
   }
  ],
  "projects": [
