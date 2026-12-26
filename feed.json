@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T09:58:05+07:00",
+ "updatedAt": "2026-12-26T09:58:45+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -1680,6 +1680,13 @@
    "kind": "hey",
    "from": "12-beam",
    "to": "121-glow",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T09:58:10+07:00",
+   "kind": "hey",
+   "from": "124-halo-omx",
+   "to": "12-beam",
    "brief": ""
   }
  ],
