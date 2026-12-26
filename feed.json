@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T12:39:15+07:00",
+ "updatedAt": "2026-12-26T12:40:30+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -66,9 +66,9 @@
   },
   {
    "id": "123-pulse",
-   "status": "working",
+   "status": "idle",
    "task": "beam-14 · ตรวจไม่ผ่าน",
-   "since": "2026-12-26T12:36:41+07:00",
+   "since": "2026-12-26T12:39:56+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -204,13 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:13:21+07:00",
-   "kind": "brief",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": "beam-14"
-  },
   {
    "ts": "2026-12-26T04:14:04+07:00",
    "kind": "done",
@@ -1735,6 +1728,13 @@
    "kind": "ack",
    "from": "12-beam",
    "to": "123-pulse",
+   "brief": "beam-15"
+  },
+  {
+   "ts": "2026-12-26T12:40:27+07:00",
+   "kind": "done",
+   "from": "121-glow",
+   "to": "12-beam",
    "brief": "beam-15"
   }
  ],
