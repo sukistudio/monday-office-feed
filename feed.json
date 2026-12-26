@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T13:04:48+07:00",
+ "updatedAt": "2026-12-26T13:05:29+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -1521,20 +1521,6 @@
    "brief": "beam-15"
   },
   {
-   "ts": "2026-12-26T12:35:12+07:00",
-   "kind": "hey",
-   "from": "12-beam",
-   "to": "124-halo-omx",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T12:35:26+07:00",
-   "kind": "hey",
-   "from": "124-halo-omx",
-   "to": "12-beam",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-26T12:36:17+07:00",
    "kind": "done",
    "from": "12-beam",
@@ -1757,6 +1743,13 @@
    "from": "12-beam",
    "to": "10-monday",
    "brief": "beam-16"
+  },
+  {
+   "ts": "2026-12-26T13:05:07+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": ""
   }
  ],
  "projects": [
