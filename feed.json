@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T14:34:43+07:00",
+ "updatedAt": "2026-12-26T14:36:34+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-26T13:51:40+07:00",
+   "since": "2026-12-26T14:36:34+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -58,17 +58,17 @@
   },
   {
    "id": "121-glow",
-   "status": "idle",
+   "status": "working",
    "task": "beam-16 · ส่ง PROGRESS",
-   "since": "2026-12-26T13:52:22+07:00",
+   "since": "2026-12-26T14:36:34+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "123-pulse",
-   "status": "idle",
+   "status": "working",
    "task": "beam-14 · ตรวจไม่ผ่าน",
-   "since": "2026-12-26T13:58:58+07:00",
+   "since": "2026-12-26T14:36:34+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -171,9 +171,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "idle",
+   "status": "working",
    "task": "beam-16 · ส่ง PROGRESS",
-   "since": "2026-12-26T14:33:33+07:00",
+   "since": "2026-12-26T14:36:34+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -1630,6 +1630,34 @@
    "kind": "hey",
    "from": "124-halo-omx",
    "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T14:36:19+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T14:36:23+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "123-pulse",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T14:36:27+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T14:36:31+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "124-halo-omx",
    "brief": ""
   }
  ],
