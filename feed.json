@@ -1,24 +1,24 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-26T07:25:22+07:00",
+ "updatedAt": "2026-12-26T07:27:11+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T07:24:41+07:00",
+   "since": "2026-12-26T07:27:11+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2026-12-26T02:24:14+07:00",
+   "since": "2026-12-26T07:26:36+07:00",
    "model": "fable",
    "brief": "tide-71",
    "engine": "claude"
@@ -67,9 +67,9 @@
   },
   {
    "id": "123-pulse",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-26T07:24:41+07:00",
+   "since": "2026-12-26T07:27:11+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -1756,6 +1756,20 @@
    "ts": "2026-12-26T07:25:18+07:00",
    "kind": "hey",
    "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T07:25:56+07:00",
+   "kind": "hey",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-26T07:26:16+07:00",
+   "kind": "hey",
+   "from": "11-tide",
    "to": "10-monday",
    "brief": ""
   }
