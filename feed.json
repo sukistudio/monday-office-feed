@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-27T00:21:36+07:00",
+ "updatedAt": "2026-12-27T00:24:03+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -49,9 +49,9 @@
   },
   {
    "id": "12-beam",
-   "status": "idle",
+   "status": "working",
    "task": "beam-17 · แจกงาน",
-   "since": "2026-12-27T00:21:36+07:00",
+   "since": "2026-12-27T00:24:03+07:00",
    "model": "fable",
    "brief": "beam-17",
    "engine": "claude"
@@ -59,7 +59,7 @@
   {
    "id": "121-glow",
    "status": "working",
-   "task": "beam-16 · ส่ง PROGRESS",
+   "task": "beam-17 · ส่งงาน DONE",
    "since": "2026-12-27T00:17:12+07:00",
    "model": "opus",
    "engine": "claude"
@@ -204,13 +204,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T04:52:59+07:00",
-   "kind": "brief",
-   "from": "12-beam",
-   "to": "124-halo-omx",
-   "brief": "beam-14"
-  },
   {
    "ts": "2026-12-26T04:53:03+07:00",
    "kind": "brief",
@@ -1624,6 +1617,13 @@
    "from": "124-halo-omx",
    "to": "12-beam",
    "brief": ""
+  },
+  {
+   "ts": "2026-12-27T00:23:50+07:00",
+   "kind": "done",
+   "from": "121-glow",
+   "to": "12-beam",
+   "brief": "beam-17"
   }
  ],
  "projects": [
