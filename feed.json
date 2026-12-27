@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-27T07:25:15+07:00",
+ "updatedAt": "2026-12-27T07:26:30+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-27T07:25:15+07:00",
+   "since": "2026-12-27T07:26:30+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -1616,6 +1616,13 @@
    "from": "14-horizon",
    "to": "10-monday",
    "brief": "horizon-23"
+  },
+  {
+   "ts": "2026-12-27T07:26:29+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "144-buoy-omx",
+   "brief": ""
   }
  ],
  "projects": [
