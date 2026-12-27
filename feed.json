@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-27T09:42:51+07:00",
+ "updatedAt": "2026-12-27T09:46:59+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -1558,13 +1558,6 @@
    "kind": "progress",
    "from": "144-buoy-omx",
    "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-27T09:13:53+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "144-buoy-omx",
    "brief": ""
   },
   {
