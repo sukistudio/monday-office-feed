@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-27T10:04:09+07:00",
+ "updatedAt": "2026-12-27T10:05:58+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -57,9 +57,9 @@
   },
   {
    "id": "121-glow",
-   "status": "working",
+   "status": "idle",
    "task": "beam-18b · ส่งงาน DONE",
-   "since": "2026-12-27T10:04:09+07:00",
+   "since": "2026-12-27T10:05:23+07:00",
    "model": "opus",
    "engine": "claude"
   },
