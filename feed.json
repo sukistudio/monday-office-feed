@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-28T06:02:13+07:00",
+ "updatedAt": "2026-12-28T06:04:39+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2026-12-28T06:02:13+07:00",
+   "since": "2026-12-28T06:03:27+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -2011,7 +2011,7 @@
    "assignees": [],
    "qa": "123-pulse",
    "status": "done",
-   "since": "2026-12-26T06:03:39+07:00",
+   "since": "2026-12-26T06:06:06+07:00",
    "updatedAt": "2026-12-26T11:47:51+07:00"
   },
   {
@@ -2079,17 +2079,6 @@
    "status": "done",
    "since": "2026-12-26T06:14:09+07:00",
    "updatedAt": "2026-12-26T06:34:46+07:00"
-  },
-  {
-   "id": "horizon-26",
-   "title": "horizon-26",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-26T06:03:13+07:00",
-   "updatedAt": "2026-12-26T06:03:13+07:00"
   }
  ],
  "warnings": [
