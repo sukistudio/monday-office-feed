@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-27T09:49:29+07:00",
+ "updatedAt": "2026-12-27T09:51:18+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -170,9 +170,9 @@
   },
   {
    "id": "124-halo-omx",
-   "status": "working",
+   "status": "idle",
    "task": "beam-19 · ส่ง PROGRESS",
-   "since": "2026-12-27T09:27:06+07:00",
+   "since": "2026-12-27T09:50:09+07:00",
    "model": "codex",
    "engine": "codex"
   },
@@ -1557,27 +1557,6 @@
    "ts": "2026-12-27T09:06:10+07:00",
    "kind": "progress",
    "from": "144-buoy-omx",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-27T09:19:31+07:00",
-   "kind": "hey",
-   "from": "144-buoy-omx",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-27T09:20:24+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-27T09:20:55+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
    "to": "14-horizon",
    "brief": ""
   },
