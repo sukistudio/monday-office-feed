@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-27T10:12:12+07:00",
+ "updatedAt": "2026-12-27T10:12:51+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -202,13 +202,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T07:29:15+07:00",
-   "kind": "ack",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": "beam-14"
-  },
   {
    "ts": "2026-12-26T07:35:57+07:00",
    "kind": "done",
@@ -1692,6 +1685,13 @@
    "from": "12-beam",
    "to": "123-pulse",
    "brief": "beam-19"
+  },
+  {
+   "ts": "2026-12-27T10:12:16+07:00",
+   "kind": "done",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": "beam-19"
   }
  ],
  "projects": [
@@ -1872,7 +1872,7 @@
    "qa": "123-pulse",
    "status": "done",
    "since": "2026-12-27T09:24:06+07:00",
-   "updatedAt": "2026-12-27T10:12:12+07:00"
+   "updatedAt": "2026-12-27T10:12:16+07:00"
   },
   {
    "id": "horizon-23",
