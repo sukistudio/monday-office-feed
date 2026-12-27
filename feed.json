@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-27T08:24:51+07:00",
+ "updatedAt": "2026-12-27T08:27:15+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -98,9 +98,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "working",
+   "status": "idle",
    "task": "รับงาน",
-   "since": "2026-12-27T08:24:17+07:00",
+   "since": "2026-12-27T08:25:32+07:00",
    "model": "fable",
    "brief": "horizon-40",
    "engine": "claude"
@@ -1559,13 +1559,6 @@
    "kind": "progress",
    "from": "144-buoy-omx",
    "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-27T07:56:18+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "144-buoy-omx",
    "brief": ""
   },
   {
