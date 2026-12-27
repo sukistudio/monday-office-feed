@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-28T05:21:23+07:00",
+ "updatedAt": "2026-12-28T05:25:30+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -2013,7 +2013,7 @@
    ],
    "qa": "123-pulse",
    "status": "done",
-   "since": "2026-12-26T05:21:35+07:00",
+   "since": "2026-12-26T05:25:35+07:00",
    "updatedAt": "2026-12-26T11:47:51+07:00"
   },
   {
@@ -2103,17 +2103,6 @@
    "status": "open",
    "since": "2026-12-26T05:28:36+07:00",
    "updatedAt": "2026-12-26T05:28:36+07:00"
-  },
-  {
-   "id": "horizon-24",
-   "title": "horizon-24",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-26T05:24:12+07:00",
-   "updatedAt": "2026-12-26T05:24:12+07:00"
   }
  ],
  "warnings": [
