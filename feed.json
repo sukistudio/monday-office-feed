@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-28T13:12:48+07:00",
+ "updatedAt": "2026-12-28T13:16:20+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -202,13 +202,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T13:16:01+07:00",
-   "kind": "progress",
-   "from": "124-halo-omx",
-   "to": "12-beam",
-   "brief": "beam-16"
-  },
   {
    "ts": "2026-12-26T13:31:07+07:00",
    "kind": "progress",
@@ -1320,7 +1313,7 @@
    "assignees": [],
    "qa": "123-pulse",
    "status": "open",
-   "since": "2026-12-26T13:16:01+07:00",
+   "since": "2026-12-26T13:25:17+07:00",
    "updatedAt": "2026-12-26T15:30:48+07:00"
   },
   {
