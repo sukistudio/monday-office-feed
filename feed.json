@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-28T07:09:00+07:00",
+ "updatedAt": "2026-12-28T07:13:08+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -1802,7 +1802,7 @@
    "assignees": [],
    "qa": null,
    "status": "done",
-   "since": "2026-12-26T07:10:25+07:00",
+   "since": "2026-12-26T07:49:36+07:00",
    "updatedAt": "2026-12-27T09:21:55+07:00"
   },
   {
@@ -2022,7 +2022,7 @@
    "assignees": [],
    "qa": "123-pulse",
    "status": "done",
-   "since": "2026-12-26T07:12:54+07:00",
+   "since": "2026-12-26T07:13:28+07:00",
    "updatedAt": "2026-12-26T11:47:51+07:00"
   },
   {
