@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-28T14:19:06+07:00",
+ "updatedAt": "2026-12-28T14:23:18+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -1271,7 +1271,7 @@
    "assignees": [],
    "qa": "123-pulse",
    "status": "open",
-   "since": "2026-12-26T14:20:15+07:00",
+   "since": "2026-12-26T14:32:16+07:00",
    "updatedAt": "2026-12-26T15:30:48+07:00"
   },
   {
