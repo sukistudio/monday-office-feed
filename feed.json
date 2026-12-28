@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-28T08:09:40+07:00",
+ "updatedAt": "2026-12-28T08:12:39+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -202,20 +202,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T08:12:33+07:00",
-   "kind": "done",
-   "from": "14-horizon",
-   "to": "144-buoy-omx",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-26T08:12:37+07:00",
-   "kind": "done",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": "horizon-23"
-  },
   {
    "ts": "2026-12-26T08:19:24+07:00",
    "kind": "done",
@@ -1697,7 +1683,7 @@
    "assignees": [],
    "qa": null,
    "status": "done",
-   "since": "2026-12-26T08:11:54+07:00",
+   "since": "2026-12-26T08:23:15+07:00",
    "updatedAt": "2026-12-27T09:21:55+07:00"
   },
   {
@@ -1917,7 +1903,7 @@
    "assignees": [],
    "qa": "123-pulse",
    "status": "done",
-   "since": "2026-12-26T08:10:01+07:00",
+   "since": "2026-12-26T08:12:46+07:00",
    "updatedAt": "2026-12-26T11:47:51+07:00"
   },
   {
