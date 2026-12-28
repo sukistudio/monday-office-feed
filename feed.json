@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-28T08:27:12+07:00",
+ "updatedAt": "2026-12-28T08:31:27+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -1861,7 +1861,7 @@
    "assignees": [],
    "qa": "123-pulse",
    "status": "done",
-   "since": "2026-12-26T08:27:52+07:00",
+   "since": "2026-12-26T08:32:56+07:00",
    "updatedAt": "2026-12-26T11:47:51+07:00"
   },
   {
@@ -1885,28 +1885,6 @@
    "status": "open",
    "since": "2026-12-26T08:39:18+07:00",
    "updatedAt": "2026-12-26T08:39:18+07:00"
-  },
-  {
-   "id": "horizon-30",
-   "title": "horizon-30",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-26T08:30:37+07:00",
-   "updatedAt": "2026-12-26T08:30:37+07:00"
-  },
-  {
-   "id": "horizon-29",
-   "title": "horizon-29",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-26T08:28:04+07:00",
-   "updatedAt": "2026-12-26T08:28:04+07:00"
   }
  ],
  "warnings": [
