@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-28T14:35:38+07:00",
+ "updatedAt": "2026-12-28T14:38:02+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -202,13 +202,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-26T14:37:28+07:00",
-   "kind": "ack",
-   "from": "12-beam",
-   "to": "121-glow",
-   "brief": "beam-16"
-  },
   {
    "ts": "2026-12-26T14:39:09+07:00",
    "kind": "ack",
@@ -1271,7 +1264,7 @@
    "assignees": [],
    "qa": "123-pulse",
    "status": "open",
-   "since": "2026-12-26T14:36:19+07:00",
+   "since": "2026-12-26T14:39:01+07:00",
    "updatedAt": "2026-12-26T15:30:48+07:00"
   },
   {
