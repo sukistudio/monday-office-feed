@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-29T09:05:53+07:00",
+ "updatedAt": "2026-12-29T09:06:33+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -178,7 +178,7 @@
   {
    "id": "144-buoy-omx",
    "status": "idle",
-   "task": "ส่ง PROGRESS",
+   "task": "",
    "since": "2026-12-27T09:20:24+07:00",
    "model": "codex",
    "engine": "codex"
@@ -201,13 +201,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T09:06:10+07:00",
-   "kind": "progress",
-   "from": "144-buoy-omx",
-   "to": "14-horizon",
-   "brief": ""
-  },
   {
    "ts": "2026-12-27T09:21:55+07:00",
    "kind": "done",
