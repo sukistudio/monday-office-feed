@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-29T09:37:36+07:00",
+ "updatedAt": "2026-12-29T09:39:59+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -170,7 +170,7 @@
   {
    "id": "124-halo-omx",
    "status": "idle",
-   "task": "beam-19 · ส่ง PROGRESS",
+   "task": "",
    "since": "2026-12-27T10:09:08+07:00",
    "model": "codex",
    "engine": "codex"
@@ -201,13 +201,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T09:39:49+07:00",
-   "kind": "progress",
-   "from": "124-halo-omx",
-   "to": "12-beam",
-   "brief": "beam-19"
-  },
   {
    "ts": "2026-12-27T09:53:00+07:00",
    "kind": "ack",
@@ -635,7 +628,7 @@
    "assignees": [],
    "qa": "123-pulse",
    "status": "done",
-   "since": "2026-12-27T09:39:49+07:00",
+   "since": "2026-12-27T09:48:54+07:00",
    "updatedAt": "2026-12-27T10:12:16+07:00"
   }
  ],
