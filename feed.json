@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-29T09:19:03+07:00",
+ "updatedAt": "2026-12-29T09:22:04+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -201,20 +201,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T09:21:55+07:00",
-   "kind": "done",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": "horizon-23"
-  },
-  {
-   "ts": "2026-12-27T09:21:59+07:00",
-   "kind": "done",
-   "from": "14-horizon",
-   "to": "144-buoy-omx",
-   "brief": ""
-  },
   {
    "ts": "2026-12-27T09:24:06+07:00",
    "kind": "ack",
@@ -672,28 +658,6 @@
    "status": "done",
    "since": "2026-12-27T09:24:06+07:00",
    "updatedAt": "2026-12-27T10:12:16+07:00"
-  },
-  {
-   "id": "horizon-23",
-   "title": "horizon-23",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "done",
-   "since": "2026-12-27T09:21:55+07:00",
-   "updatedAt": "2026-12-27T09:21:55+07:00"
-  },
-  {
-   "id": "horizon-44",
-   "title": "horizon-44",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-27T09:20:24+07:00",
-   "updatedAt": "2026-12-27T09:20:24+07:00"
   }
  ],
  "warnings": [
