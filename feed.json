@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-29T07:24:42+07:00",
+ "updatedAt": "2026-12-29T07:25:23+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -201,20 +201,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T07:25:08+07:00",
-   "kind": "ack",
-   "from": "14-horizon",
-   "to": "144-buoy-omx",
-   "brief": ""
-  },
-  {
-   "ts": "2026-12-27T07:25:12+07:00",
-   "kind": "stuck",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": "horizon-23"
-  },
   {
    "ts": "2026-12-27T07:54:23+07:00",
    "kind": "progress",
@@ -800,7 +786,7 @@
    "assignees": [],
    "qa": null,
    "status": "done",
-   "since": "2026-12-27T07:25:12+07:00",
+   "since": "2026-12-27T08:14:08+07:00",
    "updatedAt": "2026-12-27T09:21:55+07:00"
   },
   {
