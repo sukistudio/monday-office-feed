@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-29T08:51:27+07:00",
+ "updatedAt": "2026-12-29T08:55:37+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -744,17 +744,6 @@
    "status": "open",
    "since": "2026-12-27T09:09:42+07:00",
    "updatedAt": "2026-12-27T09:09:42+07:00"
-  },
-  {
-   "id": "horizon-41",
-   "title": "horizon-41",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-27T08:52:17+07:00",
-   "updatedAt": "2026-12-27T08:52:17+07:00"
   }
  ],
  "warnings": [
