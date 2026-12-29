@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-29T08:24:29+07:00",
+ "updatedAt": "2026-12-29T08:25:09+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -201,13 +201,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-27T08:24:40+07:00",
-   "kind": "ack",
-   "from": "14-horizon",
-   "to": "144-buoy-omx",
-   "brief": ""
-  },
   {
    "ts": "2026-12-27T08:36:05+07:00",
    "kind": "progress",
