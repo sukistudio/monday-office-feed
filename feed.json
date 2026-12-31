@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-01T06:38:22+07:00",
+ "updatedAt": "2027-01-01T06:39:36+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -98,7 +98,7 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "แจกงาน",
+   "task": "ส่ง PROGRESS",
    "since": "2027-01-01T06:06:29+07:00",
    "model": "fable",
    "brief": "horizon-62",
@@ -252,41 +252,6 @@
    "brief": ""
   },
   {
-   "ts": "2027-01-01T06:08:28+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-01T06:08:32+07:00",
-   "kind": "hey",
-   "from": "143-sextant",
-   "to": "141-scout",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-01T06:09:09+07:00",
-   "kind": "hey",
-   "from": "141-scout",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-01T06:09:13+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "141-scout",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-01T06:09:14+07:00",
-   "kind": "hey",
-   "from": "141-scout",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
    "ts": "2027-01-01T06:09:29+07:00",
    "kind": "ack",
    "from": "141-scout",
@@ -417,6 +382,13 @@
    "kind": "brief",
    "from": "14-horizon",
    "to": "145-beacon-gemini",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-01T06:39:19+07:00",
+   "kind": "progress",
+   "from": "14-horizon",
+   "to": "10-monday",
    "brief": ""
   }
  ],
