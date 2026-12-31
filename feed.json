@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2026-12-31T15:03:42+07:00",
+ "updatedAt": "2026-12-31T15:06:05+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -101,14 +101,14 @@
    "task": "รับงาน",
    "since": "2026-12-31T15:03:42+07:00",
    "model": "fable",
-   "brief": "horizon-57",
+   "brief": "horizon-58",
    "engine": "claude"
   },
   {
    "id": "141-scout",
    "status": "working",
    "task": "",
-   "since": "2026-12-31T15:03:02+07:00",
+   "since": "2026-12-31T15:05:30+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -256,6 +256,13 @@
    "kind": "hey",
    "from": "141-scout",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2026-12-31T15:05:36+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "141-scout",
    "brief": ""
   }
  ],
@@ -428,6 +435,17 @@
   }
  ],
  "briefs": [
+  {
+   "id": "horizon-58",
+   "title": "horizon-58",
+   "project": null,
+   "lead": "14-horizon",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2026-12-31T15:05:36+07:00",
+   "updatedAt": "2026-12-31T15:05:36+07:00"
+  },
   {
    "id": "horizon-57",
    "title": "horizon-57",
