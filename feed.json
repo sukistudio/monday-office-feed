@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-01T06:03:26+07:00",
+ "updatedAt": "2027-01-01T06:05:49+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -202,13 +202,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-30T06:05:37+07:00",
-   "kind": "ack",
-   "from": "14-horizon",
-   "to": "141-scout",
-   "brief": "horizon-54"
-  },
   {
    "ts": "2026-12-30T06:09:01+07:00",
    "kind": "ack",
@@ -511,17 +504,6 @@
    "status": "open",
    "since": "2026-12-30T06:07:02+07:00",
    "updatedAt": "2026-12-30T06:07:02+07:00"
-  },
-  {
-   "id": "horizon-54",
-   "title": "horizon-54",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-30T06:05:33+07:00",
-   "updatedAt": "2026-12-30T06:05:37+07:00"
   }
  ],
  "warnings": [
