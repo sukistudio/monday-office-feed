@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-01T06:09:00+07:00",
+ "updatedAt": "2027-01-01T06:09:40+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -101,7 +101,7 @@
    "task": "รับงาน",
    "since": "2027-01-01T06:06:29+07:00",
    "model": "fable",
-   "brief": "horizon-59",
+   "brief": "horizon-60",
    "engine": "claude"
   },
   {
@@ -122,9 +122,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2027-01-01T06:06:29+07:00",
+   "since": "2027-01-01T06:09:40+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -203,13 +203,6 @@
  ],
  "events": [
   {
-   "ts": "2026-12-30T06:09:01+07:00",
-   "kind": "ack",
-   "from": "14-horizon",
-   "to": "143-sextant",
-   "brief": ""
-  },
-  {
    "ts": "2026-12-30T15:04:53+07:00",
    "kind": "ack",
    "from": "14-horizon",
@@ -284,6 +277,34 @@
    "kind": "hey",
    "from": "143-sextant",
    "to": "141-scout",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-01T06:09:09+07:00",
+   "kind": "hey",
+   "from": "141-scout",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-01T06:09:13+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "141-scout",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-01T06:09:14+07:00",
+   "kind": "hey",
+   "from": "141-scout",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-01T06:09:29+07:00",
+   "kind": "ack",
+   "from": "141-scout",
+   "to": "14-horizon",
    "brief": ""
   }
  ],
@@ -457,6 +478,17 @@
  ],
  "briefs": [
   {
+   "id": "horizon-60",
+   "title": "horizon-60",
+   "project": null,
+   "lead": "14-horizon",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2027-01-01T06:09:13+07:00",
+   "updatedAt": "2027-01-01T06:09:13+07:00"
+  },
+  {
    "id": "horizon-59",
    "title": "horizon-59",
    "project": null,
@@ -519,8 +551,8 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-30T06:09:18+07:00",
-   "updatedAt": "2026-12-30T06:09:18+07:00"
+   "since": "2026-12-30T06:10:09+07:00",
+   "updatedAt": "2026-12-30T06:10:09+07:00"
   }
  ],
  "warnings": [
