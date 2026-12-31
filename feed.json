@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-01T06:45:07+07:00",
+ "updatedAt": "2027-01-01T06:46:22+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -101,7 +101,7 @@
    "task": "ส่ง PROGRESS",
    "since": "2027-01-01T06:43:18+07:00",
    "model": "fable",
-   "brief": "horizon-62",
+   "brief": "horizon-63",
    "engine": "claude"
   },
   {
@@ -122,9 +122,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2027-01-01T06:44:32+07:00",
+   "since": "2027-01-01T06:46:22+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -306,6 +306,20 @@
    "from": "143-sextant",
    "to": "14-horizon",
    "brief": ""
+  },
+  {
+   "ts": "2027-01-01T06:46:17+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "143-sextant",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-01T06:46:21+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "145-beacon-gemini",
+   "brief": ""
   }
  ],
  "projects": [
@@ -477,6 +491,17 @@
   }
  ],
  "briefs": [
+  {
+   "id": "horizon-63",
+   "title": "horizon-63",
+   "project": null,
+   "lead": "14-horizon",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2027-01-01T06:46:17+07:00",
+   "updatedAt": "2027-01-01T06:46:17+07:00"
+  },
   {
    "id": "horizon-62",
    "title": "horizon-62",
