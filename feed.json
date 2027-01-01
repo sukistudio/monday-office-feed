@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-02T06:26:46+07:00",
+ "updatedAt": "2027-01-02T06:27:26+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -82,17 +82,17 @@
   },
   {
    "id": "131-ledger",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2027-01-02T06:26:06+07:00",
+   "since": "2027-01-02T06:27:26+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
   {
    "id": "133-lantern",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2027-01-02T06:26:06+07:00",
+   "since": "2027-01-02T06:27:26+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -147,17 +147,17 @@
   },
   {
    "id": "152-hearth",
-   "status": "working",
+   "status": "idle",
    "task": "ส่งงาน DONE",
-   "since": "2027-01-02T06:26:06+07:00",
+   "since": "2027-01-02T06:27:26+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "153-plumb",
-   "status": "working",
+   "status": "idle",
    "task": "ส่งงาน DONE",
-   "since": "2027-01-02T06:24:46+07:00",
+   "since": "2027-01-02T06:27:26+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -880,6 +880,41 @@
    "kind": "hey",
    "from": "11-tide",
    "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:26:53+07:00",
+   "kind": "done",
+   "from": "151-survey",
+   "to": "15-atlas",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:27:05+07:00",
+   "kind": "done",
+   "from": "121-glow",
+   "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:27:18+07:00",
+   "kind": "done",
+   "from": "13-harbor",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:27:19+07:00",
+   "kind": "hey",
+   "from": "121-glow",
+   "to": "12-beam",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:27:22+07:00",
+   "kind": "hey",
+   "from": "13-harbor",
+   "to": "131-ledger",
    "brief": ""
   }
  ],
