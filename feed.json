@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-01T07:09:42+07:00",
+ "updatedAt": "2027-01-01T07:10:22+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -17,7 +17,7 @@
   {
    "id": "11-tide",
    "status": "working",
-   "task": "tide-86 · รับงาน",
+   "task": "tide-86 · ส่ง PROGRESS",
    "since": "2027-01-01T07:09:03+07:00",
    "model": "fable",
    "brief": "tide-86",
@@ -25,9 +25,9 @@
   },
   {
    "id": "111-ripple",
-   "status": "idle",
+   "status": "working",
    "task": "tide-86 · ส่ง PROGRESS",
-   "since": "2027-01-01T07:09:42+07:00",
+   "since": "2027-01-01T07:10:22+07:00",
    "model": "opus",
    "brief": "tide-86",
    "engine": "claude"
@@ -42,9 +42,9 @@
   },
   {
    "id": "113-shore",
-   "status": "working",
+   "status": "idle",
    "task": "tide-86 · ตรวจผ่าน",
-   "since": "2027-01-01T07:08:24+07:00",
+   "since": "2027-01-01T07:10:22+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -503,6 +503,20 @@
    "from": "113-shore",
    "to": "11-tide",
    "brief": "tide-86"
+  },
+  {
+   "ts": "2027-01-01T07:10:03+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "111-ripple",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-01T07:10:08+07:00",
+   "kind": "progress",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": "tide-86"
   }
  ],
  "projects": [
@@ -675,6 +689,19 @@
  ],
  "briefs": [
   {
+   "id": "tide-86",
+   "title": "tide-86",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [
+    "111-ripple"
+   ],
+   "qa": "113-shore",
+   "status": "progress",
+   "since": "2027-01-01T06:59:26+07:00",
+   "updatedAt": "2027-01-01T07:10:08+07:00"
+  },
+  {
    "id": "horizon-68",
    "title": "horizon-68",
    "project": null,
@@ -684,19 +711,6 @@
    "status": "open",
    "since": "2027-01-01T07:04:29+07:00",
    "updatedAt": "2027-01-01T07:04:29+07:00"
-  },
-  {
-   "id": "tide-86",
-   "title": "tide-86",
-   "project": null,
-   "lead": "11-tide",
-   "assignees": [
-    "111-ripple"
-   ],
-   "qa": "113-shore",
-   "status": "open",
-   "since": "2027-01-01T06:59:26+07:00",
-   "updatedAt": "2027-01-01T07:04:26+07:00"
   },
   {
    "id": "horizon-67",
