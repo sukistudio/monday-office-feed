@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-01T22:11:48+07:00",
+ "updatedAt": "2027-01-01T22:13:02+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -99,7 +99,7 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "รับงาน",
+   "task": "horizon-69 · รับงาน",
    "since": "2027-01-01T22:11:48+07:00",
    "model": "fable",
    "brief": "horizon-69",
@@ -447,6 +447,20 @@
    "from": "141-scout",
    "to": "14-horizon",
    "brief": ""
+  },
+  {
+   "ts": "2027-01-01T22:12:42+07:00",
+   "kind": "stuck",
+   "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-01T22:12:46+07:00",
+   "kind": "ack",
+   "from": "14-horizon",
+   "to": "141-scout",
+   "brief": "horizon-69"
   }
  ],
  "projects": [
@@ -627,7 +641,7 @@
    "qa": null,
    "status": "open",
    "since": "2027-01-01T22:09:28+07:00",
-   "updatedAt": "2027-01-01T22:09:28+07:00"
+   "updatedAt": "2027-01-01T22:12:46+07:00"
   },
   {
    "id": "tide-71",
