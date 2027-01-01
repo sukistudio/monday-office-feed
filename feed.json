@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-02T06:26:06+07:00",
+ "updatedAt": "2027-01-02T06:26:46+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2027-01-02T06:24:46+07:00",
+   "since": "2027-01-02T06:26:46+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -20,7 +20,7 @@
    "task": "ส่ง PROGRESS",
    "since": "2027-01-02T06:23:28+07:00",
    "model": "fable",
-   "brief": "tide-86",
+   "brief": "tide-88",
    "engine": "claude"
   },
   {
@@ -42,33 +42,33 @@
   },
   {
    "id": "113-shore",
-   "status": "working",
+   "status": "idle",
    "task": "tide-86 · ตรวจผ่าน",
-   "since": "2027-01-02T06:25:26+07:00",
+   "since": "2027-01-02T06:26:46+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
   {
    "id": "12-beam",
    "status": "working",
-   "task": "ส่ง PROGRESS",
+   "task": "รับงาน",
    "since": "2027-01-02T06:23:28+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "121-glow",
-   "status": "idle",
+   "status": "working",
    "task": "ส่งงาน DONE",
-   "since": "2027-01-02T06:26:06+07:00",
+   "since": "2027-01-02T06:26:46+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "123-pulse",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2027-01-02T06:26:06+07:00",
+   "since": "2027-01-02T06:26:46+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -98,9 +98,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "working",
+   "status": "idle",
    "task": "horizon-78 · รับงาน",
-   "since": "2027-01-02T06:21:29+07:00",
+   "since": "2027-01-02T06:26:46+07:00",
    "model": "fable",
    "brief": "horizon-79",
    "engine": "claude"
@@ -156,7 +156,7 @@
   {
    "id": "153-plumb",
    "status": "working",
-   "task": "",
+   "task": "ส่งงาน DONE",
    "since": "2027-01-02T06:24:46+07:00",
    "model": "sonnet",
    "engine": "claude"
@@ -832,6 +832,55 @@
    "from": "11-tide",
    "to": "111-ripple",
    "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:26:09+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "112-swell",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:26:14+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "113-shore",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:26:23+07:00",
+   "kind": "ack",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:26:25+07:00",
+   "kind": "done",
+   "from": "153-plumb",
+   "to": "15-atlas",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:26:27+07:00",
+   "kind": "ack",
+   "from": "12-beam",
+   "to": "123-pulse",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:26:32+07:00",
+   "kind": "done",
+   "from": "152-hearth",
+   "to": "15-atlas",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:26:38+07:00",
+   "kind": "hey",
+   "from": "11-tide",
+   "to": "10-monday",
+   "brief": ""
   }
  ],
  "projects": [
@@ -1003,6 +1052,17 @@
   }
  ],
  "briefs": [
+  {
+   "id": "tide-88",
+   "title": "tide-88",
+   "project": null,
+   "lead": "11-tide",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2027-01-02T06:26:38+07:00",
+   "updatedAt": "2027-01-02T06:26:38+07:00"
+  },
   {
    "id": "horizon-79",
    "title": "horizon-79",
