@@ -1,24 +1,24 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-02T06:43:41+07:00",
+ "updatedAt": "2027-01-02T06:44:21+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2027-01-02T06:42:59+07:00",
+   "since": "2027-01-02T06:44:21+07:00",
    "model": "fable",
    "engine": "claude"
   },
   {
    "id": "11-tide",
-   "status": "working",
+   "status": "idle",
    "task": "tide-88 · รับงาน",
-   "since": "2027-01-02T06:38:33+07:00",
+   "since": "2027-01-02T06:44:21+07:00",
    "model": "fable",
    "brief": "tide-88",
    "engine": "claude"
@@ -155,9 +155,9 @@
   },
   {
    "id": "153-plumb",
-   "status": "idle",
+   "status": "working",
    "task": "ตรวจไม่ผ่าน",
-   "since": "2027-01-02T06:41:44+07:00",
+   "since": "2027-01-02T06:44:21+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -474,13 +474,6 @@
    "kind": "done",
    "from": "141-scout",
    "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-02T06:16:56+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "143-sextant",
    "brief": ""
   },
   {
@@ -1091,6 +1084,20 @@
    "from": "14-horizon",
    "to": "141-scout",
    "brief": "horizon-80"
+  },
+  {
+   "ts": "2027-01-02T06:43:44+07:00",
+   "kind": "brief",
+   "from": "14-horizon",
+   "to": "142-chart",
+   "brief": "horizon-80"
+  },
+  {
+   "ts": "2027-01-02T06:43:55+07:00",
+   "kind": "hey",
+   "from": "15-atlas",
+   "to": "153-plumb",
+   "brief": ""
   }
  ],
  "projects": [
