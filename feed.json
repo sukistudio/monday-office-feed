@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-01T22:42:34+07:00",
+ "updatedAt": "2027-01-01T22:43:48+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2027-01-01T22:42:34+07:00",
+   "since": "2027-01-01T22:43:48+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -100,16 +100,16 @@
    "id": "14-horizon",
    "status": "working",
    "task": "รับงาน",
-   "since": "2027-01-01T22:40:45+07:00",
+   "since": "2027-01-01T22:43:48+07:00",
    "model": "fable",
    "brief": "horizon-71",
    "engine": "claude"
   },
   {
    "id": "141-scout",
-   "status": "working",
+   "status": "idle",
    "task": "รับงาน",
-   "since": "2027-01-01T22:40:04+07:00",
+   "since": "2027-01-01T22:43:13+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -123,9 +123,9 @@
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2027-01-01T22:40:45+07:00",
+   "since": "2027-01-01T22:43:48+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -600,6 +600,13 @@
    "kind": "ack",
    "from": "14-horizon",
    "to": "145-beacon-gemini",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-01T22:43:46+07:00",
+   "kind": "hey",
+   "from": "142-chart",
+   "to": "14-horizon",
    "brief": ""
   }
  ],
