@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-02T06:04:03+07:00",
+ "updatedAt": "2027-01-02T06:04:43+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -203,13 +203,6 @@
   }
  ],
  "events": [
-  {
-   "ts": "2026-12-31T06:04:07+07:00",
-   "kind": "ack",
-   "from": "14-horizon",
-   "to": "141-scout",
-   "brief": ""
-  },
   {
    "ts": "2026-12-31T06:07:44+07:00",
    "kind": "ack",
@@ -487,6 +480,13 @@
    "ts": "2027-01-01T22:52:45+07:00",
    "kind": "done",
    "from": "14-horizon",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:04:26+07:00",
+   "kind": "hey",
+   "from": "11-tide",
    "to": "10-monday",
    "brief": ""
   }
