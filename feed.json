@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-02T06:42:59+07:00",
+ "updatedAt": "2027-01-02T06:43:41+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -99,25 +99,25 @@
   {
    "id": "14-horizon",
    "status": "working",
-   "task": "horizon-78 · รับงาน",
+   "task": "horizon-80 · แจกงาน",
    "since": "2027-01-02T06:42:59+07:00",
    "model": "fable",
-   "brief": "horizon-79",
+   "brief": "horizon-80",
    "engine": "claude"
   },
   {
    "id": "141-scout",
-   "status": "idle",
+   "status": "working",
    "task": "ส่งงาน DONE",
-   "since": "2027-01-02T06:17:12+07:00",
+   "since": "2027-01-02T06:43:41+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
   {
    "id": "142-chart",
-   "status": "idle",
+   "status": "working",
    "task": "ส่งงาน DONE",
-   "since": "2027-01-01T23:00:50+07:00",
+   "since": "2027-01-02T06:43:41+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -1084,6 +1084,13 @@
    "from": "11-tide",
    "to": "111-ripple",
    "brief": "tide-88"
+  },
+  {
+   "ts": "2027-01-02T06:43:40+07:00",
+   "kind": "brief",
+   "from": "14-horizon",
+   "to": "141-scout",
+   "brief": "horizon-80"
   }
  ],
  "projects": [
@@ -1255,6 +1262,17 @@
   }
  ],
  "briefs": [
+  {
+   "id": "horizon-80",
+   "title": "horizon-80",
+   "project": null,
+   "lead": "14-horizon",
+   "assignees": [],
+   "qa": null,
+   "status": "open",
+   "since": "2027-01-02T06:43:40+07:00",
+   "updatedAt": "2027-01-02T06:43:40+07:00"
+  },
   {
    "id": "tide-88",
    "title": "tide-88",
