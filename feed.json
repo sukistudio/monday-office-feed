@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-02T06:28:06+07:00",
+ "updatedAt": "2027-01-02T06:28:46+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -42,9 +42,9 @@
   },
   {
    "id": "113-shore",
-   "status": "idle",
+   "status": "working",
    "task": "tide-86 · ตรวจผ่าน",
-   "since": "2027-01-02T06:26:46+07:00",
+   "since": "2027-01-02T06:28:46+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -74,9 +74,9 @@
   },
   {
    "id": "13-harbor",
-   "status": "working",
+   "status": "idle",
    "task": "ส่งงาน DONE",
-   "since": "2027-01-02T06:21:29+07:00",
+   "since": "2027-01-02T06:28:46+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -132,7 +132,7 @@
   {
    "id": "15-atlas",
    "status": "working",
-   "task": "แจกงาน",
+   "task": "ส่งงาน DONE",
    "since": "2027-01-02T06:23:28+07:00",
    "model": "fable",
    "engine": "claude"
@@ -957,6 +957,13 @@
    "kind": "hey",
    "from": "111-ripple",
    "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:28:32+07:00",
+   "kind": "done",
+   "from": "15-atlas",
+   "to": "10-monday",
    "brief": ""
   }
  ],
