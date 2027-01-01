@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-02T06:22:09+07:00",
+ "updatedAt": "2027-01-02T06:22:49+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2027-01-02T06:22:09+07:00",
+   "since": "2027-01-02T06:22:49+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -75,7 +75,7 @@
   {
    "id": "13-harbor",
    "status": "working",
-   "task": "แจกงาน",
+   "task": "ส่งงาน DONE",
    "since": "2027-01-02T06:21:29+07:00",
    "model": "fable",
    "engine": "claude"
@@ -607,6 +607,34 @@
    "kind": "hey",
    "from": "143-sextant",
    "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:22:26+07:00",
+   "kind": "done",
+   "from": "13-harbor",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:22:30+07:00",
+   "kind": "hey",
+   "from": "13-harbor",
+   "to": "131-ledger",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:22:34+07:00",
+   "kind": "hey",
+   "from": "13-harbor",
+   "to": "133-lantern",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:22:47+07:00",
+   "kind": "hey",
+   "from": "14-horizon",
+   "to": "10-monday",
    "brief": ""
   }
  ],
