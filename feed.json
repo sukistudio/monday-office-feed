@@ -1,16 +1,16 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-02T06:27:26+07:00",
+ "updatedAt": "2027-01-02T06:28:06+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
  "members": [
   {
    "id": "10-monday",
-   "status": "idle",
+   "status": "working",
    "task": "",
-   "since": "2027-01-02T06:26:46+07:00",
+   "since": "2027-01-02T06:28:06+07:00",
    "model": "fable",
    "engine": "claude"
   },
@@ -58,17 +58,17 @@
   },
   {
    "id": "121-glow",
-   "status": "working",
+   "status": "idle",
    "task": "ส่งงาน DONE",
-   "since": "2027-01-02T06:26:46+07:00",
+   "since": "2027-01-02T06:28:06+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "123-pulse",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2027-01-02T06:26:46+07:00",
+   "since": "2027-01-02T06:28:06+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -139,9 +139,9 @@
   },
   {
    "id": "151-survey",
-   "status": "working",
+   "status": "idle",
    "task": "ส่งงาน DONE",
-   "since": "2027-01-02T06:24:07+07:00",
+   "since": "2027-01-02T06:28:06+07:00",
    "model": "opus",
    "engine": "claude"
   },
@@ -915,6 +915,48 @@
    "kind": "hey",
    "from": "13-harbor",
    "to": "131-ledger",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:27:26+07:00",
+   "kind": "hey",
+   "from": "13-harbor",
+   "to": "133-lantern",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:27:54+07:00",
+   "kind": "done",
+   "from": "12-beam",
+   "to": "10-monday",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:27:58+07:00",
+   "kind": "ack",
+   "from": "12-beam",
+   "to": "121-glow",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:28:02+07:00",
+   "kind": "hey",
+   "from": "112-swell",
+   "to": "11-tide",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:28:03+07:00",
+   "kind": "ack",
+   "from": "12-beam",
+   "to": "123-pulse",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T06:28:04+07:00",
+   "kind": "hey",
+   "from": "111-ripple",
+   "to": "11-tide",
    "brief": ""
   }
  ],
