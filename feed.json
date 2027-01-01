@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-01T15:35:09+07:00",
+ "updatedAt": "2027-01-01T15:39:16+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -412,20 +412,6 @@
    "from": "11-tide",
    "to": "10-monday",
    "brief": "tide-71"
-  },
-  {
-   "ts": "2027-01-01T15:07:09+07:00",
-   "kind": "hey",
-   "from": "141-scout",
-   "to": "14-horizon",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-01T15:07:47+07:00",
-   "kind": "hey",
-   "from": "14-horizon",
-   "to": "10-monday",
-   "brief": ""
   }
  ],
  "projects": [
