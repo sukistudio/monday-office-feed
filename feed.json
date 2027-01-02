@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-02T22:33:42+07:00",
+ "updatedAt": "2027-01-02T22:34:22+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -108,7 +108,7 @@
   {
    "id": "141-scout",
    "status": "working",
-   "task": "horizon-81 · ส่งงาน DONE",
+   "task": "horizon-81 · รับงาน",
    "since": "2027-01-02T22:33:42+07:00",
    "model": "sonnet",
    "engine": "claude"
@@ -944,6 +944,13 @@
    "from": "14-horizon",
    "to": "141-scout",
    "brief": ""
+  },
+  {
+   "ts": "2027-01-02T22:33:53+07:00",
+   "kind": "ack",
+   "from": "141-scout",
+   "to": "14-horizon",
+   "brief": "horizon-81"
   }
  ],
  "projects": [
