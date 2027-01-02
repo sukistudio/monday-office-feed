@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-02T22:34:22+07:00",
+ "updatedAt": "2027-01-02T22:35:02+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -107,25 +107,25 @@
   },
   {
    "id": "141-scout",
-   "status": "working",
+   "status": "idle",
    "task": "horizon-81 · รับงาน",
-   "since": "2027-01-02T22:33:42+07:00",
+   "since": "2027-01-02T22:35:02+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
   {
    "id": "142-chart",
    "status": "working",
-   "task": "horizon-82 · ส่งงาน DONE",
+   "task": "ส่งงาน DONE",
    "since": "2027-01-02T22:33:42+07:00",
    "model": "opus",
    "engine": "claude"
   },
   {
    "id": "143-sextant",
-   "status": "working",
+   "status": "idle",
    "task": "",
-   "since": "2027-01-02T22:33:42+07:00",
+   "since": "2027-01-02T22:35:02+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -951,6 +951,13 @@
    "from": "141-scout",
    "to": "14-horizon",
    "brief": "horizon-81"
+  },
+  {
+   "ts": "2027-01-02T22:34:57+07:00",
+   "kind": "done",
+   "from": "142-chart",
+   "to": "14-horizon",
+   "brief": ""
   }
  ],
  "projects": [
