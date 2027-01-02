@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-02T22:06:14+07:00",
+ "updatedAt": "2027-01-02T22:07:29+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -98,9 +98,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "idle",
+   "status": "working",
    "task": "horizon-80 · แจกงาน",
-   "since": "2027-01-02T15:10:05+07:00",
+   "since": "2027-01-02T22:07:29+07:00",
    "model": "fable",
    "brief": "horizon-80",
    "engine": "claude"
@@ -842,6 +842,13 @@
   },
   {
    "ts": "2027-01-02T15:07:03+07:00",
+   "kind": "done",
+   "from": "141-scout",
+   "to": "14-horizon",
+   "brief": ""
+  },
+  {
+   "ts": "2027-01-02T22:07:18+07:00",
    "kind": "done",
    "from": "141-scout",
    "to": "14-horizon",
