@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-02T07:05:48+07:00",
+ "updatedAt": "2027-01-02T07:09:56+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -747,20 +747,6 @@
    "kind": "done",
    "from": "11-tide",
    "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-02T06:37:49+07:00",
-   "kind": "hey",
-   "from": "15-atlas",
-   "to": "153-plumb",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-02T06:38:00+07:00",
-   "kind": "hey",
-   "from": "111-ripple",
-   "to": "113-shore",
    "brief": ""
   },
   {
