@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-02T06:57:29+07:00",
+ "updatedAt": "2027-01-02T07:01:39+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -701,24 +701,10 @@
    "brief": ""
   },
   {
-   "ts": "2027-01-02T06:28:02+07:00",
-   "kind": "hey",
-   "from": "112-swell",
-   "to": "11-tide",
-   "brief": ""
-  },
-  {
    "ts": "2027-01-02T06:28:03+07:00",
    "kind": "ack",
    "from": "12-beam",
    "to": "123-pulse",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-02T06:28:04+07:00",
-   "kind": "hey",
-   "from": "111-ripple",
-   "to": "11-tide",
    "brief": ""
   },
   {
@@ -729,41 +715,6 @@
    "brief": ""
   },
   {
-   "ts": "2027-01-02T06:29:09+07:00",
-   "kind": "hey",
-   "from": "15-atlas",
-   "to": "151-survey",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-02T06:29:13+07:00",
-   "kind": "hey",
-   "from": "15-atlas",
-   "to": "152-hearth",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-02T06:29:18+07:00",
-   "kind": "hey",
-   "from": "15-atlas",
-   "to": "153-plumb",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-02T06:29:34+07:00",
-   "kind": "hey",
-   "from": "153-plumb",
-   "to": "15-atlas",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-02T06:29:41+07:00",
-   "kind": "hey",
-   "from": "151-survey",
-   "to": "15-atlas",
-   "brief": ""
-  },
-  {
    "ts": "2027-01-02T06:29:53+07:00",
    "kind": "brief",
    "from": "11-tide",
@@ -771,25 +722,11 @@
    "brief": "tide-88"
   },
   {
-   "ts": "2027-01-02T06:29:56+07:00",
-   "kind": "hey",
-   "from": "113-shore",
-   "to": "11-tide",
-   "brief": ""
-  },
-  {
    "ts": "2027-01-02T06:29:57+07:00",
    "kind": "brief",
    "from": "11-tide",
    "to": "113-shore",
    "brief": "tide-88"
-  },
-  {
-   "ts": "2027-01-02T06:29:57+07:00",
-   "kind": "hey",
-   "from": "152-hearth",
-   "to": "15-atlas",
-   "brief": ""
   },
   {
    "ts": "2027-01-02T06:30:03+07:00",
@@ -804,20 +741,6 @@
    "from": "11-tide",
    "to": "10-monday",
    "brief": "tide-88"
-  },
-  {
-   "ts": "2027-01-02T06:30:07+07:00",
-   "kind": "hey",
-   "from": "111-ripple",
-   "to": "11-tide",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-02T06:30:55+07:00",
-   "kind": "hey",
-   "from": "11-tide",
-   "to": "111-ripple",
-   "brief": ""
   },
   {
    "ts": "2027-01-02T06:31:11+07:00",
