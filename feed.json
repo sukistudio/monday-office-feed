@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-02T15:04:31+07:00",
+ "updatedAt": "2027-01-02T15:05:46+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -107,9 +107,9 @@
   },
   {
    "id": "141-scout",
-   "status": "idle",
+   "status": "working",
    "task": "ส่งงาน DONE",
-   "since": "2027-01-02T06:45:01+07:00",
+   "since": "2027-01-02T15:05:46+07:00",
    "model": "sonnet",
    "engine": "claude"
   },
@@ -1308,17 +1308,6 @@
    "status": "open",
    "since": "2026-12-31T22:22:20+07:00",
    "updatedAt": "2026-12-31T22:22:20+07:00"
-  },
-  {
-   "id": "horizon-58",
-   "title": "horizon-58",
-   "project": null,
-   "lead": "14-horizon",
-   "assignees": [],
-   "qa": null,
-   "status": "open",
-   "since": "2026-12-31T15:05:36+07:00",
-   "updatedAt": "2026-12-31T15:05:36+07:00"
   }
  ],
  "warnings": [
