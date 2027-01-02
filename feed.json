@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-02T07:14:06+07:00",
+ "updatedAt": "2027-01-02T07:18:17+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -838,27 +838,6 @@
    "kind": "done",
    "from": "15-atlas",
    "to": "10-monday",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-02T06:46:30+07:00",
-   "kind": "hey",
-   "from": "15-atlas",
-   "to": "151-survey",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-02T06:46:35+07:00",
-   "kind": "hey",
-   "from": "15-atlas",
-   "to": "152-hearth",
-   "brief": ""
-  },
-  {
-   "ts": "2027-01-02T06:46:39+07:00",
-   "kind": "hey",
-   "from": "15-atlas",
-   "to": "153-plumb",
    "brief": ""
   }
  ],
