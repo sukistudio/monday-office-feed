@@ -1,7 +1,7 @@
 {
  "schemaVersion": 3,
  "source": "live",
- "updatedAt": "2027-01-02T22:19:35+07:00",
+ "updatedAt": "2027-01-02T22:22:36+07:00",
  "pending": 18,
  "pendingNow": 13,
  "pendingLater": 5,
@@ -98,9 +98,9 @@
   },
   {
    "id": "14-horizon",
-   "status": "idle",
+   "status": "working",
    "task": "horizon-80 · แจกงาน",
-   "since": "2027-01-02T22:15:28+07:00",
+   "since": "2027-01-02T22:22:36+07:00",
    "model": "fable",
    "brief": "horizon-82",
    "engine": "claude"
@@ -116,7 +116,7 @@
   {
    "id": "142-chart",
    "status": "working",
-   "task": "horizon-80 · ส่งงาน DONE",
+   "task": "horizon-82 · ส่งงาน DONE",
    "since": "2027-01-02T22:14:13+07:00",
    "model": "opus",
    "engine": "claude"
@@ -895,6 +895,13 @@
    "from": "142-chart",
    "to": "14-horizon",
    "brief": ""
+  },
+  {
+   "ts": "2027-01-02T22:22:18+07:00",
+   "kind": "done",
+   "from": "142-chart",
+   "to": "14-horizon",
+   "brief": "horizon-82"
   }
  ],
  "projects": [
@@ -1384,8 +1391,8 @@
    "assignees": [],
    "qa": null,
    "status": "open",
-   "since": "2026-12-31T22:22:20+07:00",
-   "updatedAt": "2026-12-31T22:22:20+07:00"
+   "since": "2026-12-31T22:31:11+07:00",
+   "updatedAt": "2026-12-31T22:31:11+07:00"
   }
  ],
  "warnings": [
